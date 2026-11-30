@@ -1,5 +1,5 @@
-generated_at: '2026-11-27T21:39:07'
-num_entries: 60
+generated_at: '2026-11-30T07:48:30'
+num_entries: 61
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -944,6 +944,65 @@ entries:
   - blue wave
   - swing states
   - ballottaggio Georgia
+- source_file: Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+    e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+    reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  title: 'Elezioni, crisi di governo e formazione dei governi in Spagna: reazione
+    dello spread Bono-Bund e dei mercati dell''area euro — regime ed episodi storici
+    (2011–presente)'
+  date_compiled: 2026-11-29
+  primary_theme: geopolitical
+  sub_themes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  relevant_assets:
+  - BONO_BUND_SPREAD
+  - BTP_BUND_SPREAD
+  - OAT_BUND_SPREAD
+  - ^STOXX50E
+  - ^GDAXI
+  - EURUSD=X
+  - IEAG.AS
+  external_assets_mentioned:
+  - IBEX 35 — termometro azionario domestico, reagisce più dello spread (−3,62% il
+    2015-12-21)
+  - Bono 10 anni in livello — necessario per separare il movimento spagnolo da quello
+    del Bund (2017-10-27)
+  - Bund 10 anni in livello — driver della fuga verso la qualità e del canale BCE
+  - CDS sovrano Spagna 5 anni — misura diretta del rischio di credito, salito il 2017-10-27
+    e il 2018-05-25
+  - Santander, BBVA, CaixaBank, Sabadell, Bankia — canale bancario e tassa sulle banche,
+    fra i peggiori nelle sedute post-voto
+  - Euro Stoxx Banks (SX7E) — trasmissione del rischio spagnolo al settore bancario
+    europeo
+  - iShares MSCI Spain (EWP) — esposizione azionaria spagnola in dollari
+  - Spread Portogallo-Germania 10 anni — contagio periferico alternativo al BTP
+  time_window:
+    start: 2011-01-03
+    end: present
+  regime_phases:
+  - sovereign_debt_crisis: 2011-01-03 to 2012-09-06
+  - omt_qe_political_fragmentation: 2012-09-07 to 2020-03-17
+  - pandemic_pepp_ngeu: 2020-03-18 to 2022-07-20
+  - post_inflation_tpi: 2022-07-21 to present
+  keywords:
+  - Spagna
+  - elezioni politiche
+  - Sánchez
+  - Rajoy
+  - Feijóo
+  - PP
+  - PSOE
+  - Vox
+  - Catalogna
+  - investitura
+  - spread Bono-Bund
+  - Bono
+  - prima di rischio
+  - TPI
+  - area euro
+  - periferia
 - source_file: Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
     rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
     voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
