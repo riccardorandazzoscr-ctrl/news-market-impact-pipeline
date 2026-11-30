@@ -203,6 +203,7 @@ già pronto.
 - **Guerra ibrida** — azioni ostili sotto la soglia del conflitto aperto (sabotaggi, droni, attacchi informatici), tipicamente non rivendicate.
 - **Houthi** — movimento armato sciita yemenita (Ansar Allah), sostenuto dall'Iran; colpisce con missili e droni il naviglio nel Mar Rosso e le infrastrutture saudite.
 - **IEA (International Energy Agency)** — agenzia dell'OCSE per la sicurezza energetica; coordina i rilasci d'emergenza delle scorte strategiche dei Paesi membri.
+- **Investitura (Spagna)** — il voto con cui il Congreso dei deputati dà la fiducia al candidato presidente del governo proposto dal re dopo le consultazioni: serve la maggioranza assoluta (176 su 350) alla prima votazione, o la maggioranza semplice (più sì che no) 48 ore dopo. Finché non passa, il governo uscente resta in carica per gli affari correnti; dopo due mesi senza investitura si torna a votare.
 - **IRGC (Islamic Revolutionary Guard Corps, Pasdaran)** — il corpo militare d'élite iraniano, distinto dall'esercito regolare; controlla le operazioni navali nello Stretto di Hormuz.
 - **JCPOA (Joint Comprehensive Plan of Action)** — l'accordo del 2015 sul programma nucleare iraniano, da cui gli USA uscirono nel 2018.
 - **Knesset** — il parlamento monocamerale di Israele, 120 seggi: per governare serve una coalizione di almeno 61.
@@ -215,6 +216,7 @@ già pronto.
 - **OFAC (Office of Foreign Assets Control)** — l'ufficio del Tesoro USA che emette e applica le sanzioni economiche (liste di persone ed entità, licenze di deroga).
 - **OSINT (Open Source Intelligence)** — informazioni ricavate da fonti aperte: immagini satellitari commerciali, video sui social, dati di navigazione. Nei conflitti spesso anticipano o smentiscono le versioni ufficiali sui danni.
 - **Patriot** — sistema americano di difesa antiaerea e antimissile.
+- **PP, PSOE e Vox** — i tre maggiori partiti spagnoli: il Partido Popular (centro-destra, Feijóo), il Partido Socialista Obrero Español (centro-sinistra, Sánchez) e Vox (destra radicale, nata nel 2013, in parlamento dal 2019). Per lo spread conta soprattutto se un governo ha una maggioranza stabile e quanto pesa Vox nelle scelte di bilancio.
 - **Preemption federale** — principio per cui una legge federale USA prevale su quelle dei singoli Stati; nel dibattito sull'AI significa sostituire le leggi statali (es. California) con un'unica regola nazionale, di solito più leggera.
 - **Sanzioni secondarie (dazi secondari)** — misure che colpiscono non il Paese sanzionato ma **chi commercia con lui** in Paesi terzi (es. un raffinatore indiano che compra greggio russo). Pesano sull'offerta molto più delle sanzioni dirette, perché toccano i compratori effettivi.
 - **SEC (Securities and Exchange Commission)** — l'autorità federale americana che vigila sulla borsa: controlla i bilanci delle società quotate, le offerte di titoli e gli abusi di mercato. Un'indagine sui conti di una società quotata mette in dubbio i numeri su cui il mercato la valuta.

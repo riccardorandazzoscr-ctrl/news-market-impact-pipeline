@@ -1,5 +1,5 @@
-generated_at: '2026-11-28T07:58:54'
-num_episodes: 1853
+generated_at: '2026-11-30T07:59:02'
+num_episodes: 1872
 episodes:
 - date: '1984-01-01'
   theme: commodity_energy
@@ -3922,6 +3922,7 @@ episodes:
     - card:2026-11-19/news_01.md
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -3974,7 +3975,7 @@ episodes:
   - shipping_chokepoint
   - supply_disruption
   - upstream_export_strike
-  n_sources: 61
+  n_sources: 62
   events:
   - event_id: 2019-05-13:commodity_energy:-
     geo: ''
@@ -4051,6 +4052,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -4404,6 +4406,14 @@ episodes:
     - source: card:2026-11-27/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -4557,6 +4567,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
+    - card:2026-11-30/news_03.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -4628,7 +4639,7 @@ episodes:
   - military_escalation
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 61
+  n_sources: 62
   events:
   - event_id: 2019-06-13:commodity_energy:-
     geo: ''
@@ -4702,6 +4713,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
+    - card:2026-11-30/news_03.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -5061,6 +5073,15 @@ episodes:
     - source: card:2026-11-27/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
         effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
         e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto
@@ -5146,6 +5167,7 @@ episodes:
     - card:2026-11-19/news_01.md
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5173,7 +5195,7 @@ episodes:
   - hormuz
   - iran
   - military_escalation
-  n_sources: 21
+  n_sources: 22
   events:
   - event_id: 2019-06-20:commodity_energy:-
     geo: ''
@@ -5205,6 +5227,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5356,6 +5379,14 @@ episodes:
     - source: card:2026-11-27/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -5934,6 +5965,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5962,7 +5994,7 @@ episodes:
   - iran
   - military_escalation
   - shipping_chokepoint
-  n_sources: 13
+  n_sources: 14
   events:
   - event_id: 2019-07-22:commodity_energy:-
     geo: ''
@@ -5987,6 +6019,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6093,6 +6126,14 @@ episodes:
     - source: card:2026-11-27/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -10674,6 +10715,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -10711,7 +10753,7 @@ episodes:
   - refinery_products
   - refinery_strike
   - sanctions
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2022-06-22:commodity_energy:-
     geo: ''
@@ -10739,6 +10781,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -10828,6 +10871,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -13792,6 +13842,7 @@ episodes:
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
     CRACK_321:
     - card:2026-11-23/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -13833,7 +13884,7 @@ episodes:
   - refinery_products
   - supply_disruption
   - upstream_export_strike
-  n_sources: 7
+  n_sources: 8
   events:
   - event_id: 2024-02-26:commodity_energy:-
     geo: ''
@@ -13855,6 +13906,7 @@ episodes:
     - card:2026-10-24/news_01.md
     - card:2026-11-11/news_02.md
     - card:2026-11-23/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -13886,6 +13938,13 @@ episodes:
       - infrastructure_attack
       - refinery_products
       - supply_disruption
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
       directions_by_reference:
         CRACK_321:
         - pos
@@ -14015,6 +14074,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -14049,7 +14109,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2024-03-12:commodity_energy:-
     geo: ''
@@ -14076,6 +14136,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -14167,6 +14228,13 @@ episodes:
       directions_by_reference:
         CRACK_321:
         - pos
+    - source: card:2026-11-29/news_02.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
     - source: kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra
         Russia-Ucraina) regime ed episodi storici (2022–2026)/Attacchi alle raffinerie
         e alla capacità di raffinazione russa (guerra Russia-Ucraina)- regime ed
@@ -14199,6 +14267,7 @@ episodes:
     - card:2026-10-31/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -14244,7 +14313,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 20
+  n_sources: 21
   events:
   - event_id: 2024-03-13:commodity_energy:-
     geo: ''
@@ -14280,6 +14349,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -14391,6 +14461,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -15593,6 +15670,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -15627,7 +15705,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2024-05-11:commodity_energy:-
     geo: ''
@@ -15654,6 +15732,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -15743,6 +15822,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -18193,6 +18279,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -18227,7 +18314,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2025-01-26:commodity_energy:-
     geo: ''
@@ -18254,6 +18341,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -18343,6 +18431,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -18382,6 +18477,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -18416,7 +18512,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2025-01-31:commodity_energy:-
     geo: ''
@@ -18443,6 +18539,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -18534,6 +18631,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -18770,6 +18874,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -18804,7 +18909,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2025-05-15:commodity_energy:-
     geo: ''
@@ -18831,6 +18936,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -18920,6 +19026,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -20990,6 +21103,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -21024,7 +21138,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2025-08-27:commodity_energy:-
     geo: ''
@@ -21051,6 +21165,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -21140,6 +21255,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -26468,6 +26590,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -26517,7 +26640,7 @@ episodes:
   - negotiation_track
   - priced_conflict
   - shipping_chokepoint
-  n_sources: 56
+  n_sources: 57
   events:
   - event_id: 2026-03-27:commodity_energy:-
     geo: ''
@@ -26586,6 +26709,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -26970,6 +27094,15 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-11-28/news_02.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-11-30/news_03.md
       subthemes_local:
       - hormuz
       - iran
@@ -29458,11 +29591,13 @@ episodes:
     - card:2026-11-02/news_01.md
     - card:2026-11-22/news_02.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:iran_hormuz/compass_artifact_wf-57769786-924f-41b7-8c1e-36177b05bebd_text_markdown.md
     CRACK_321:
     - card:2026-10-17/news_02.md
     - card:2026-10-31/news_02.md
     - card:2026-11-23/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -29524,7 +29659,7 @@ episodes:
   - refinery_products
   - refinery_strike
   - shipping_chokepoint
-  n_sources: 44
+  n_sources: 46
   events:
   - event_id: 2026-04-18:commodity_energy:-
     geo: ''
@@ -29586,6 +29721,8 @@ episodes:
     - card:2026-11-23/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-29/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -29803,6 +29940,22 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-11-29/news_02.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - infrastructure_attack
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra
         Russia-Ucraina) regime ed episodi storici (2022–2026)/Attacchi alle raffinerie
         e alla capacità di raffinazione russa (guerra Russia-Ucraina)- regime ed
@@ -29879,6 +30032,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -29938,7 +30092,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_return
-  n_sources: 42
+  n_sources: 43
   events:
   - event_id: 2026-04-20:commodity_energy:-
     geo: ''
@@ -29998,6 +30152,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -30299,6 +30454,14 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-11-28/news_02.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-11-30/news_03.md
       subthemes_local:
       - hormuz
       - iran
@@ -31799,6 +31962,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -31853,7 +32017,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 30
+  n_sources: 31
   events:
   - event_id: 2026-05-29:commodity_energy:-
     geo: ''
@@ -31895,6 +32059,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -32024,6 +32189,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -32956,6 +33128,7 @@ episodes:
     - card:2026-10-31/news_02.md
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -33025,7 +33198,7 @@ episodes:
   - refinery_strike
   - sanctions
   - signed_agreement
-  n_sources: 16
+  n_sources: 17
   events:
   - event_id: 2026-06-18:commodity_energy:-
     geo: ''
@@ -33064,6 +33237,7 @@ episodes:
     - card:2026-11-11/news_02.md
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -33148,6 +33322,13 @@ episodes:
         HO=F:
         - pos
     - source: card:2026-11-23/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -33910,6 +34091,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -33940,7 +34122,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2026-06-29:commodity_energy:-
     geo: ''
@@ -33969,6 +34151,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34093,6 +34276,14 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -34135,6 +34326,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -34181,7 +34373,7 @@ episodes:
   - refinery_products
   - refinery_strike
   - strategic_reserve_release
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2026-07-06:commodity_energy:-
     geo: ''
@@ -34209,6 +34401,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -34298,6 +34491,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -34396,6 +34596,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34451,7 +34652,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 42
+  n_sources: 43
   events:
   - event_id: 2026-07-07:commodity_energy:-
     geo: ''
@@ -34510,6 +34711,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34830,6 +35032,15 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-11-28/news_02.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-11-30/news_03.md
       subthemes_local:
       - hormuz
       - iran
@@ -35273,6 +35484,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35318,7 +35530,7 @@ episodes:
   - sanctions
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 40
+  n_sources: 41
   events:
   - event_id: 2026-07-13:commodity_energy:-
     geo: ''
@@ -35371,6 +35583,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35677,6 +35890,15 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - sanctions
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -35839,6 +36061,7 @@ episodes:
     - card:2026-11-02/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -35873,7 +36096,7 @@ episodes:
   - infrastructure_attack
   - refinery_products
   - refinery_strike
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2026-07-30:commodity_energy:-
     geo: ''
@@ -35900,6 +36123,7 @@ episodes:
     - card:2026-11-19/news_02.md
     - card:2026-11-23/news_01.md
     - card:2026-11-26/news_01.md
+    - card:2026-11-29/news_02.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -35990,6 +36214,13 @@ episodes:
         CRACK_321:
         - pos
     - source: card:2026-11-26/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - refinery_products
+      directions_by_reference:
+        CRACK_321:
+        - pos
+    - source: card:2026-11-29/news_02.md
       subthemes_local:
       - infrastructure_attack
       - refinery_products
@@ -36396,6 +36627,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36425,7 +36657,7 @@ episodes:
   - iran
   - military_escalation
   - priced_conflict
-  n_sources: 11
+  n_sources: 12
   events:
   - event_id: 2026-08-31:commodity_energy:-
     geo: ''
@@ -36448,6 +36680,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36527,6 +36760,15 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-11-28/news_02.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-11-30/news_03.md
       subthemes_local:
       - hormuz
       - iran
@@ -36961,6 +37203,7 @@ episodes:
     - card:2026-11-26/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -37022,7 +37265,7 @@ episodes:
   - refinery_products
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 30
+  n_sources: 31
   events:
   - event_id: 2026-09-09:commodity_energy:-
     geo: ''
@@ -37070,6 +37313,7 @@ episodes:
     - card:2026-11-26/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -37306,6 +37550,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-28/news_02.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-11-30/news_03.md
       subthemes_local:
       - hormuz
       - iran
@@ -39421,6 +39675,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -39453,7 +39708,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 17
+  n_sources: 18
   events:
   - event_id: 2026-11-05:commodity_energy:-
     geo: ''
@@ -39485,6 +39740,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -39629,6 +39885,16 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-11-28/news_02.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-11-30/news_03.md
       subthemes_local:
       - hormuz
       - iran
@@ -39682,6 +39948,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -39714,7 +39981,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 17
+  n_sources: 18
   events:
   - event_id: 2026-11-06:commodity_energy:-
     geo: ''
@@ -39746,6 +40013,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-11-30/news_03.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -39889,6 +40157,16 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-11-28/news_02.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-11-30/news_03.md
       subthemes_local:
       - hormuz
       - iran
@@ -53356,6 +53634,50 @@ episodes:
       directions_by_reference:
         BTP_BUND_SPREAD:
         - neutral
+- date: '2011-11-21'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neutral
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  n_sources: 1
+  events:
+  - event_id: 2011-11-21:geopolitical:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - election_risk
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neutral
+    sources:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
 - date: '2011-12-27'
   theme: geopolitical
   direction: mixed
@@ -55313,6 +55635,96 @@ episodes:
     - source: card:2026-08-24/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2015-12-21'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+    BTP_BUND_SPREAD:
+    - neg
+    - pos
+    ^STOXX50E:
+    - neg
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    BTP_BUND_SPREAD:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    ^STOXX50E:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  n_sources: 2
+  events:
+  - event_id: 2015-12-21:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+      BTP_BUND_SPREAD:
+      - neg
+      - pos
+      ^STOXX50E:
+      - neg
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - neg
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        ^STOXX50E:
+        - neg
 - date: '2016-01-19'
   theme: geopolitical
   direction: mixed
@@ -55650,6 +56062,76 @@ episodes:
       directions_by_reference:
         GBPUSD=X:
         - neg
+- date: '2016-06-27'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neg
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neg
+    BTP_BUND_SPREAD:
+    - neg
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    BTP_BUND_SPREAD:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - neg
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  n_sources: 2
+  events:
+  - event_id: 2016-06-27:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neg
+      BTP_BUND_SPREAD:
+      - neg
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - neg
 - date: '2016-07-12'
   theme: geopolitical
   direction: ''
@@ -55822,6 +56304,122 @@ episodes:
       subthemes_local:
       - gbp
       directions_by_reference: {}
+- date: '2016-10-24'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neg
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neg
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - neg
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - negotiation_track
+  n_sources: 2
+  events:
+  - event_id: 2016-10-24:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - negotiation_track
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neg
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+- date: '2016-10-31'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neutral
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - neutral
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - negotiation_track
+  n_sources: 2
+  events:
+  - event_id: 2016-10-31:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - negotiation_track
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neutral
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
 - date: '2016-11-09'
   theme: geopolitical
   direction: ''
@@ -56230,6 +56828,209 @@ episodes:
       directions_by_reference:
         GBPUSD=X:
         - neg
+- date: '2017-10-02'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+    EURUSD=X:
+    - neg
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    EURUSD=X:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - sovereignty_claim
+  n_sources: 2
+  events:
+  - event_id: 2017-10-02:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - sovereignty_claim
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+      EURUSD=X:
+      - neg
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+- date: '2017-10-19'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neg
+    - pos
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - sovereignty_claim
+  n_sources: 1
+  events:
+  - event_id: 2017-10-19:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - sovereignty_claim
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neg
+      - pos
+    sources:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+        - pos
+- date: '2017-10-27'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+    EURUSD=X:
+    - neg
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    EURUSD=X:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - sovereignty_claim
+  n_sources: 2
+  events:
+  - event_id: 2017-10-27:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - sovereignty_claim
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+      EURUSD=X:
+      - neg
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        EURUSD=X:
+        - neg
 - date: '2017-11-08'
   theme: geopolitical
   direction: mixed
@@ -56283,6 +57084,82 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - pos
+- date: '2017-12-22'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+    EURUSD=X:
+    - neg
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    EURUSD=X:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - sovereignty_claim
+  n_sources: 2
+  events:
+  - event_id: 2017-12-22:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - sovereignty_claim
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+      EURUSD=X:
+      - neg
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - sovereignty_claim
+      directions_by_reference:
+        EURUSD=X:
+        - neg
 - date: '2018-01-01'
   theme: geopolitical
   direction: neg
@@ -56661,18 +57538,105 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+- date: '2018-05-25'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+    BTP_BUND_SPREAD:
+    - neg
+    - pos
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    BTP_BUND_SPREAD:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - negotiation_track
+  n_sources: 2
+  events:
+  - event_id: 2018-05-25:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - negotiation_track
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+      BTP_BUND_SPREAD:
+      - neg
+      - pos
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - neg
+        - pos
 - date: '2018-06-01'
   theme: geopolitical
-  direction: neg
+  direction: mixed
   directions:
   - neg
-  directions_declared: []
+  - neutral
+  directions_declared:
+  - neutral
   directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neutral
     ^GDAXI:
     - neg
     ^STOXX50E:
     - neg
   direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
     ^GDAXI:
     - kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi
       e guerra commerciale USA — regime ed episodi storici (2018–2026).md
@@ -56683,39 +57647,60 @@ episodes:
     ^GSPC: Riga su ^STOXX50E e ^GDAXI; stessa data del payroll di maggio, la data
       non è pulita per l'indice USA. Criterio ex ante, nessun prezzo consultato. Revisione
       Claude 2026-11-25.
-  directions_local: []
-  declared: false
+  directions_local:
+  - neutral
+  declared: true
   subthemes:
   - cny
+  - election_risk
   - export_controls
+  - negotiation_track
   - protectionism
   - risk_off
+  - sovereignty_claim
   - supply_chain
   - tariffs
   - trade_policy_uncertainty
   - trade_war
   - us_china
   subthemes_local:
+  - election_risk
+  - negotiation_track
   - tariff_escalation
-  n_sources: 2
+  n_sources: 4
   events:
   - event_id: 2018-06-01:geopolitical:-
     geo: ''
     subthemes_local:
+    - election_risk
+    - negotiation_track
     - tariff_escalation
     directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neutral
       ^GDAXI:
       - neg
       ^STOXX50E:
       - neg
     sources:
     - card:2026-07-22/news_02.md
+    - card:2026-11-30/news_01.md
     - kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi
       e guerra commerciale USA — regime ed episodi storici (2018–2026).md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
     evidence:
     - source: card:2026-07-22/news_02.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
     - source: kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi
         e guerra commerciale USA — regime ed episodi storici (2018–2026).md
       subthemes_local:
@@ -56725,6 +57710,15 @@ episodes:
         - neg
         ^GDAXI:
         - neg
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
 - date: '2018-06-15'
   theme: geopolitical
   direction: neg
@@ -58043,6 +59037,54 @@ episodes:
       subthemes_local:
       - gbp
       directions_by_reference: {}
+- date: '2019-02-13'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neg
+    - pos
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  n_sources: 1
+  events:
+  - event_id: 2019-02-13:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neg
+      - pos
+    sources:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+        - pos
 - date: '2019-03-12'
   theme: geopolitical
   direction: ''
@@ -58182,9 +59224,10 @@ episodes:
       directions_by_reference: {}
 - date: '2019-04-10'
   theme: geopolitical
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neutral
   directions_by_reference:
@@ -58194,6 +59237,7 @@ episodes:
     ILS=X:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -58211,7 +59255,7 @@ episodes:
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2019-04-10:geopolitical:-
     geo: ''
@@ -58224,6 +59268,7 @@ episodes:
     sources:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     evidence:
     - source: card:2026-10-29/news_01.md
       subthemes_local:
@@ -58233,6 +59278,13 @@ episodes:
         ILS=X:
         - neutral
     - source: card:2026-11-08/news_02.md
+      subthemes_local:
+      - election_risk
+      - israel
+      directions_by_reference:
+        ILS=X:
+        - neutral
+    - source: card:2026-11-29/news_01.md
       subthemes_local:
       - election_risk
       - israel
@@ -58298,6 +59350,60 @@ episodes:
         episodi storici (2010–2026).md'
       subthemes_local: []
       directions_by_reference: {}
+- date: '2019-04-29'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neg
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neg
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - neg
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  n_sources: 2
+  events:
+  - event_id: 2019-04-29:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neg
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
 - date: '2019-05-05'
   theme: geopolitical
   direction: neg
@@ -60401,6 +61507,7 @@ episodes:
   directions:
   - neg
   - neutral
+  - pos
   directions_declared:
   - neutral
   directions_by_reference:
@@ -60416,6 +61523,7 @@ episodes:
     ILS=X:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -60436,7 +61544,7 @@ episodes:
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 4
+  n_sources: 5
   events:
   - event_id: 2019-09-18:geopolitical:-
     geo: ''
@@ -60452,6 +61560,7 @@ episodes:
     - card:2026-07-16/news_01.md
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -60467,6 +61576,13 @@ episodes:
         ILS=X:
         - neutral
     - source: card:2026-11-08/news_02.md
+      subthemes_local:
+      - election_risk
+      - israel
+      directions_by_reference:
+        ILS=X:
+        - neutral
+    - source: card:2026-11-29/news_01.md
       subthemes_local:
       - election_risk
       - israel
@@ -60852,6 +61968,118 @@ episodes:
         LatAm e nazionalismo delle risorse- rame e litio (2018–2026).md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2019-11-11'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  n_sources: 2
+  events:
+  - event_id: 2019-11-11:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+- date: '2019-11-12'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - negotiation_track
+  n_sources: 2
+  events:
+  - event_id: 2019-11-12:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - negotiation_track
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
 - date: '2019-12-12'
   theme: geopolitical
   direction: mixed
@@ -61321,6 +62549,64 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+- date: '2020-01-07'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neutral
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - neutral
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - negotiation_track
+  n_sources: 2
+  events:
+  - event_id: 2020-01-07:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - negotiation_track
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neutral
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
 - date: '2020-01-08'
   theme: geopolitical
   direction: mixed
@@ -61969,8 +63255,9 @@ episodes:
       directions_by_reference: {}
 - date: '2020-04-21'
   theme: geopolitical
-  direction: ''
-  directions: []
+  direction: pos
+  directions:
+  - pos
   directions_declared:
   - neg
   directions_by_reference:
@@ -61978,10 +63265,12 @@ episodes:
     - neg
   direction_sources:
     ILS=X:
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
-  directions_local: []
+  directions_local:
+  - neg
   declared: true
   subthemes:
   - de_escalation
@@ -61994,7 +63283,7 @@ episodes:
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2020-04-21:geopolitical:-
     geo: ''
@@ -62005,10 +63294,18 @@ episodes:
       ILS=X:
       - neg
     sources:
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
     evidence:
+    - source: card:2026-11-29/news_01.md
+      subthemes_local:
+      - election_risk
+      - israel
+      directions_by_reference:
+        ILS=X:
+        - neg
     - source: kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
         rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in
         Israele_ voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -62754,9 +64051,10 @@ episodes:
         - pos
 - date: '2021-03-24'
   theme: geopolitical
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neutral
   directions_by_reference:
@@ -62766,6 +64064,7 @@ episodes:
     ILS=X:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -62783,7 +64082,7 @@ episodes:
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2021-03-24:geopolitical:-
     geo: ''
@@ -62796,6 +64095,7 @@ episodes:
     sources:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -62808,6 +64108,13 @@ episodes:
         ILS=X:
         - neutral
     - source: card:2026-11-08/news_02.md
+      subthemes_local:
+      - election_risk
+      - israel
+      directions_by_reference:
+        ILS=X:
+        - neutral
+    - source: card:2026-11-29/news_01.md
       subthemes_local:
       - election_risk
       - israel
@@ -62825,8 +64132,9 @@ episodes:
         - neutral
 - date: '2021-05-31'
   theme: geopolitical
-  direction: ''
-  directions: []
+  direction: pos
+  directions:
+  - pos
   directions_declared:
   - neg
   directions_by_reference:
@@ -62834,10 +64142,12 @@ episodes:
     - neg
   direction_sources:
     ILS=X:
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
-  directions_local: []
+  directions_local:
+  - neg
   declared: true
   subthemes:
   - de_escalation
@@ -62850,7 +64160,7 @@ episodes:
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2021-05-31:geopolitical:-
     geo: ''
@@ -62861,10 +64171,18 @@ episodes:
       ILS=X:
       - neg
     sources:
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
     evidence:
+    - source: card:2026-11-29/news_01.md
+      subthemes_local:
+      - election_risk
+      - israel
+      directions_by_reference:
+        ILS=X:
+        - neg
     - source: kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
         rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in
         Israele_ voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -62876,9 +64194,10 @@ episodes:
         - neg
 - date: '2021-06-03'
   theme: geopolitical
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neutral
   directions_by_reference:
@@ -62888,6 +64207,7 @@ episodes:
     ILS=X:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -62905,7 +64225,7 @@ episodes:
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2021-06-03:geopolitical:-
     geo: ''
@@ -62918,6 +64238,7 @@ episodes:
     sources:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -62930,6 +64251,13 @@ episodes:
         ILS=X:
         - neutral
     - source: card:2026-11-08/news_02.md
+      subthemes_local:
+      - election_risk
+      - israel
+      directions_by_reference:
+        ILS=X:
+        - neutral
+    - source: card:2026-11-29/news_01.md
       subthemes_local:
       - election_risk
       - israel
@@ -67563,9 +68891,10 @@ episodes:
       directions_by_reference: {}
 - date: '2022-12-22'
   theme: geopolitical
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neutral
   directions_by_reference:
@@ -67575,6 +68904,7 @@ episodes:
     ILS=X:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -67592,7 +68922,7 @@ episodes:
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2022-12-22:geopolitical:-
     geo: ''
@@ -67605,6 +68935,7 @@ episodes:
     sources:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     evidence:
     - source: card:2026-10-29/news_01.md
       subthemes_local:
@@ -67614,6 +68945,13 @@ episodes:
         ILS=X:
         - neutral
     - source: card:2026-11-08/news_02.md
+      subthemes_local:
+      - election_risk
+      - israel
+      directions_by_reference:
+        ILS=X:
+        - neutral
+    - source: card:2026-11-29/news_01.md
       subthemes_local:
       - election_risk
       - israel
@@ -68231,8 +69569,9 @@ episodes:
         - pos
 - date: '2023-03-28'
   theme: geopolitical
-  direction: ''
-  directions: []
+  direction: pos
+  directions:
+  - pos
   directions_declared:
   - neg
   directions_by_reference:
@@ -68240,13 +69579,15 @@ episodes:
     - neg
   direction_sources:
     ILS=X:
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
   direction_review_excluded:
     TTF=F: 'Rischio politico israeliano: nessun canale sul gas europeo. Criterio ex
       ante, nessun prezzo consultato. Revisione Claude 2026-11-05.'
-  directions_local: []
+  directions_local:
+  - neg
   declared: true
   subthemes:
   - de_escalation
@@ -68260,8 +69601,28 @@ episodes:
   - election_risk
   - israel
   - negotiation_track
-  n_sources: 1
+  n_sources: 2
   events:
+  - event_id: 2023-03-28:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - israel
+    - negotiation_track
+    directions_by_reference:
+      ILS=X:
+      - neg
+    sources:
+    - card:2026-11-29/news_01.md
+    evidence:
+    - source: card:2026-11-29/news_01.md
+      subthemes_local:
+      - election_risk
+      - israel
+      - negotiation_track
+      directions_by_reference:
+        ILS=X:
+        - neg
   - event_id: 2023-03-28:geopolitical:britain_release
     geo: britain_release
     subthemes_local:
@@ -68288,9 +69649,10 @@ episodes:
         - neg
 - date: '2023-04-17'
   theme: geopolitical
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neutral
   directions_by_reference:
@@ -68299,6 +69661,7 @@ episodes:
   direction_sources:
     ILS=X:
     - card:2026-10-29/news_01.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -68317,7 +69680,7 @@ episodes:
   - election_risk
   - israel
   - sovereign_rating
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2023-04-17:geopolitical:-
     geo: ''
@@ -68330,8 +69693,17 @@ episodes:
       - neutral
     sources:
     - card:2026-10-29/news_01.md
+    - card:2026-11-29/news_01.md
     evidence:
     - source: card:2026-10-29/news_01.md
+      subthemes_local:
+      - election_risk
+      - israel
+      - sovereign_rating
+      directions_by_reference:
+        ILS=X:
+        - neutral
+    - source: card:2026-11-29/news_01.md
       subthemes_local:
       - election_risk
       - israel
@@ -69042,15 +70414,30 @@ episodes:
         - pos
 - date: '2023-07-24'
   theme: geopolitical
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
+  - neutral
   - pos
   directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+    EURUSD=X:
+    - neutral
     ILS=X:
     - pos
   direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    EURUSD=X:
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
     ILS=X:
     - card:2026-10-28/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
@@ -69067,10 +70454,11 @@ episodes:
   - military_escalation
   - negotiation_track
   - sovereign_rating
+  - sovereignty_claim
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 2
+  n_sources: 4
   events:
   - event_id: 2023-07-24:geopolitical:-
     geo: ''
@@ -69078,10 +70466,18 @@ episodes:
     - election_risk
     - israel
     directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+      EURUSD=X:
+      - neutral
       ILS=X:
       - pos
     sources:
     - card:2026-10-28/news_01.md
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
     evidence:
     - source: card:2026-10-28/news_01.md
       subthemes_local:
@@ -69090,6 +70486,28 @@ episodes:
       directions_by_reference:
         ILS=X:
         - pos
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        EURUSD=X:
+        - neutral
   - event_id: 2023-07-24:geopolitical:britain_release
     geo: britain_release
     subthemes_local:
@@ -69330,6 +70748,64 @@ episodes:
       subthemes_local:
       - military_escalation
       directions_by_reference: {}
+- date: '2023-09-29'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neutral
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - neutral
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - negotiation_track
+  n_sources: 2
+  events:
+  - event_id: 2023-09-29:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - negotiation_track
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neutral
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
 - date: '2023-10-01'
   theme: geopolitical
   direction: ''
@@ -69584,6 +71060,64 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - pos
+- date: '2023-11-16'
+  theme: geopolitical
+  direction: neutral
+  directions:
+  - neutral
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neutral
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+  directions_local:
+  - neutral
+  declared: true
+  subthemes:
+  - election_risk
+  - negotiation_track
+  - sovereignty_claim
+  subthemes_local:
+  - election_risk
+  - negotiation_track
+  n_sources: 2
+  events:
+  - event_id: 2023-11-16:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - negotiation_track
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neutral
+    sources:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+    evidence:
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      - negotiation_track
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neutral
 - date: '2023-11-20'
   theme: geopolitical
   direction: ''
@@ -72522,9 +74056,10 @@ episodes:
       directions_by_reference: {}
 - date: '2024-08-13'
   theme: geopolitical
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neutral
   directions_by_reference:
@@ -72533,6 +74068,7 @@ episodes:
   direction_sources:
     ILS=X:
     - card:2026-10-29/news_01.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -72551,7 +74087,7 @@ episodes:
   - election_risk
   - israel
   - sovereign_rating
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2024-08-13:geopolitical:-
     geo: ''
@@ -72564,8 +74100,17 @@ episodes:
       - neutral
     sources:
     - card:2026-10-29/news_01.md
+    - card:2026-11-29/news_01.md
     evidence:
     - source: card:2026-10-29/news_01.md
+      subthemes_local:
+      - election_risk
+      - israel
+      - sovereign_rating
+      directions_by_reference:
+        ILS=X:
+        - neutral
+    - source: card:2026-11-29/news_01.md
       subthemes_local:
       - election_risk
       - israel
@@ -89287,9 +90832,10 @@ episodes:
       directions_by_reference: {}
 - date: '2026-07-17'
   theme: geopolitical
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neutral
   directions_by_reference:
@@ -89299,6 +90845,7 @@ episodes:
     ILS=X:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -89316,7 +90863,7 @@ episodes:
   subthemes_local:
   - election_risk
   - israel
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2026-07-17:geopolitical:-
     geo: ''
@@ -89329,6 +90876,7 @@ episodes:
     sources:
     - card:2026-10-29/news_01.md
     - card:2026-11-08/news_02.md
+    - card:2026-11-29/news_01.md
     - kb:Elezioni e rischio politico in Israele_ voto, governi, riforma giudiziaria,
       rating e impatto su USD_ILS (2013–presente)/Elezioni e rischio politico in Israele_
       voto, governi, riforma giudiziaria, rating e impatto su USD_ILS (2013–presente).md
@@ -89341,6 +90889,13 @@ episodes:
         ILS=X:
         - neutral
     - source: card:2026-11-08/news_02.md
+      subthemes_local:
+      - election_risk
+      - israel
+      directions_by_reference:
+        ILS=X:
+        - neutral
+    - source: card:2026-11-29/news_01.md
       subthemes_local:
       - election_risk
       - israel
@@ -90892,11 +92447,14 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - neg
   - pos
   directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
     BRL=X:
     - neg
     BZ=F:
@@ -90909,6 +92467,11 @@ episodes:
     HO=F:
     - pos
   direction_sources:
+    BONO_BUND_SPREAD:
+    - card:2026-11-30/news_01.md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
     BRL=X:
     - card:2026-11-27/news_03.md
     - kb:Elezioni presidenziali brasiliane e rischio politico_ trasmissione a EWZ
@@ -90953,6 +92516,7 @@ episodes:
   - refinery_products
   - risk_premium_saturation
   - shipping_chokepoint
+  - sovereignty_claim
   subthemes_local:
   - election_risk
   - houthi
@@ -90960,7 +92524,7 @@ episodes:
   - military_escalation
   - oil_supply_shock
   - refinery_products
-  n_sources: 4
+  n_sources: 6
   events:
   - event_id: 2026-10-05:geopolitical:-
     geo: ''
@@ -90972,6 +92536,8 @@ episodes:
     - oil_supply_shock
     - refinery_products
     directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
       BRL=X:
       - neg
       BZ=F:
@@ -90986,10 +92552,14 @@ episodes:
     sources:
     - card:2026-10-30/news_01.md
     - card:2026-11-27/news_03.md
+    - card:2026-11-30/news_01.md
     - kb:Attacchi Houthi sull'Arabia Saudita nella doppia strozzatura Hormuz-Mar Rosso_
       trasmissione a greggio, prodotti e trasporti (luglio-ottobre 2026)/Attacchi
       Houthi sull'Arabia Saudita nella doppia strozzatura Hormuz-Mar Rosso_ trasmissione
       a greggio, prodotti e trasporti (luglio-ottobre 2026).md
+    - kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund e
+      dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in Spagna_
+      reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
     - kb:Elezioni presidenziali brasiliane e rischio politico_ trasmissione a EWZ
       e USD_BRL, regimi ed episodi storici (2002–presente)/Elezioni presidenziali
       brasiliane e rischio politico_ trasmissione a EWZ e USD_BRL, regimi ed episodi
@@ -91009,6 +92579,12 @@ episodes:
       directions_by_reference:
         BRL=X:
         - neg
+    - source: card:2026-11-30/news_01.md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
     - source: kb:Attacchi Houthi sull'Arabia Saudita nella doppia strozzatura Hormuz-Mar
         Rosso_ trasmissione a greggio, prodotti e trasporti (luglio-ottobre 2026)/Attacchi
         Houthi sull'Arabia Saudita nella doppia strozzatura Hormuz-Mar Rosso_ trasmissione
@@ -91043,6 +92619,14 @@ episodes:
       directions_by_reference:
         CRACK_321:
         - neg
+        - pos
+    - source: kb:Elezioni e crisi di governo in Spagna_ reazione dello spread Bono-Bund
+        e dei mercati dell'area euro (2011-presente)/Elezioni e crisi di governo in
+        Spagna_ reazione dello spread Bono-Bund e dei mercati dell'area euro (2011-presente).md
+      subthemes_local:
+      - election_risk
+      directions_by_reference:
+        BONO_BUND_SPREAD:
         - pos
     - source: kb:Elezioni presidenziali brasiliane e rischio politico_ trasmissione
         a EWZ e USD_BRL, regimi ed episodi storici (2002–presente)/Elezioni presidenziali
@@ -158943,6 +160527,7 @@ episodes:
     - card:2026-09-20/news_03.md
     JPY=X:
     - card:2026-10-30/news_03.md
+    - card:2026-11-30/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     ^N225:
@@ -159024,7 +160609,7 @@ episodes:
   - term_premium
   - ycc
   - yen
-  n_sources: 41
+  n_sources: 42
   events:
   - event_id: 2022-12-20:monetary_policy:-
     geo: ''
@@ -159154,6 +160739,7 @@ episodes:
     - card:2026-09-12/news_04.md
     - card:2026-09-13/news_02.md
     - card:2026-10-30/news_03.md
+    - card:2026-11-30/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
@@ -159298,6 +160884,15 @@ episodes:
       subthemes_local:
       - boj
       - guidance_pivot
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: card:2026-11-30/news_02.md
+      subthemes_local:
+      - boj
+      - guidance_pivot
+      - hawkish
       - japan_release
       directions_by_reference:
         JPY=X:
@@ -163857,6 +165452,55 @@ episodes:
         - pos
         KRW=X:
         - neg
+- date: '2023-12-07'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - card:2026-11-30/news_02.md
+  directions_local:
+  - neg
+  declared: true
+  subthemes:
+  - boj
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - boj
+  - guidance_pivot
+  - hawkish
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2023-12-07:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - boj
+    - guidance_pivot
+    - hawkish
+    - japan_release
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - card:2026-11-30/news_02.md
+    evidence:
+    - source: card:2026-11-30/news_02.md
+      subthemes_local:
+      - boj
+      - guidance_pivot
+      - hawkish
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
 - date: '2023-12-20'
   theme: monetary_policy
   direction: neutral
@@ -166778,6 +168422,7 @@ episodes:
   direction_sources:
     JPY=X:
     - card:2026-10-30/news_03.md
+    - card:2026-11-30/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
   direction_review_excluded:
@@ -166881,7 +168526,7 @@ episodes:
   - rate_decision
   - tariff_escalation
   - yen
-  n_sources: 58
+  n_sources: 59
   events:
   - event_id: 2024-07-31:monetary_policy:-
     geo: ''
@@ -167068,6 +168713,7 @@ episodes:
     - card:2026-09-12/news_04.md
     - card:2026-09-13/news_02.md
     - card:2026-10-30/news_03.md
+    - card:2026-11-30/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     evidence:
@@ -167231,6 +168877,14 @@ episodes:
       - boj
       - japan_release
       - rate_decision
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: card:2026-11-30/news_02.md
+      subthemes_local:
+      - boj
+      - hawkish
+      - japan_release
       directions_by_reference:
         JPY=X:
         - neg
@@ -173091,6 +174745,55 @@ episodes:
       directions_by_reference:
         EURUSD=X:
         - neutral
+- date: '2025-12-01'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - card:2026-11-30/news_02.md
+  directions_local:
+  - neg
+  declared: true
+  subthemes:
+  - boj
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - boj
+  - guidance_pivot
+  - hawkish
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2025-12-01:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - boj
+    - guidance_pivot
+    - hawkish
+    - japan_release
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - card:2026-11-30/news_02.md
+    evidence:
+    - source: card:2026-11-30/news_02.md
+      subthemes_local:
+      - boj
+      - guidance_pivot
+      - hawkish
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
 - date: '2025-12-10'
   theme: monetary_policy
   direction: mixed
