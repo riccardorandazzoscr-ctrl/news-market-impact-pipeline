@@ -1,0 +1,81 @@
+research: lacuna controlli-export-cina (geopolitical, export_controls,administrative_retaliation, rif
+  KWEB; sotto-tema locale)
+voci:
+- data: '2025-10-30'
+  tema: geopolitical
+  fonte: kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi e guerra commerciale
+    USA — regime ed episodi storici (2018–2026).md
+  riga: '| 2025-10-30 | Vertice Trump-Xi Busan: tregua 1 anno | T | ↑ equity | ^GSPC, EEM | Cina sospende
+    terre rare 1 anno; fentanyl tariff da 20% a 10% |'
+  evento: Vertice Trump-Xi a Busan, tregua di un anno
+  meccanismo:
+  - negotiation_track
+  dichiarazioni:
+  - asset: KWEB
+    verso: pos
+    perché: 'Riga: ''↑ equity'' (Busan, tregua di un anno, terre rare sospese): KWEB è azionario cinese,
+      stesso segno del canale scritto (^GSPC, EEM).'
+  stato: promossa
+- data: '2025-10-09'
+  tema: geopolitical
+  fonte: kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi e guerra commerciale
+    USA — regime ed episodi storici (2018–2026).md
+  riga: '| 2025-10-09 | Cina: nuovi controlli export su terre rare (annuncio) | R/X | ↓ equity, ↑ oro
+    | ^GSPC, GC=F | Leva cinese; minaccia Trump di 100% dazi |'
+  evento: La Cina annuncia controlli export sulle terre rare
+  meccanismo:
+  - administrative_retaliation
+  - export_controls
+  dichiarazioni:
+  - asset: KWEB
+    verso: neg
+    perché: 'Riga: ''↓ equity'' (Cina annuncia controlli export sulle terre rare, minaccia Trump di dazi
+      al 100%): KWEB è azionario cinese, stesso segno del canale scritto.'
+  stato: promossa
+- data: '2025-07-14'
+  tema: geopolitical
+  fonte: kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi e guerra commerciale
+    USA — regime ed episodi storici (2018–2026).md
+  riga: '| 2025-07-14 | USA riammette licenze H20/MI308 (Nvidia/AMD) | X/T | ↑ semi | SOXX, ^NDX | Nvidia
+    +4% (Nasdaq record close), AMD +4% il 15-lug |'
+  evento: Riammesse le licenze H20/MI308
+  meccanismo:
+  - export_controls
+  - negotiation_track
+  dichiarazioni:
+  - asset: KWEB
+    verso: escluso
+    perché: 'La riga non dice nulla su KWEB: il canale scritto è il settore dei chip/tech USA e il verso
+      per un''azione cinese di internet non è ricavabile dalla riga. Meglio escluso che inventare.'
+  stato: promossa
+- data: '2025-04-15'
+  tema: geopolitical
+  fonte: kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi e guerra commerciale
+    USA — regime ed episodi storici (2018–2026).md
+  riga: '| 2025-04-15 | Nvidia: licenza richiesta per H20; charge fino a $5,5bn | X | ↓↓ semi | SOXX,
+    ^NDX | Nvidia -6/6,5% AH; SMH -4% e AMD -7% il 16-apr |'
+  evento: Licenza richiesta per i chip H20 verso la Cina
+  meccanismo:
+  - export_controls
+  dichiarazioni:
+  - asset: KWEB
+    verso: escluso
+    perché: 'La riga non dice nulla su KWEB: il canale scritto è il settore dei chip/tech USA e il verso
+      per un''azione cinese di internet non è ricavabile dalla riga. Meglio escluso che inventare.'
+  stato: promossa
+- data: '2025-04-11'
+  tema: geopolitical
+  fonte: kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi e guerra commerciale
+    USA — regime ed episodi storici (2018–2026).md
+  riga: '| 2025-04-11 | Esenzione smartphone/semiconduttori da EO 2-apr | T/X | ↑ tech | ^NDX, SOXX |
+    Sollievo settoriale; Mag7 +1,9% |'
+  evento: Esenzione di smartphone e semiconduttori
+  meccanismo:
+  - negotiation_track
+  - export_controls
+  dichiarazioni:
+  - asset: KWEB
+    verso: escluso
+    perché: 'La riga non dice nulla su KWEB: il canale scritto è il settore dei chip/tech USA e il verso
+      per un''azione cinese di internet non è ricavabile dalla riga. Meglio escluso che inventare.'
+  stato: promossa

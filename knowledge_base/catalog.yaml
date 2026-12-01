@@ -1,5 +1,5 @@
-generated_at: '2026-11-30T07:48:30'
-num_entries: 61
+generated_at: '2026-11-30T16:03:16'
+num_entries: 62
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -3680,6 +3680,70 @@ entries:
   - small cap
   - rialzo dei tassi
   - shock energetico
+- source_file: Sostegno pubblico alle borse di Cina, Corea del Sud e Taiwan_ squadre
+    nazionali, fondi di stabilizzazione e divieti di vendita allo scoperto (2011-2026)/Sostegno
+    pubblico alle borse di Cina, Corea del Sud e Taiwan_ squadre nazionali, fondi
+    di stabilizzazione e divieti di vendita allo scoperto (2011-2026).md
+  title: 'Interventi pubblici di sostegno alle borse asiatiche: squadre nazionali,
+    fondi di stabilizzazione, divieti di vendita allo scoperto e strumenti di banca
+    centrale in Cina, Corea del Sud e Taiwan (2011–presente)'
+  date_compiled: 2026-11-30
+  primary_theme: monetary_policy
+  sub_themes:
+  - market_support
+  - pboc
+  - kospi
+  - fx_intervention
+  relevant_assets:
+  - EWY
+  - EWT
+  - KWEB
+  - CQQQ
+  - EEM
+  - KRW=X
+  - CNY=X
+  external_assets_mentioned:
+  - CSI 300 — indice delle azioni A cinesi, bersaglio diretto di Central Huijin e
+    degli strumenti PBOC; KWEB e CQQQ sono proxy offshore imperfetti
+  - Shanghai Composite — indice di riferimento delle soglie della squadra nazionale
+    (4.500 punti nel 2015)
+  - Kospi / Kospi 200 — indice su cui investe il fondo di stabilizzazione coreano;
+    EWY ne è il proxy USA
+  - Taiex — indice su cui opera il National Financial Stabilization Fund; EWT ne è
+    il proxy USA, con disallineamenti nei festivi locali
+  - TWD (dollaro taiwanese) — canale valutario di Taiwan, assente dal DB
+  - Flussi di Central Huijin e degli ETF azionari onshore — misura diretta del canale
+    (a), noti solo da comunicati senza importi e rendiconti trimestrali
+  - Saldi di finanziamento a margine in Cina e Corea — necessari per il canale della
+    leva (taglio del margine all'80%, sospensione della regola del 140%)
+  - Posizioni del National Financial Stabilization Fund di Taiwan — rese note solo
+    a fine intervento
+  time_window:
+    start: 2011-01-03
+    end: present
+  regime_phases:
+  - china_rescue_2015_2016: 2015-06-15 to 2016-01-29
+  - pandemic_backstop_2020: 2020-02-24 to 2021-05-02
+  - china_slump_stimulus_2023_2024: 2023-08-28 to 2024-12-31
+  - tariff_shock_2025: 2025-04-02 to 2026-02-27
+  - war_ai_rout_2026: 2026-03-02 to present
+  keywords:
+  - squadra nazionale
+  - national team
+  - Central Huijin
+  - fondo di stabilizzazione
+  - stabilization fund
+  - vendita allo scoperto
+  - short selling ban
+  - CSRC
+  - PBOC
+  - Kospi
+  - Taiex
+  - sostegno alla borsa
+  - market support
+  - Corea
+  - Taiwan
+  - Cina
 - source_file: Spread BTP-Bund e OAT-Bund; crisi politiche e di bilancio italiane
     e francesi, interventi della BCE e contagio fra periferie — regime ed episodi
     storici (2010–presente)/Spread BTP-Bund e OAT-Bund- crisi politiche e di bilancio
