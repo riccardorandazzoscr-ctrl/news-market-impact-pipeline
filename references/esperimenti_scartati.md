@@ -25,7 +25,8 @@ colpisce **allo stesso modo** il pool storico e il rendimento realizzato: entram
 campionati in momenti drammatici. Quindi si **cancella nella correlazione di rango**.
 La correzione sposta le *magnitudini*, non i *ranghi* — e l'IC misura i ranghi.
 
-Coerente col fatto che la copertura delle bande è già ~45-50%, cioè ben tarata.
+Coerente col fatto che la copertura delle bande era allora ~45-50%, cioè ben tarata (52% fino a
+settembre; sulle descrittive live da ottobre è scesa al 38-41%, vedi «Allargamento delle bande»).
 
 **Conclusione:** complessità non giustificata. Il vero problema era un altro — il bug
 sulla direzione, vedi sotto.
@@ -54,6 +55,28 @@ registrato e mai eseguito.
 
 **Regola che ne esce:** un segnale direzionale si confronta con un benchmark costante sulle stesse
 celle (o con una permutazione), mai solo con il 50%.
+
+## Allargamento delle bande p25–p75 — scartato il 2026-12-02
+
+**L'idea.** Sulle schede descrittive live la copertura della banda p25–p75 è 38% contro il 50%
+nominale: allargarle (×1,5 sull'intero campione) sembrava la correzione ovvia.
+
+**Il test** (pre-registrato, `experiments/bande_larghezza/protocol-1.0.0.json`). k stimato su
+W40–W45 con sole righe mature prima del 9/11, verifica su 17 giorni (9–26/11). Criterio: interval
+score per giorno, bootstrap per giorno, contro una banda B dell'asset senza informazione sull'evento
+(p25–p75 dei rendimenti delle 250 sedute prima). k* = 1,25: IS 14,20 contro 14,43 attuale
+(−0,23 [−0,40; −0,05]) ma peggio di B, 13,11 (+1,09 [+0,09; +2,17]). Nel periodo giugno–settembre,
+ben tarato, allargare peggiora (+0,13 [+0,03; +0,22]): è adattamento al regime.
+
+**Perché** (esplorativo, IS normalizzato sull'ampiezza di B). Lo svantaggio delle bande sta quasi
+tutto nel **centro**: con il centro di B e l'ampiezza degli analoghi lo scarto da B scende da +0,30
+a +0,11 nel test (da +0,34 a +0,05 in W40–W45); con l'ampiezza di B e il centro degli analoghi resta
++0,27. B batte le bande degli analoghi su quasi tutti gli asset, non solo sull'energia. Non
+verificato: nel 21% delle righe `anchor_date` ≠ `made_date`.
+
+**Riproducibile:** `news_impact_pipeline/venv/bin/python experiments/bande_larghezza/bande.py`.
+
+**Prossimo candidato:** il centro della banda, non la larghezza.
 
 ## Ipotesi escluse nell'indagine "perché il rifugio è rovesciato" (2026-08-10)
 
