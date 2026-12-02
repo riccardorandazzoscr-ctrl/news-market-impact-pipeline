@@ -1,5 +1,5 @@
-generated_at: '2026-11-30T16:03:16'
-num_entries: 62
+generated_at: '2026-12-01T14:31:34'
+num_entries: 63
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -3000,6 +3000,94 @@ entries:
   - Treasury
   - rendimenti
   - settimanale
+- source_file: Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+    elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+    politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+    governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  title: 'Rischio politico e commerciale del Sudafrica: rand e azionario davanti a
+    elezioni, crisi di governo, rating e rapporti commerciali con gli Stati Uniti
+    — regime ed episodi storici (2011–presente)'
+  date_compiled: 2026-12-01
+  primary_theme: geopolitical
+  sub_themes:
+  - south_africa
+  - election_risk
+  - cabinet_shock
+  - sovereign_rating
+  - tariff_escalation
+  - social_unrest
+  relevant_assets:
+  - ZAR=X
+  - EZA
+  - EEM
+  - BRL=X
+  - DX-Y.NYB
+  - GC=F
+  - GDX
+  - HG=F
+  - ^VIX
+  external_assets_mentioned:
+  - PL=F (platino) — scioperi minerari e peso dei produttori di PGM in EZA
+  - PA=F (palladio) — esposizione dei produttori sudafricani di PGM
+  - JSE All Share / Top 40 — azionario in rand senza effetto cambio di EZA
+  - R186 e altri titoli di Stato sudafricani — premio al rischio sovrano, primo canale
+    di rimpasti e rating
+  - CDS sovrani del Sudafrica — misura diretta del rischio di credito politico
+  - Volatilità implicita USD/ZAR — prezzatura dello shock prima del movimento spot
+  - ETF obbligazionari locali in rand — flussi da indice dopo la perdita dell'investment
+    grade
+  - FTSE World Government Bond Index (inclusione del Sudafrica) — vendite forzate
+    legate ai rating
+  time_window:
+    start: 2011-01-03
+    end: present
+  regime_phases:
+  - zuma_institutional_erosion: 2011-01-03 to 2017-12-17
+  - ramaphosa_transition_junk: 2017-12-18 to 2020-03-26
+  - pandemic_and_loadshedding: 2020-03-27 to 2024-06-13
+  - gnu_coalition: 2024-06-14 to 2025-02-02
+  - us_trade_friction: 2025-02-03 to present
+  keywords:
+  - Sudafrica
+  - South Africa
+  - rand
+  - ZAR
+  - ANC
+  - DA
+  - MK
+  - Ramaphosa
+  - Zuma
+  - Nene
+  - Gordhan
+  - Phala Phala
+  - Farmgate
+  - impeachment
+  - governo di unità nazionale
+  - Government of National Unity
+  - GNU
+  - AGOA
+  - dazi
+  - tariffs
+  - Lady R
+  - Rasool
+  - rating sovrano
+  - sovereign rating
+  - junk
+  - investment grade
+  - elezioni
+  - elections
+  - municipali
+  - local government elections
+  - rimpasto
+  - cabinet reshuffle
+  - sommosse
+  - unrest
+  - Marikana
+  - migranti
+  - xenophobia
+  - EZA
+  - rischio politico
+  - political risk
 - source_file: Rischio politico sui data center_ moratorie, tariffe ed elezioni 2026
     e la trasmissione a semiconduttori e mercati asiatici (2019-2026)/Rischio politico
     sui data center_ moratorie, tariffe ed elezioni 2026 e la trasmissione a semiconduttori
