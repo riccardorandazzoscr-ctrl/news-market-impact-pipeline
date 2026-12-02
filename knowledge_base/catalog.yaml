@@ -1,5 +1,5 @@
-generated_at: '2026-12-01T14:31:34'
-num_entries: 63
+generated_at: '2026-12-02T22:20:25'
+num_entries: 64
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -3428,6 +3428,73 @@ entries:
   - tariffs
   - BLS
   - nowcast Cleveland
+- source_file: Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+    trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+    euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread (2011–presente).md
+  title: 'Inflazione dell''area euro — HICP anticipato dell''area e stime nazionali
+    anticipate di Italia, Spagna, Francia e Germania: sorprese al ribasso, al rialzo
+    e dati in linea, trasmissione a bond, euro e spread (2011–presente)'
+  date_compiled: 2026-12-02
+  primary_theme: macro_data
+  sub_themes:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  - inflation_downside
+  relevant_assets:
+  - IEAG.AS
+  - EXX6.DE
+  - EURUSD=X
+  - ^STOXX50E
+  - BTP_BUND_SPREAD
+  - OAT_BUND_SPREAD
+  - BONO_BUND_SPREAD
+  external_assets_mentioned:
+  - Rendimenti Bund 2 e 10 anni — misurano il canale tassi senza il rumore di duration
+    degli ETF
+  - Rendimenti BTP, OAT, Bonos 10 anni — scompongono la variazione dello spread fra
+    paese e Bund
+  - Futures €STR/Euribor e probabilità implicite BCE — misurano direttamente l'amplificatore
+    di fase
+  - DAX, CAC 40, FTSE MIB — controllo azionario nazionale per gli episodi sugli spread
+  - Inflazione breakeven area euro — isola il canale energia contro core
+  - Consenso Reuters/Bloomberg come serie storica — oggi ricostruito da articoli,
+    qualità variabile
+  time_window:
+    start: 2011-01-03
+    end: present
+  regime_phases:
+  - low_inflation_qe: 2014-01-02 to 2020-02-21
+  - pandemic_reflation: 2020-02-24 to 2021-12-31
+  - inflation_surge_hikes: 2022-01-03 to 2023-09-14
+  - disinflation_cuts: 2023-09-15 to 2026-02-27
+  - energy_shock_2026: 2026-03-02 to present
+  keywords:
+  - area euro
+  - eurozona
+  - HICP
+  - inflazione
+  - CPI
+  - Eurostat
+  - Istat
+  - NIC
+  - INE
+  - INSEE
+  - Destatis
+  - stima anticipata
+  - flash estimate
+  - core
+  - consenso
+  - sorpresa
+  - sotto le attese
+  - in linea con le attese
+  - BCE
+  - Bund
+  - BTP
+  - OAT
+  - Bono
+  - spread
+  - euro
 - source_file: Sorprese dei dati di attività cinesi e trasmissione a yuan, rame e
     asset cinesi (2012–2026)_ catalogo di 35 episodi per event study/Sorprese dei
     dati di attività cinesi e trasmissione a yuan, rame e asset cinesi (2012–2026)_

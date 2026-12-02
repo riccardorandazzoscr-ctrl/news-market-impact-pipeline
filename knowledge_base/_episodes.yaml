@@ -1,5 +1,5 @@
-generated_at: '2026-12-02T08:02:03'
-num_episodes: 1919
+generated_at: '2026-12-02T22:20:29'
+num_episodes: 1946
 episodes:
 - date: '1984-01-01'
   theme: commodity_energy
@@ -97855,6 +97855,91 @@ episodes:
         - pos
         ^FVX:
         - neg
+- date: '2014-01-07'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2014-01-07:macro_data:-
+    geo: ''
+    subthemes_local: []
+    sources:
+    - card:2026-12-02/news_04.md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local: []
+      directions_by_reference: {}
+  - event_id: 2014-01-07:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      IEAG.AS:
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
 - date: '2014-07-23'
   theme: macro_data
   direction: neg
@@ -98187,6 +98272,111 @@ episodes:
       subthemes_local:
       - platform_earnings
       directions_by_reference: {}
+- date: '2015-01-07'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    EXX6.DE:
+    - pos
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2015-01-07:macro_data:-
+    geo: ''
+    subthemes_local: []
+    sources:
+    - card:2026-12-02/news_04.md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local: []
+      directions_by_reference: {}
+  - event_id: 2015-01-07:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      EXX6.DE:
+      - pos
+      IEAG.AS:
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EXX6.DE:
+        - pos
 - date: '2015-01-29'
   theme: macro_data
   direction: ''
@@ -99453,6 +99643,91 @@ episodes:
       directions_by_reference:
         AUD=X:
         - pos
+- date: '2016-01-05'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2016-01-05:macro_data:-
+    geo: ''
+    subthemes_local: []
+    sources:
+    - card:2026-12-02/news_04.md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local: []
+      directions_by_reference: {}
+  - event_id: 2016-01-05:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      IEAG.AS:
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
 - date: '2016-01-19'
   theme: macro_data
   direction: neg
@@ -99492,6 +99767,114 @@ episodes:
       directions_by_reference:
         HG=F:
         - neg
+- date: '2016-02-29'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    IEAG.AS:
+    - pos
+    ^STOXX50E:
+    - neg
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    ^STOXX50E:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2016-02-29:macro_data:-
+    geo: ''
+    subthemes_local: []
+    sources:
+    - card:2026-12-02/news_04.md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local: []
+      directions_by_reference: {}
+  - event_id: 2016-02-29:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      IEAG.AS:
+      - pos
+      ^STOXX50E:
+      - neg
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^STOXX50E:
+        - neg
+        - pos
 - date: '2016-04-15'
   theme: macro_data
   direction: pos
@@ -100298,6 +100681,114 @@ episodes:
         - neg
         ^FVX:
         - pos
+- date: '2017-03-31'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    IEAG.AS:
+    - pos
+    ^STOXX50E:
+    - neg
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    ^STOXX50E:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2017-03-31:macro_data:-
+    geo: ''
+    subthemes_local: []
+    sources:
+    - card:2026-12-02/news_04.md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local: []
+      directions_by_reference: {}
+  - event_id: 2017-03-31:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      IEAG.AS:
+      - pos
+      ^STOXX50E:
+      - neg
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^STOXX50E:
+        - neg
+        - pos
 - date: '2017-04-17'
   theme: macro_data
   direction: ''
@@ -100761,6 +101252,90 @@ episodes:
       - labour_market
       directions_by_reference:
         ^TNX:
+        - pos
+- date: '2018-01-30'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - pos
+  directions_by_reference:
+    EXX6.DE:
+    - pos
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2018-01-30:macro_data:-
+    geo: ''
+    subthemes_local: []
+    sources:
+    - card:2026-12-02/news_04.md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local: []
+      directions_by_reference: {}
+  - event_id: 2018-01-30:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EXX6.DE:
+      - pos
+      IEAG.AS:
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EXX6.DE:
         - pos
 - date: '2018-02-02'
   theme: macro_data
@@ -106033,6 +106608,87 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neg
+- date: '2020-04-30'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    - pos
+    IEAG.AS:
+    - neg
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2020-04-30:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      - pos
+      IEAG.AS:
+      - neg
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+        - pos
 - date: '2020-06-05'
   theme: macro_data
   direction: ''
@@ -106272,6 +106928,81 @@ episodes:
       - commodity_demand
       directions_by_reference:
         HG=F:
+        - pos
+- date: '2020-07-31'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - pos
+    IEAG.AS:
+    - neg
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2020-07-31:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      EURUSD=X:
+      - pos
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EURUSD=X:
         - pos
 - date: '2021-01-01'
   theme: macro_data
@@ -107960,6 +108691,101 @@ episodes:
       directions_by_reference:
         EEM:
         - pos
+- date: '2022-02-02'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - pos
+    EXX6.DE:
+    - neg
+    IEAG.AS:
+    - neg
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2022-02-02:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      EURUSD=X:
+      - pos
+      EXX6.DE:
+      - neg
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EURUSD=X:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EXX6.DE:
+        - neg
 - date: '2022-02-04'
   theme: macro_data
   direction: mixed
@@ -110896,6 +111722,87 @@ episodes:
         - pos
         ^FVX:
         - neg
+- date: '2022-06-29'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - pos
+    IEAG.AS:
+    - neg
+    - pos
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2022-06-29:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - pos
+      IEAG.AS:
+      - neg
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - pos
 - date: '2022-06-30'
   theme: macro_data
   direction: mixed
@@ -113429,22 +114336,48 @@ episodes:
   - pos
   directions_declared:
   - neg
+  - pos
   directions_by_reference:
+    EURUSD=X:
+    - pos
+    EXX6.DE:
+    - neg
     IEAG.AS:
     - neg
     IEF:
+    - neg
+    OAT_BUND_SPREAD:
     - neg
     ^FVX:
     - pos
     ^TNX:
     - pos
   direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     IEAG.AS:
     - card:2026-08-20/news_03.md
     - card:2026-10-03/news_02.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     IEF:
     - card:2026-08-23/news_04.md
     - card:2026-10-02/news_03.md
+    OAT_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     ^FVX:
     - card:2026-08-23/news_04.md
     ^TNX:
@@ -113472,6 +114405,7 @@ episodes:
   - fiscal_stimulus
   - hicp
   - inflation
+  - inflation_downside
   - inflation_print
   - inflation_surprise
   - inflation_upside
@@ -113483,8 +114417,10 @@ episodes:
   subthemes_local:
   - energy_passthrough
   - eurozone_release
+  - inflation_downside
   - inflation_print
-  n_sources: 13
+  - inflation_upside
+  n_sources: 14
   events:
   - event_id: 2022-09-30:macro_data:-
     geo: ''
@@ -113547,9 +114483,17 @@ episodes:
     subthemes_local:
     - energy_passthrough
     - eurozone_release
+    - inflation_downside
     - inflation_print
+    - inflation_upside
     directions_by_reference:
+      EURUSD=X:
+      - pos
+      EXX6.DE:
+      - neg
       IEAG.AS:
+      - neg
+      OAT_BUND_SPREAD:
       - neg
     sources:
     - card:2026-08-20/news_03.md
@@ -113557,6 +114501,10 @@ episodes:
     - card:2026-08-31/news_06.md
     - card:2026-09-02/news_05.md
     - card:2026-10-03/news_02.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     evidence:
     - source: card:2026-08-20/news_03.md
       subthemes_local:
@@ -113586,6 +114534,50 @@ episodes:
       - inflation_print
       directions_by_reference:
         IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EURUSD=X:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EXX6.DE:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        OAT_BUND_SPREAD:
         - neg
 - date: '2022-10-07'
   theme: macro_data
@@ -114333,6 +115325,81 @@ episodes:
         - pos
         ^FVX:
         - neg
+- date: '2022-10-28'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BTP_BUND_SPREAD:
+    - pos
+    IEAG.AS:
+    - neg
+  direction_sources:
+    BTP_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2022-10-28:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      BTP_BUND_SPREAD:
+      - pos
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - pos
 - date: '2022-10-31'
   theme: macro_data
   direction: mixed
@@ -114342,14 +115409,33 @@ episodes:
   - pos
   directions_declared:
   - neg
+  - pos
   directions_by_reference:
+    EURUSD=X:
+    - pos
+    EXX6.DE:
+    - neg
     IEAG.AS:
     - neg
   direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     IEAG.AS:
     - card:2026-10-01/news_02.md
     - card:2026-10-03/news_02.md
     - card:2026-10-31/news_03.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
   direction_review_excluded:
     EURUSD=X: 'Regime 2022 (shock energetico post-invasione): una sorpresa d''inflazione
       dell''area euro spinge il cambio in due versi, su per il canale dei tassi BCE
@@ -114384,6 +115470,7 @@ episodes:
   - growth_miss
   - growth_surprise
   - inflation
+  - inflation_downside
   - inflation_print
   - inflation_surprise
   - inflation_upside
@@ -114400,7 +115487,7 @@ episodes:
   - eurozone_release
   - inflation_print
   - inflation_upside
-  n_sources: 19
+  n_sources: 20
   events:
   - event_id: 2022-10-31:macro_data:-
     geo: ''
@@ -114461,6 +115548,10 @@ episodes:
     - inflation_print
     - inflation_upside
     directions_by_reference:
+      EURUSD=X:
+      - pos
+      EXX6.DE:
+      - neg
       IEAG.AS:
       - neg
     sources:
@@ -114472,6 +115563,10 @@ episodes:
     - card:2026-10-01/news_02.md
     - card:2026-10-03/news_02.md
     - card:2026-10-31/news_03.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     evidence:
     - source: card:2026-08-20/news_03.md
       subthemes_local:
@@ -114517,6 +115612,39 @@ episodes:
       - inflation_upside
       directions_by_reference:
         IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EURUSD=X:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EXX6.DE:
         - neg
 - date: '2022-11-01'
   theme: macro_data
@@ -115134,13 +116262,33 @@ episodes:
   - neutral
   - pos
   directions_declared:
+  - neg
   - pos
   directions_by_reference:
+    BTP_BUND_SPREAD:
+    - pos
+    EURUSD=X:
+    - neg
     IEAG.AS:
     - pos
   direction_sources:
+    BTP_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     IEAG.AS:
     - card:2026-08-20/news_03.md
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
   direction_review_excluded:
     IEF: 'Nessun dato d''inflazione USA: discorso di Powell e dati misti (PIL rivisto
       su, ADP debole) nella stessa giornata.'
@@ -115169,8 +116317,10 @@ episodes:
   - fiscal_stimulus
   - hicp
   - inflation
+  - inflation_downside
   - inflation_print
   - inflation_surprise
+  - inflation_upside
   - pmi
   - services
   - uk_cpi
@@ -115180,8 +116330,10 @@ episodes:
   - activity_growth
   - disinflation
   - eurozone_release
+  - inflation_downside
   - inflation_print
-  n_sources: 16
+  - inflation_upside
+  n_sources: 18
   events:
   - event_id: 2022-11-30:macro_data:-
     geo: ''
@@ -115239,8 +116391,14 @@ episodes:
     - activity_growth
     - disinflation
     - eurozone_release
+    - inflation_downside
     - inflation_print
+    - inflation_upside
     directions_by_reference:
+      BTP_BUND_SPREAD:
+      - pos
+      EURUSD=X:
+      - neg
       IEAG.AS:
       - pos
     sources:
@@ -115251,6 +116409,11 @@ episodes:
     - card:2026-09-02/news_05.md
     - card:2026-09-04/news_03.md
     - card:2026-09-05/news_04.md
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     evidence:
     - source: card:2026-08-20/news_03.md
       subthemes_local:
@@ -115291,6 +116454,47 @@ episodes:
       - eurozone_release
       - inflation_print
       directions_by_reference: {}
+    - source: card:2026-12-02/news_04.md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - pos
 - date: '2022-12-01'
   theme: macro_data
   direction: mixed
@@ -116590,6 +117794,87 @@ episodes:
       directions_by_reference:
         ^AXJO:
         - neg
+- date: '2023-02-01'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    - pos
+    IEAG.AS:
+    - neg
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 1
+  events:
+  - event_id: 2023-02-01:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      - pos
+      IEAG.AS:
+      - neg
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+        - pos
 - date: '2023-02-03'
   theme: macro_data
   direction: mixed
@@ -117618,6 +118903,165 @@ episodes:
       directions_by_reference:
         AUD=X:
         - neg
+- date: '2023-03-30'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neg
+    IEAG.AS:
+    - neg
+    - pos
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 1
+  events:
+  - event_id: 2023-03-30:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neg
+      IEAG.AS:
+      - neg
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+- date: '2023-03-31'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    - pos
+    IEAG.AS:
+    - neg
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 1
+  events:
+  - event_id: 2023-03-31:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      - pos
+      IEAG.AS:
+      - neg
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+        - pos
 - date: '2023-04-03'
   theme: macro_data
   direction: mixed
@@ -117948,6 +119392,92 @@ episodes:
         - neg
         ^TNX:
         - pos
+- date: '2023-05-31'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - pos
+  directions_by_reference:
+    EXX6.DE:
+    - pos
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2023-05-31:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EXX6.DE:
+      - pos
+      IEAG.AS:
+      - pos
+    sources:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EXX6.DE:
+        - pos
 - date: '2023-06-01'
   theme: macro_data
   direction: mixed
@@ -117957,6 +119487,31 @@ episodes:
   - pos
   directions_declared:
   - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    EXX6.DE:
+    - pos
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
   direction_review_excluded:
     IEF: 'Release non identificata: la scheda parla genericamente di dati d''inflazione
       in fase di pausa Fed.'
@@ -117968,6 +119523,7 @@ episodes:
       di attività descritti come misti. Revisione Claude 2026-10-15.
   directions_local:
   - neg
+  - pos
   declared: true
   subthemes:
   - activity_growth
@@ -118010,9 +119566,11 @@ episodes:
   - hawkish_tilt
   - hicp
   - housing
+  - inflation_downside
   - inflation_print
   - inflation_surprise
   - inflation_surprises
+  - inflation_upside
   - inflation_upside_surprise
   - ism
   - ism_pmi
@@ -118050,7 +119608,7 @@ episodes:
   - inflation_print
   - ism
   - services
-  n_sources: 45
+  n_sources: 47
   events:
   - event_id: 2023-06-01:macro_data:-
     geo: ''
@@ -118259,10 +119817,23 @@ episodes:
     subthemes_local:
     - activity_growth
     - eurozone_release
+    - inflation_downside
     - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      EXX6.DE:
+      - pos
+      IEAG.AS:
+      - pos
     sources:
     - card:2026-08-31/news_06.md
     - card:2026-09-07/news_03.md
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     evidence:
     - source: card:2026-08-31/news_06.md
       subthemes_local:
@@ -118274,6 +119845,47 @@ episodes:
       - activity_growth
       - eurozone_release
       directions_by_reference: {}
+    - source: card:2026-12-02/news_04.md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EXX6.DE:
+        - pos
 - date: '2023-06-02'
   theme: macro_data
   direction: mixed
@@ -118916,6 +120528,190 @@ episodes:
         - neg
         ^GDAXI:
         - neg
+- date: '2023-06-29'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    EXX6.DE:
+    - neg
+    IEAG.AS:
+    - neg
+  direction_sources:
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2023-06-29:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      EXX6.DE:
+      - neg
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EXX6.DE:
+        - neg
+- date: '2023-06-30'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    IEAG.AS:
+    - pos
+    OAT_BUND_SPREAD:
+    - neg
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    OAT_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2023-06-30:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      IEAG.AS:
+      - pos
+      OAT_BUND_SPREAD:
+      - neg
+      - pos
+    sources:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        OAT_BUND_SPREAD:
+        - neg
+        - pos
 - date: '2023-07-12'
   theme: macro_data
   direction: mixed
@@ -119481,17 +121277,44 @@ episodes:
         - pos
 - date: '2023-07-28'
   theme: macro_data
-  direction: neg
+  direction: mixed
   directions:
   - neg
-  directions_declared: []
-  directions_local: []
-  declared: false
+  - pos
+  directions_declared:
+  - pos
+  directions_by_reference:
+    EXX6.DE:
+    - pos
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local:
+  - pos
+  declared: true
   subthemes:
   - boj_normalization
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - japan_tankan
-  subthemes_local: []
-  n_sources: 1
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 3
   events:
   - event_id: 2023-07-28:macro_data:-
     geo: ''
@@ -119502,6 +121325,54 @@ episodes:
     - source: card:2026-07-01/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+  - event_id: 2023-07-28:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EXX6.DE:
+      - pos
+      IEAG.AS:
+      - pos
+    sources:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EXX6.DE:
+        - pos
 - date: '2023-07-31'
   theme: macro_data
   direction: mixed
@@ -120425,23 +122296,42 @@ episodes:
   theme: macro_data
   direction: ''
   directions: []
-  directions_declared: []
+  directions_declared:
+  - neg
   directions_by_reference:
+    EXX6.DE:
+    - neg
     HG=F:
     - neg
+    IEAG.AS:
+    - neg
   direction_sources:
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     HG=F:
     - kb:PBOC e politica economica cinese — regime ed episodi storici (2022–2026)/PBOC
       e politica economica cinese — regime ed episodi storici (2022–2026).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
   directions_local:
   - neg
-  declared: false
+  declared: true
   subthemes:
   - china
   - cny
   - credit_channel
   - emerging_markets
+  - eurozone_release
   - fiscal_stimulus
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - monetary_policy
   - pboc
   - politburo
@@ -120449,8 +122339,11 @@ episodes:
   subthemes_local:
   - china
   - credit_stress
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
   - property_wealth
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2023-08-30:macro_data:-
     geo: ''
@@ -120473,6 +122366,45 @@ episodes:
       - property_wealth
       directions_by_reference:
         HG=F:
+        - neg
+  - event_id: 2023-08-30:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      EXX6.DE:
+      - neg
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EXX6.DE:
         - neg
 - date: '2023-08-31'
   theme: macro_data
@@ -121838,6 +123770,111 @@ episodes:
         IEF:
         - neg
         ^TNX:
+        - pos
+- date: '2023-11-30'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    EXX6.DE:
+    - pos
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2023-11-30:macro_data:-
+    geo: ''
+    subthemes_local: []
+    sources:
+    - card:2026-12-02/news_04.md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local: []
+      directions_by_reference: {}
+  - event_id: 2023-11-30:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      EXX6.DE:
+      - pos
+      IEAG.AS:
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EXX6.DE:
         - pos
 - date: '2023-12-07'
   theme: macro_data
@@ -129200,35 +131237,197 @@ episodes:
       directions_by_reference: {}
 - date: '2024-08-29'
   theme: macro_data
-  direction: ''
-  directions: []
-  directions_declared: []
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neg
+    - pos
+    EXX6.DE:
+    - pos
+    IEAG.AS:
+    - pos
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
   directions_local: []
-  declared: false
+  declared: true
   subthemes:
   - china_consumption
   - cny
   - deflation_risk
+  - eurozone_release
   - holiday_spending
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - platform_earnings
   - property_wealth
   - retail_sales
-  subthemes_local: []
-  n_sources: 1
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 3
   events:
   - event_id: 2024-08-29:macro_data:-
     geo: ''
     subthemes_local: []
     sources:
+    - card:2026-12-02/news_04.md
     - kb:Il consumatore cinese, domanda interna, e-commerce e trasmissione ai mercati
       (2011–2026)/ Il consumatore cinese- domanda interna, e-commerce e trasmissione
       ai mercati (2011–2026).md
     evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local: []
+      directions_by_reference: {}
     - source: kb:Il consumatore cinese, domanda interna, e-commerce e trasmissione
         ai mercati (2011–2026)/ Il consumatore cinese- domanda interna, e-commerce
         e trasmissione ai mercati (2011–2026).md
       subthemes_local: []
       directions_by_reference: {}
+  - event_id: 2024-08-29:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neg
+      - pos
+      EXX6.DE:
+      - pos
+      IEAG.AS:
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EXX6.DE:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+        - pos
+- date: '2024-08-30'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EURUSD=X:
+    - neutral
+    IEAG.AS:
+    - neutral
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  n_sources: 1
+  events:
+  - event_id: 2024-08-30:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neutral
+      IEAG.AS:
+      - neutral
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neutral
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neutral
 - date: '2024-08-31'
   theme: macro_data
   direction: neutral
@@ -130515,7 +132714,24 @@ episodes:
   - pos
   directions_declared:
   - neg
+  - neutral
   - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neutral
+    IEAG.AS:
+    - neutral
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
   direction_review_excluded:
     IEF: 'JOLTS sopra attese e ISM in contrazione nello stesso giorno del lancio missilistico
       iraniano su Israele: eventi simultanei di verso opposto.'
@@ -130560,6 +132776,7 @@ episodes:
   - eurozone
   - eurozone_activity
   - eurozone_inflation
+  - eurozone_release
   - ez_inflation
   - fed_path
   - fed_pivot
@@ -130580,9 +132797,11 @@ episodes:
   - housing
   - industrial
   - inflation
+  - inflation_downside
   - inflation_print
   - inflation_surprise
   - inflation_surprises
+  - inflation_upside
   - inflation_upside_surprise
   - investment
   - ism
@@ -130625,11 +132844,13 @@ episodes:
   - activity_growth
   - china_gdp
   - cny
+  - eurozone_release
+  - inflation_print
   - ism
   - labour_market
   - military_escalation
   - pmi
-  n_sources: 71
+  n_sources: 72
   events:
   - event_id: 2024-10-01:macro_data:-
     geo: ''
@@ -130966,6 +133187,42 @@ episodes:
       - china_gdp
       - cny
       directions_by_reference: {}
+  - event_id: 2024-10-01:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neutral
+      IEAG.AS:
+      - neutral
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neutral
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neutral
 - date: '2024-10-04'
   theme: macro_data
   direction: mixed
@@ -131786,6 +134043,81 @@ episodes:
       - activity_growth
       - japan_release
       directions_by_reference: {}
+- date: '2024-10-31'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BTP_BUND_SPREAD:
+    - pos
+    IEAG.AS:
+    - neg
+  direction_sources:
+    BTP_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2024-10-31:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      BTP_BUND_SPREAD:
+      - pos
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - pos
 - date: '2024-11-01'
   theme: macro_data
   direction: pos
@@ -132478,10 +134810,17 @@ episodes:
   theme: macro_data
   direction: ''
   directions: []
-  directions_declared: []
+  directions_declared:
+  - neg
+  - pos
   directions_by_reference:
     1482.T:
     - neg
+    BTP_BUND_SPREAD:
+    - pos
+    IEAG.AS:
+    - neg
+    - pos
     JPY=X:
     - neg
   direction_sources:
@@ -132490,6 +134829,16 @@ episodes:
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
       storici (2013–presente).md
+    BTP_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     JPY=X:
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
@@ -132503,10 +134852,14 @@ episodes:
       e la sorpresa non riguarda la Fed. Criterio ex ante, nessun prezzo consultato.
       Revisione Claude 2026-11-02.'
   directions_local: []
-  declared: false
+  declared: true
   subthemes:
+  - eurozone_release
   - gdp_surprise
   - household_spending
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - japan_cpi
   - japan_data
   - japan_release
@@ -132514,10 +134867,11 @@ episodes:
   - tankan
   - trade_balance
   subthemes_local:
+  - eurozone_release
   - inflation_print
   - inflation_upside
   - japan_release
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2024-11-29:macro_data:-
     geo: ''
@@ -132549,6 +134903,47 @@ episodes:
         - neg
         1482.T:
         - neg
+  - event_id: 2024-11-29:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      BTP_BUND_SPREAD:
+      - pos
+      IEAG.AS:
+      - neg
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - pos
 - date: '2024-12-06'
   theme: macro_data
   direction: mixed
@@ -133783,6 +136178,99 @@ episodes:
       - cny
       - tariff_escalation
       directions_by_reference: {}
+- date: '2025-01-07'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  directions_by_reference:
+    BTP_BUND_SPREAD:
+    - neg
+    EURUSD=X:
+    - neutral
+    IEAG.AS:
+    - neutral
+  direction_sources:
+    BTP_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 1
+  events:
+  - event_id: 2025-01-07:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      BTP_BUND_SPREAD:
+      - neg
+      EURUSD=X:
+      - neutral
+      IEAG.AS:
+      - neutral
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neutral
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neutral
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - neg
 - date: '2025-01-08'
   theme: macro_data
   direction: ''
@@ -134504,6 +136992,81 @@ episodes:
       - japan_release
       - rate_decision
       directions_by_reference: {}
+- date: '2025-02-03'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BTP_BUND_SPREAD:
+    - pos
+    IEAG.AS:
+    - neg
+  direction_sources:
+    BTP_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2025-02-03:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      BTP_BUND_SPREAD:
+      - pos
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - pos
 - date: '2025-02-05'
   theme: macro_data
   direction: ''
@@ -137891,9 +140454,26 @@ episodes:
   - neg
   - neutral
   - pos
-  directions_declared: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EURUSD=X:
+    - neutral
+    IEAG.AS:
+    - neutral
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
   directions_local: []
-  declared: false
+  declared: true
   subthemes:
   - china
   - china_inflation
@@ -137906,10 +140486,14 @@ episodes:
   - emerging_markets
   - employment_beat
   - energy_passthrough
+  - eurozone_release
   - fed_pricing
   - growth_miss
   - hawkish_tilt
   - inflation
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - inflation_upside_surprise
   - jobs_miss
   - labor_market
@@ -137921,8 +140505,10 @@ episodes:
   - trade_surplus
   - us
   - us_cpi
-  subthemes_local: []
-  n_sources: 12
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  n_sources: 13
   events:
   - event_id: 2025-07-01:macro_data:-
     geo: ''
@@ -137977,6 +140563,42 @@ episodes:
     - source: card:2026-08-13/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+  - event_id: 2025-07-01:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neutral
+      IEAG.AS:
+      - neutral
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neutral
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neutral
 - date: '2025-07-08'
   theme: macro_data
   direction: neg
@@ -138294,8 +140916,12 @@ episodes:
   directions_by_reference:
     DX-Y.NYB:
     - neg
+    EURUSD=X:
+    - pos
     GC=F:
     - pos
+    IEAG.AS:
+    - neg
     IEF:
     - pos
     ^FVX:
@@ -138311,11 +140937,21 @@ episodes:
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     GC=F:
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
     IEF:
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
@@ -138341,8 +140977,12 @@ episodes:
   subthemes:
   - benchmark_revisions
   - energy_shock_2026
+  - eurozone_release
   - fed_path_repricing
   - good_news_is_bad_news
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - ism_manufacturing
   - ism_services
   - nonfarm_payrolls
@@ -138350,9 +140990,12 @@ episodes:
   - stagflation_divergence
   - wage_inflation
   subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
   - labour_market
   - nfp
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2025-08-01:macro_data:-
     geo: ''
@@ -138439,6 +141082,45 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neg
+        - pos
+  - event_id: 2025-08-01:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      EURUSD=X:
+      - pos
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EURUSD=X:
         - pos
 - date: '2025-08-12'
   theme: macro_data
@@ -139026,6 +141708,81 @@ episodes:
         EURUSD=X:
         - pos
         ^GDAXI:
+        - pos
+- date: '2025-09-02'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - pos
+    IEAG.AS:
+    - neg
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  - inflation_upside
+  n_sources: 1
+  events:
+  - event_id: 2025-09-02:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    - inflation_upside
+    directions_by_reference:
+      EURUSD=X:
+      - pos
+      IEAG.AS:
+      - neg
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        IEAG.AS:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        EURUSD=X:
         - pos
 - date: '2025-09-11'
   theme: macro_data
@@ -140058,6 +142815,76 @@ episodes:
         - pos
         CNY=X:
         - neg
+- date: '2025-10-31'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EURUSD=X:
+    - neutral
+    IEAG.AS:
+    - neutral
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  n_sources: 1
+  events:
+  - event_id: 2025-10-31:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neutral
+      IEAG.AS:
+      - neutral
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neutral
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neutral
 - date: '2025-11-11'
   theme: macro_data
   direction: pos
@@ -150243,6 +153070,278 @@ episodes:
         - neutral
         ^TNX:
         - neutral
+- date: '2026-11-27'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BONO_BUND_SPREAD:
+    - neg
+    IEAG.AS:
+    - pos
+    OAT_BUND_SPREAD:
+    - neg
+  direction_sources:
+    BONO_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    OAT_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 2
+  events:
+  - event_id: 2026-11-27:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      BONO_BUND_SPREAD:
+      - neg
+      IEAG.AS:
+      - pos
+      OAT_BUND_SPREAD:
+      - neg
+    sources:
+    - card:2026-12-02/news_04.md
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: card:2026-12-02/news_04.md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        OAT_BUND_SPREAD:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        BONO_BUND_SPREAD:
+        - neg
+- date: '2026-11-30'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTP_BUND_SPREAD:
+    - neutral
+    IEAG.AS:
+    - neutral
+  direction_sources:
+    BTP_BUND_SPREAD:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_print
+  n_sources: 1
+  events:
+  - event_id: 2026-11-30:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_print
+    directions_by_reference:
+      BTP_BUND_SPREAD:
+      - neutral
+      IEAG.AS:
+      - neutral
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - neutral
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_print
+      directions_by_reference:
+        BTP_BUND_SPREAD:
+        - neutral
+- date: '2026-12-01'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EURUSD=X:
+    - neg
+    EXX6.DE:
+    - pos
+    IEAG.AS:
+    - pos
+  direction_sources:
+    EURUSD=X:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    EXX6.DE:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    IEAG.AS:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  subthemes_local:
+  - eurozone_release
+  - inflation_downside
+  - inflation_print
+  n_sources: 1
+  events:
+  - event_id: 2026-12-01:macro_data:eurozone_release
+    geo: eurozone_release
+    subthemes_local:
+    - eurozone_release
+    - inflation_downside
+    - inflation_print
+    directions_by_reference:
+      EURUSD=X:
+      - neg
+      EXX6.DE:
+      - pos
+      IEAG.AS:
+      - pos
+    sources:
+    - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+      trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+      euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+      (2011–presente).md
+    evidence:
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        IEAG.AS:
+        - pos
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EURUSD=X:
+        - neg
+    - source: kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
+        trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
+        euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
+        (2011–presente).md
+      subthemes_local:
+      - eurozone_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        EXX6.DE:
+        - pos
 - date: '1994-02-04'
   theme: monetary_policy
   direction: neg
