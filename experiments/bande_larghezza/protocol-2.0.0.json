@@ -1,0 +1,19 @@
+{
+  "protocol_version": "2.0.0",
+  "experiment": "Banda del seguito: analoghi contro distribuzione propria dell'asset, test in avanti",
+  "registered_at": "2026-12-02",
+  "motivation": "Analisi esplorativa del 2026-12-02 (montecarlo.py, analoghi_vol.py): con N≈8 la banda p25-p75 degli analoghi è dominata dal rumore di campionamento e il suo centro non mostra informazione sul seguito; la banda B dell'asset ha IS più basso di ~10% in tre periodi. Tutto già visto: serve una verifica su righe nuove.",
+  "rows": "daily_analysis/forecast_ledger.csv: uso=descrittiva, registration=live, ingestion_status != quarantine, '@' non nello scenario, realized_return/hist_p25/hist_p75 presenti, hist_p75 > hist_p25, made_date >= 2026-12-03",
+  "bands": {
+    "A": "banda attuale [hist_p25, hist_p75]",
+    "B": "p25-p75 dei rendimenti a h sedute dell'asset con ancora nelle 250 sedute prima di made_date (event_study.compute_returns, as_of=made_date)",
+    "B125": "centro di B, mezza ampiezza di B x 1,25",
+    "BA": "centro di B, mezza ampiezza degli analoghi ricostruiti dal comando della scheda e normalizzati: rendimento x σ60(oggi)/σ60(ancora dell'analogo), σ60 sui rendimenti a 1 seduta arrivati prima dell'ancora (analoghi_vol.py); righe non ricostruibili escluse da tutte le bande"
+  },
+  "unit": "IS normalizzato = interval score della banda al 50% (alpha=0,5) / (2 x mezza ampiezza di B); media per riga dentro il giorno, poi media sui giorni. Bootstrap per giorno, 10000 ricampionamenti, seed 20261203, IC 95% percentile.",
+  "primary": "IS(B) − IS(A)",
+  "decision": "B sostituisce A come banda del seguito nelle schede (decisione del maintainer) solo se IS(B) − IS(A) < 0 con IC 95% tutto sotto 0. B125 e BA sono secondarie: una sostituisce B solo se batte B con IC tutto sotto 0.",
+  "secondary": ["copertura di ciascuna banda", "risultati per orizzonte", "IS(B) − IS(A) senza CNY=X"],
+  "stop": "si valuta quando ci sono almeno 40 giorni di test con righe mature a tutti gli orizzonti (indicativamente fine gennaio 2027); nessuna lettura intermedia",
+  "caveat": "N_eff ≈ numero di giorni. La copertura di tutte le bande dipende dal regime di volatilità del periodo."
+}
