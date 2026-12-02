@@ -99,6 +99,8 @@ Aggiornato: 2026-08-30
 - **Deciso** — analoghi stretti per default, senza ampliamento per raggiungere N; conflitti direzionali esclusi. `--as-of` limita gli esiti osservabili.
 - **Deciso** — scorecard per uso/provenienza e asset/orizzonte, con benchmark sugli stessi casi; niente semafori basati sul 50%.
 - **Prossimo passo** — osservare le coorti live mature prima di giudicare il miglioramento. Regimi strutturati e identità univoca delle release restano da implementare.
+- **Osservato (02/12)** — bande p25–p75 delle descrittive live sotto il nominale; allargarle è scartato (`references/esperimenti_scartati.md`). Esplorativo: con N≈8 il rumore di campionamento domina, il centro degli analoghi non mostra informazione sul seguito, la banda dell'asset B (250 sedute) ha IS più basso in tre periodi. Numeri: `experiments/bande_larghezza/montecarlo.py`, `analoghi_vol.py`.
+- **In corso** — test in avanti pre-registrato `experiments/bande_larghezza/protocol-2.0.0.json` (A contro B, B×1,25, centro B + ampiezza analoghi normalizzati), righe dal 03/12/2026, una sola lettura con ≥40 giorni maturi. Valutazione automatica: task programmato `verifica-test-bande-seguito`, 27/01/2027 09:30. Le schede non cambiano finché il maintainer non decide sull'esito.
 
 Metodo: [references/leggere_lo_scorecard.md](references/leggere_lo_scorecard.md)
 
