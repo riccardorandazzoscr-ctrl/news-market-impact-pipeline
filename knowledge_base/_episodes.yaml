@@ -1,5 +1,5 @@
-generated_at: '2026-12-01T10:02:34'
-num_episodes: 1887
+generated_at: '2026-12-02T08:02:03'
+num_episodes: 1919
 episodes:
 - date: '1984-01-01'
   theme: commodity_energy
@@ -3923,6 +3923,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -3975,7 +3976,7 @@ episodes:
   - shipping_chokepoint
   - supply_disruption
   - upstream_export_strike
-  n_sources: 62
+  n_sources: 63
   events:
   - event_id: 2019-05-13:commodity_energy:-
     geo: ''
@@ -4053,6 +4054,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -4414,6 +4416,14 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -4578,6 +4588,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -4649,7 +4660,7 @@ episodes:
   - military_escalation
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 62
+  n_sources: 63
   events:
   - event_id: 2019-06-13:commodity_energy:-
     geo: ''
@@ -4724,6 +4735,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -5092,6 +5104,15 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
         effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
         e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto
@@ -5178,6 +5199,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5205,7 +5227,7 @@ episodes:
   - hormuz
   - iran
   - military_escalation
-  n_sources: 22
+  n_sources: 23
   events:
   - event_id: 2019-06-20:commodity_energy:-
     geo: ''
@@ -5238,6 +5260,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5390,6 +5413,14 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -5976,6 +6007,7 @@ episodes:
     - card:2026-11-24/news_02.md
     - card:2026-11-25/news_01.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6004,7 +6036,7 @@ episodes:
   - iran
   - military_escalation
   - shipping_chokepoint
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2019-07-22:commodity_energy:-
     geo: ''
@@ -6030,6 +6062,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-27/news_01.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6137,6 +6170,14 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -26651,6 +26692,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -26700,7 +26742,7 @@ episodes:
   - negotiation_track
   - priced_conflict
   - shipping_chokepoint
-  n_sources: 57
+  n_sources: 58
   events:
   - event_id: 2026-03-27:commodity_energy:-
     geo: ''
@@ -26770,6 +26812,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -27163,6 +27206,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -29652,6 +29704,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:iran_hormuz/compass_artifact_wf-57769786-924f-41b7-8c1e-36177b05bebd_text_markdown.md
     CRACK_321:
     - card:2026-10-17/news_02.md
@@ -29719,7 +29772,7 @@ episodes:
   - refinery_products
   - refinery_strike
   - shipping_chokepoint
-  n_sources: 46
+  n_sources: 47
   events:
   - event_id: 2026-04-18:commodity_energy:-
     geo: ''
@@ -29783,6 +29836,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-29/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -30016,6 +30070,15 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - infrastructure_attack
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra
         Russia-Ucraina) regime ed episodi storici (2022–2026)/Attacchi alle raffinerie
         e alla capacità di raffinazione russa (guerra Russia-Ucraina)- regime ed
@@ -30093,6 +30156,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -30152,7 +30216,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_return
-  n_sources: 43
+  n_sources: 44
   events:
   - event_id: 2026-04-20:commodity_energy:-
     geo: ''
@@ -30213,6 +30277,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -30522,6 +30587,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -34152,6 +34225,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34182,7 +34256,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 16
+  n_sources: 17
   events:
   - event_id: 2026-06-29:commodity_energy:-
     geo: ''
@@ -34212,6 +34286,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34337,6 +34412,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -34657,6 +34740,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34712,7 +34796,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 43
+  n_sources: 44
   events:
   - event_id: 2026-07-07:commodity_energy:-
     geo: ''
@@ -34772,6 +34856,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35101,6 +35186,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -35545,6 +35639,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35590,7 +35685,7 @@ episodes:
   - sanctions
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 41
+  n_sources: 42
   events:
   - event_id: 2026-07-13:commodity_energy:-
     geo: ''
@@ -35644,6 +35739,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35951,6 +36047,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - sanctions
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -36688,6 +36793,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36717,7 +36823,7 @@ episodes:
   - iran
   - military_escalation
   - priced_conflict
-  n_sources: 12
+  n_sources: 13
   events:
   - event_id: 2026-08-31:commodity_energy:-
     geo: ''
@@ -36741,6 +36847,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36829,6 +36936,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -37273,6 +37389,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -37334,7 +37451,7 @@ episodes:
   - refinery_products
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 31
+  n_sources: 32
   events:
   - event_id: 2026-09-09:commodity_energy:-
     geo: ''
@@ -37383,6 +37500,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -37629,6 +37747,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -39792,6 +39920,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -39824,7 +39953,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 18
+  n_sources: 19
   events:
   - event_id: 2026-11-05:commodity_energy:-
     geo: ''
@@ -39857,6 +39986,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -40011,6 +40141,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -40065,6 +40205,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -40097,7 +40238,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 18
+  n_sources: 19
   events:
   - event_id: 2026-11-06:commodity_energy:-
     geo: ''
@@ -40130,6 +40271,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
+    - card:2026-12-02/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -40283,6 +40425,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-11-30/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-02/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -54033,6 +54185,79 @@ episodes:
         episodi storici (2010–2026).md'
       subthemes_local: []
       directions_by_reference: {}
+- date: '2012-08-16'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - social_unrest
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2012-08-16:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - social_unrest
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - social_unrest
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - social_unrest
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
 - date: '2012-11-07'
   theme: geopolitical
   direction: neg
@@ -54720,6 +54945,78 @@ episodes:
         episodi storici (2010–2026).md'
       subthemes_local: []
       directions_by_reference: {}
+- date: '2014-05-08'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EZA:
+    - neutral
+    ZAR=X:
+    - neutral
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2014-05-08:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neutral
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neutral
 - date: '2014-05-20'
   theme: geopolitical
   direction: ''
@@ -55751,6 +56048,228 @@ episodes:
     - source: card:2026-08-24/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2015-11-05'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - sanctions
+  - south_africa
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2015-11-05:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - sanctions
+    - south_africa
+    - tariff_escalation
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - sanctions
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        EZA:
+        - neg
+- date: '2015-12-09'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2015-12-09:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
+- date: '2015-12-14'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - pos
+    ZAR=X:
+    - neg
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2015-12-14:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - pos
+      ZAR=X:
+      - neg
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neg
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - pos
 - date: '2015-12-21'
   theme: geopolitical
   direction: neutral
@@ -55841,6 +56360,59 @@ episodes:
       directions_by_reference:
         ^STOXX50E:
         - neg
+- date: '2016-01-11'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    ZAR=X:
+    - neutral
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - south_africa
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2016-01-11:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - south_africa
+    - tariff_escalation
+    directions_by_reference:
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        ZAR=X:
+        - neutral
 - date: '2016-01-19'
   theme: geopolitical
   direction: mixed
@@ -56320,6 +56892,90 @@ episodes:
     - source: card:2026-07-20/news_02.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2016-08-04'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EZA:
+    - neutral
+    ZAR=X:
+    - neutral
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2016-08-04:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neutral
+  - event_id: 2016-08-04:geopolitical:britain_release
+    geo: britain_release
+    subthemes_local:
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
 - date: '2016-10-02'
   theme: geopolitical
   direction: ''
@@ -56825,6 +57481,79 @@ episodes:
       - brexit
       - gbp
       directions_by_reference: {}
+- date: '2017-03-27'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2017-03-27:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
 - date: '2017-03-29'
   theme: geopolitical
   direction: ''
@@ -56880,6 +57609,135 @@ episodes:
       directions_by_reference:
         GBPUSD=X:
         - neg
+- date: '2017-03-31'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2017-03-31:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
+- date: '2017-04-03'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    ZAR=X:
+    - pos
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  - sovereign_rating
+  n_sources: 1
+  events:
+  - event_id: 2017-04-03:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    - sovereign_rating
+    directions_by_reference:
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      - sovereign_rating
+      directions_by_reference:
+        ZAR=X:
+        - pos
 - date: '2017-06-08'
   theme: geopolitical
   direction: neutral
@@ -57200,6 +58058,162 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - pos
+- date: '2017-11-27'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    - pos
+    ZAR=X:
+    - neg
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - south_africa
+  - sovereign_rating
+  n_sources: 1
+  events:
+  - event_id: 2017-11-27:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - south_africa
+    - sovereign_rating
+    directions_by_reference:
+      EZA:
+      - neg
+      - pos
+      ZAR=X:
+      - neg
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - sovereign_rating
+      directions_by_reference:
+        ZAR=X:
+        - neg
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - sovereign_rating
+      directions_by_reference:
+        EZA:
+        - neg
+        - pos
+- date: '2017-12-18'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - pos
+    ZAR=X:
+    - neg
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2017-12-18:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - pos
+      ZAR=X:
+      - neg
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neg
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - pos
 - date: '2017-12-22'
   theme: geopolitical
   direction: neutral
@@ -57356,6 +58370,78 @@ episodes:
       subthemes_local:
       - tariff_escalation
       directions_by_reference: {}
+- date: '2018-02-15'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EZA:
+    - neutral
+    ZAR=X:
+    - neutral
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2018-02-15:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neutral
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neutral
 - date: '2018-03-01'
   theme: geopolitical
   direction: neg
@@ -59601,6 +60687,78 @@ episodes:
         - neg
         ^VIX:
         - pos
+- date: '2019-05-09'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EZA:
+    - neutral
+    ZAR=X:
+    - neutral
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2019-05-09:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neutral
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neutral
 - date: '2019-05-10'
   theme: geopolitical
   direction: neg
@@ -63369,6 +64527,78 @@ episodes:
       - boe
       - gbp
       directions_by_reference: {}
+- date: '2020-03-30'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EZA:
+    - neutral
+    ZAR=X:
+    - neutral
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - south_africa
+  - sovereign_rating
+  n_sources: 1
+  events:
+  - event_id: 2020-03-30:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - south_africa
+    - sovereign_rating
+    directions_by_reference:
+      EZA:
+      - neutral
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - sovereign_rating
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - sovereign_rating
+      directions_by_reference:
+        EZA:
+        - neutral
 - date: '2020-04-21'
   theme: geopolitical
   direction: pos
@@ -64452,6 +65682,132 @@ episodes:
         LatAm e nazionalismo delle risorse- rame e litio (2018–2026).md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2021-07-12'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - social_unrest
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2021-07-12:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - social_unrest
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - social_unrest
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - social_unrest
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
+- date: '2021-11-04'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    ZAR=X:
+    - neutral
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2021-11-04:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
 - date: '2021-12-19'
   theme: geopolitical
   direction: mixed
@@ -68877,6 +70233,79 @@ episodes:
         — regime ed episodi storici (2013–presente).md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2022-12-01'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2022-12-01:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
 - date: '2022-12-05'
   theme: geopolitical
   direction: mixed
@@ -68887,6 +70316,22 @@ episodes:
   directions_declared:
   - neg
   - pos
+  directions_by_reference:
+    EZA:
+    - pos
+    ZAR=X:
+    - neg
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
   direction_review_excluded:
     BZ=F: 'La riga dice ''Ampiamente atteso (annunciato da ~6 mesi)'': con la regola
       della sorpresa (2026-09-23) il verso del meccanismo non vale e la riga non dice
@@ -68896,7 +70341,9 @@ episodes:
   - pos
   declared: true
   subthemes:
+  - cabinet_shock
   - commodity_energy
+  - election_risk
   - energy_attrition
   - energy_channel
   - energy_supply_shock
@@ -68916,17 +70363,30 @@ episodes:
   - sanctions
   - sanctions_regime
   - shadow_fleet
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
   - ukraine
   subthemes_local:
+  - cabinet_shock
   - price_cap
   - sanctions
-  n_sources: 8
+  - south_africa
+  n_sources: 9
   events:
   - event_id: 2022-12-05:geopolitical:-
     geo: ''
     subthemes_local:
+    - cabinet_shock
     - price_cap
     - sanctions
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - pos
+      ZAR=X:
+      - neg
     sources:
     - card:2026-06-19/news_02.md
     - card:2026-06-20/news_02.md
@@ -68935,6 +70395,10 @@ episodes:
     - card:2026-07-23/news_02.md
     - card:2026-08-24/news_01.md
     - card:2026-08-25/news_01.md
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     - kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi datati
       per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime sanzioni
       — mappa di episodi datati per event study (2022–2026).md
@@ -68964,6 +70428,26 @@ episodes:
       subthemes_local:
       - sanctions
       directions_by_reference: {}
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neg
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - pos
     - source: kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi
         datati per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime
         sanzioni — mappa di episodi datati per event study (2022–2026).md
@@ -69005,6 +70489,59 @@ episodes:
     - source: kb:brexit/brexit_dynamics.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2022-12-13'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    ZAR=X:
+    - neutral
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2022-12-13:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
 - date: '2022-12-22'
   theme: geopolitical
   direction: mixed
@@ -70033,6 +71570,79 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference: {}
+- date: '2023-05-11'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - sanctions
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2023-05-11:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - sanctions
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - sanctions
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - sanctions
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
 - date: '2023-05-17'
   theme: geopolitical
   direction: pos
@@ -73673,28 +75283,60 @@ episodes:
   direction: neg
   directions:
   - neg
-  directions_declared: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EZA:
+    - neutral
+    ZAR=X:
+    - neutral
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
   directions_local: []
-  declared: false
+  declared: true
   subthemes:
   - brazil
+  - cabinet_shock
   - commodity_supply
   - commodity_supply_shock
   - copper
   - critical_minerals
+  - election_risk
   - em_political_risk
   - latam_election
   - latam_elections
   - lithium
   - mining_policy
   - resource_nationalism
+  - social_unrest
+  - south_africa
+  - sovereign_rating
   - supply_chain
-  subthemes_local: []
-  n_sources: 5
+  - tariff_escalation
+  subthemes_local:
+  - election_risk
+  - south_africa
+  n_sources: 6
   events:
   - event_id: 2024-06-03:geopolitical:-
     geo: ''
-    subthemes_local: []
+    subthemes_local:
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neutral
+      ZAR=X:
+      - neutral
     sources:
     - card:2026-06-08/news_04.md
     - card:2026-08-05/news_04.md
@@ -73702,6 +75344,10 @@ episodes:
     - card:2026-08-15/news_05.md
     - kb:Elezioni LatAm e nazionalismo delle risorse, rame e litio (2018–2026)/Elezioni
       LatAm e nazionalismo delle risorse- rame e litio (2018–2026).md
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     evidence:
     - source: card:2026-06-08/news_04.md
       subthemes_local: []
@@ -73719,6 +75365,163 @@ episodes:
         LatAm e nazionalismo delle risorse- rame e litio (2018–2026).md
       subthemes_local: []
       directions_by_reference: {}
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neutral
+- date: '2024-06-05'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    ZAR=X:
+    - neg
+    - pos
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2024-06-05:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      ZAR=X:
+      - neg
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neg
+        - pos
+- date: '2024-06-14'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - pos
+    ZAR=X:
+    - neg
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2024-06-14:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - pos
+      ZAR=X:
+      - neg
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neg
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - pos
 - date: '2024-06-17'
   theme: geopolitical
   direction: neg
@@ -76470,6 +78273,83 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neg
+- date: '2025-02-03'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - sanctions
+  - south_africa
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2025-02-03:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - sanctions
+    - south_africa
+    - tariff_escalation
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - sanctions
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - sanctions
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        EZA:
+        - neg
 - date: '2025-02-06'
   theme: geopolitical
   direction: neutral
@@ -76870,6 +78750,79 @@ episodes:
         TTF=F:
         - neg
         - pos
+- date: '2025-02-19'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2025-02-19:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
 - date: '2025-02-24'
   theme: geopolitical
   direction: mixed
@@ -77838,8 +79791,12 @@ episodes:
   directions_by_reference:
     BZ=F:
     - pos
+    EZA:
+    - neg
     IYT:
     - neg
+    - pos
+    ZAR=X:
     - pos
   direction_sources:
     BZ=F:
@@ -77847,15 +79804,27 @@ episodes:
       del Mar Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente)/Houthi_
       attacchi alle infrastrutture energetiche saudite ed emiratine e crisi del Mar
       Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente).md
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     IYT:
     - kb:Houthi_ attacchi alle infrastrutture energetiche saudite ed emiratine e crisi
       del Mar Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente)/Houthi_
       attacchi alle infrastrutture energetiche saudite ed emiratine e crisi del Mar
       Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
   directions_local: []
   declared: true
   subthemes:
+  - cabinet_shock
   - de_escalation
+  - election_risk
   - freight_rates
   - houthi
   - infrastructure_attack
@@ -77867,12 +79836,18 @@ episodes:
   - physical_damage
   - refinery_products
   - shipping_chokepoint
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
   subthemes_local:
   - houthi
   - iran
   - military_escalation
+  - sanctions
   - shipping_chokepoint
-  n_sources: 2
+  - south_africa
+  n_sources: 3
   events:
   - event_id: 2025-03-17:geopolitical:-
     geo: ''
@@ -77880,12 +79855,18 @@ episodes:
     - houthi
     - iran
     - military_escalation
+    - sanctions
     - shipping_chokepoint
+    - south_africa
     directions_by_reference:
       BZ=F:
       - pos
+      EZA:
+      - neg
       IYT:
       - neg
+      - pos
+      ZAR=X:
       - pos
     sources:
     - card:2026-10-22/news_01.md
@@ -77893,6 +79874,10 @@ episodes:
       del Mar Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente)/Houthi_
       attacchi alle infrastrutture energetiche saudite ed emiratine e crisi del Mar
       Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente).md
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     evidence:
     - source: card:2026-10-22/news_01.md
       subthemes_local: []
@@ -77921,6 +79906,26 @@ episodes:
         IYT:
         - neg
         - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - sanctions
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - sanctions
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
 - date: '2025-03-18'
   theme: geopolitical
   direction: neg
@@ -78519,34 +80524,73 @@ episodes:
   - neg
   directions_declared:
   - neg
+  - pos
   directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
     ^GSPC:
     - neg
+    ^VIX:
+    - pos
   direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     ^GSPC:
     - card:2026-11-25/news_02.md
+    ^VIX:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
   directions_local:
   - neg
   declared: true
   subthemes:
+  - cabinet_shock
+  - election_risk
   - sec_301
+  - social_unrest
+  - south_africa
+  - sovereign_rating
   - tariff_escalation
   - trade_war
   subthemes_local:
+  - south_africa
   - tariff_escalation
   - trade_war
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2025-04-03:geopolitical:-
     geo: ''
     subthemes_local:
+    - south_africa
     - tariff_escalation
     - trade_war
     directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
       ^GSPC:
       - neg
+      ^VIX:
+      - pos
     sources:
     - card:2026-11-25/news_02.md
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     evidence:
     - source: card:2026-11-25/news_02.md
       subthemes_local:
@@ -78555,6 +80599,36 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neg
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        EZA:
+        - neg
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        ^VIX:
+        - pos
 - date: '2025-04-04'
   theme: geopolitical
   direction: mixed
@@ -79882,6 +81956,66 @@ episodes:
       directions_by_reference:
         BZ=F:
         - neutral
+- date: '2025-05-21'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    ZAR=X:
+    - neg
+    - pos
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - negotiation_track
+  - sanctions
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2025-05-21:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - negotiation_track
+    - sanctions
+    - south_africa
+    directions_by_reference:
+      ZAR=X:
+      - neg
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - negotiation_track
+      - sanctions
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neg
+        - pos
 - date: '2025-05-28'
   theme: geopolitical
   direction: ''
@@ -81458,24 +83592,39 @@ episodes:
   - pos
   directions_declared:
   - neg
+  - neutral
   - pos
   directions_by_reference:
     BZ=F:
     - pos
+    EZA:
+    - neutral
     IYT:
     - neg
     - pos
+    ZAR=X:
+    - neutral
   direction_sources:
     BZ=F:
     - kb:Houthi_ attacchi alle infrastrutture energetiche saudite ed emiratine e crisi
       del Mar Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente)/Houthi_
       attacchi alle infrastrutture energetiche saudite ed emiratine e crisi del Mar
       Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente).md
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     IYT:
     - kb:Houthi_ attacchi alle infrastrutture energetiche saudite ed emiratine e crisi
       del Mar Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente)/Houthi_
       attacchi alle infrastrutture energetiche saudite ed emiratine e crisi del Mar
       Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
   direction_review_excluded:
     ^GSPC: 'Riga regionale ASEAN (valute e azionario locali): nessun canale dichiarato
       verso ^GSPC. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-11-25.'
@@ -81485,9 +83634,11 @@ episodes:
   subthemes:
   - asean
   - border_dispute
+  - cabinet_shock
   - cambodia
   - coup
   - de_escalation
+  - election_risk
   - emerging_markets
   - freight_rates
   - houthi
@@ -81504,8 +83655,11 @@ episodes:
   - physical_damage
   - refinery_products
   - shipping_chokepoint
+  - social_unrest
+  - south_africa
   - south_china_sea
   - south_east_asia
+  - sovereign_rating
   - tariff_escalation
   - tariff_leverage
   - thailand
@@ -81514,9 +83668,10 @@ episodes:
   - military_escalation
   - physical_damage
   - shipping_chokepoint
+  - south_africa
   - tariff_escalation
   - thailand
-  n_sources: 4
+  n_sources: 5
   events:
   - event_id: 2025-07-07:geopolitical:-
     geo: ''
@@ -81525,14 +83680,19 @@ episodes:
     - military_escalation
     - physical_damage
     - shipping_chokepoint
+    - south_africa
     - tariff_escalation
     - thailand
     directions_by_reference:
       BZ=F:
       - pos
+      EZA:
+      - neutral
       IYT:
       - neg
       - pos
+      ZAR=X:
+      - neutral
     sources:
     - card:2026-08-26/news_05.md
     - card:2026-10-22/news_01.md
@@ -81543,6 +83703,10 @@ episodes:
       del Mar Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente)/Houthi_
       attacchi alle infrastrutture energetiche saudite ed emiratine e crisi del Mar
       Rosso, trasmissione a greggio, prodotti, trasporti e gas (2015-presente).md
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     evidence:
     - source: card:2026-08-26/news_05.md
       subthemes_local:
@@ -81582,6 +83746,26 @@ episodes:
         IYT:
         - neg
         - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        EZA:
+        - neutral
 - date: '2025-07-08'
   theme: geopolitical
   direction: mixed
@@ -82378,7 +84562,17 @@ episodes:
   directions:
   - pos
   directions_declared:
+  - neutral
   - pos
+  directions_by_reference:
+    ZAR=X:
+    - neutral
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
   direction_review_excluded:
     TTF=F: 'Trattativa commerciale: nessun canale verso offerta o premio di rischio
       del gas europeo. Criterio ex ante, nessun prezzo consultato. Revisione Claude
@@ -82393,17 +84587,22 @@ episodes:
   - asean
   - black_sea
   - border_dispute
+  - cabinet_shock
   - cambodia
   - coup
   - de_escalation
+  - election_risk
   - emerging_markets
   - indonesia
   - maritime_dispute
   - myanmar
   - negotiation_track
   - philippines
+  - social_unrest
+  - south_africa
   - south_china_sea
   - south_east_asia
+  - sovereign_rating
   - tariff_escalation
   - tariff_leverage
   - thailand
@@ -82413,9 +84612,10 @@ episodes:
   - border_dispute
   - de_escalation
   - negotiation_track
+  - south_africa
   - tariff_escalation
   - thailand
-  n_sources: 6
+  n_sources: 7
   events:
   - event_id: 2025-08-01:geopolitical:-
     geo: ''
@@ -82425,8 +84625,12 @@ episodes:
     - border_dispute
     - de_escalation
     - negotiation_track
+    - south_africa
     - tariff_escalation
     - thailand
+    directions_by_reference:
+      ZAR=X:
+      - neutral
     sources:
     - card:2026-08-26/news_05.md
     - card:2026-09-04/news_05.md
@@ -82436,6 +84640,10 @@ episodes:
     - 'kb:ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
       (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi
       storici (2010–2026).md'
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
     evidence:
     - source: card:2026-08-26/news_05.md
       subthemes_local:
@@ -82469,6 +84677,17 @@ episodes:
       - tariff_escalation
       - thailand
       directions_by_reference: {}
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - negotiation_track
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        ZAR=X:
+        - neutral
 - date: '2025-08-07'
   theme: geopolitical
   direction: neg
@@ -88895,6 +91114,79 @@ episodes:
       - britain_release
       - election_risk
       directions_by_reference: {}
+- date: '2026-05-08'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    EZA:
+    - neg
+    ZAR=X:
+    - pos
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2026-05-08:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neg
+      ZAR=X:
+      - pos
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - pos
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neg
 - date: '2026-05-19'
   theme: geopolitical
   direction: neg
@@ -90708,6 +93000,59 @@ episodes:
         (2016–2026).md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2026-06-30'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    ZAR=X:
+    - neutral
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - social_unrest
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2026-06-30:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - social_unrest
+    - south_africa
+    directions_by_reference:
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - social_unrest
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
 - date: '2026-07-08'
   theme: geopolitical
   direction: mixed
@@ -91322,6 +93667,59 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neg
+- date: '2026-07-24'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    ZAR=X:
+    - neutral
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2026-07-24:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
 - date: '2026-07-27'
   theme: geopolitical
   direction: ''
@@ -93636,6 +96034,256 @@ episodes:
       directions_by_reference:
         EEM:
         - neutral
+- date: '2026-11-02'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    ZAR=X:
+    - neutral
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - south_africa
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2026-11-02:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - south_africa
+    - tariff_escalation
+    directions_by_reference:
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - south_africa
+      - tariff_escalation
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+- date: '2026-11-05'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EZA:
+    - neutral
+    ZAR=X:
+    - neutral
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2026-11-05:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neutral
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neutral
+- date: '2026-11-09'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    EZA:
+    - neutral
+    ZAR=X:
+    - neutral
+  direction_sources:
+    EZA:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - election_risk
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2026-11-09:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - election_risk
+    - south_africa
+    directions_by_reference:
+      EZA:
+      - neutral
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - election_risk
+      - south_africa
+      directions_by_reference:
+        EZA:
+        - neutral
+- date: '2026-11-25'
+  theme: geopolitical
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    ZAR=X:
+    - neutral
+  direction_sources:
+    ZAR=X:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - cabinet_shock
+  - election_risk
+  - social_unrest
+  - south_africa
+  - sovereign_rating
+  - tariff_escalation
+  subthemes_local:
+  - cabinet_shock
+  - south_africa
+  n_sources: 1
+  events:
+  - event_id: 2026-11-25:geopolitical:-
+    geo: ''
+    subthemes_local:
+    - cabinet_shock
+    - south_africa
+    directions_by_reference:
+      ZAR=X:
+      - neutral
+    sources:
+    - kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra elezioni,
+      crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+      politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi di
+      governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+    evidence:
+    - source: kb:Rischio politico e commerciale del Sudafrica_ rand e azionario tra
+        elezioni, crisi di governo, rating e rapporti con gli Stati Uniti (2011–presente)/Rischio
+        politico e commerciale del Sudafrica_ rand e azionario tra elezioni, crisi
+        di governo, rating e rapporti con gli Stati Uniti (2011–presente).md
+      subthemes_local:
+      - cabinet_shock
+      - south_africa
+      directions_by_reference:
+        ZAR=X:
+        - neutral
 - date: '2003-05-30'
   theme: macro_data
   direction: ''
@@ -94368,6 +97016,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -94393,7 +97042,7 @@ episodes:
   - australia_release
   - inflation_downside
   - inflation_print
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2012-04-24:macro_data:australia_release
     geo: australia_release
@@ -94408,11 +97057,20 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - inflation_downside
@@ -96949,6 +99607,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -96978,7 +99637,7 @@ episodes:
   - australia_release
   - inflation_downside
   - inflation_print
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2016-04-27:macro_data:australia_release
     geo: australia_release
@@ -96995,11 +99654,20 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - inflation_downside
@@ -97473,6 +100141,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -97497,7 +100166,7 @@ episodes:
   subthemes_local:
   - activity_growth
   - australia_release
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2016-12-07:macro_data:australia_release
     geo: australia_release
@@ -97514,11 +100183,19 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - activity_growth
+      - australia_release
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - activity_growth
       - australia_release
@@ -97885,6 +100562,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -97910,7 +100588,7 @@ episodes:
   - australia_release
   - inflation_downside
   - inflation_print
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2017-07-26:macro_data:australia_release
     geo: australia_release
@@ -97925,11 +100603,20 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - inflation_downside
@@ -99624,6 +102311,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -99644,7 +102332,7 @@ episodes:
   subthemes_local:
   - activity_growth
   - australia_release
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2018-12-05:macro_data:australia_release
     geo: australia_release
@@ -99658,11 +102346,19 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - activity_growth
+      - australia_release
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - activity_growth
       - australia_release
@@ -100140,6 +102836,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -100169,7 +102866,7 @@ episodes:
   - australia_release
   - inflation_downside
   - inflation_print
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2019-04-24:macro_data:australia_release
     geo: australia_release
@@ -100186,11 +102883,20 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - inflation_downside
@@ -105277,6 +107983,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
   direction_review_excluded:
     EURUSD=X: 'Svolta hawkish di Lagarde (euro su), ma nella stessa data le schede
       mettono gli occupati USA a +467.000 contro 150.000 attesi (dollaro su): spinte
@@ -105358,7 +108065,7 @@ episodes:
   - nfp
   - pmi
   - services
-  n_sources: 52
+  n_sources: 53
   events:
   - event_id: 2022-02-04:macro_data:-
     geo: ''
@@ -105423,6 +108130,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     evidence:
     - source: card:2026-06-04/news_02.md
       subthemes_local:
@@ -105614,6 +108322,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
@@ -107421,6 +110135,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
   direction_review_excluded:
     EURUSD=X: 'Regime 2022 (shock energetico post-invasione): una sorpresa d''inflazione
       dell''area euro spinge il cambio in due versi, su per il canale dei tassi BCE
@@ -107490,7 +110205,7 @@ episodes:
   - labour_market
   - nfp
   - risk_on
-  n_sources: 38
+  n_sources: 39
   events:
   - event_id: 2022-06-03:macro_data:-
     geo: ''
@@ -107538,6 +110253,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     evidence:
     - source: card:2026-06-06/news_01.md
       subthemes_local:
@@ -107672,6 +110388,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
@@ -108480,6 +111202,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
   direction_review_excluded:
     EURUSD=X: 'Regime 2022 (shock energetico post-invasione): una sorpresa d''inflazione
       dell''area euro spinge il cambio in due versi, su per il canale dei tassi BCE
@@ -108523,7 +111246,7 @@ episodes:
   - labour_market
   - nfp
   - state_dependence
-  n_sources: 24
+  n_sources: 25
   events:
   - event_id: 2022-07-08:macro_data:-
     geo: ''
@@ -108558,6 +111281,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     evidence:
     - source: card:2026-06-05/news_02.md
       subthemes_local:
@@ -108648,6 +111372,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
@@ -109419,6 +112149,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -109469,7 +112200,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2022-08-05:macro_data:-
     geo: ''
@@ -109497,6 +112228,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -109536,6 +112268,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
@@ -110886,6 +113624,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -110942,7 +113681,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 11
+  n_sources: 12
   events:
   - event_id: 2022-10-07:macro_data:-
     geo: ''
@@ -110973,6 +113712,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -111016,6 +113756,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
@@ -111797,6 +114543,7 @@ episodes:
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
     - card:2026-12-01/news_02.md
+    - card:2026-12-02/news_02.md
   direction_review_excluded:
     ^TNX: 'Le schede si contraddicono: ISM «sopra attese» in una, «ulteriore rallentamento»
       e «al limite della contrazione» in altre. Revisione Claude 2026-10-15.'
@@ -111849,7 +114596,7 @@ episodes:
   - ism
   - labour_market
   - pmi
-  n_sources: 35
+  n_sources: 36
   events:
   - event_id: 2022-11-01:macro_data:-
     geo: ''
@@ -111904,6 +114651,7 @@ episodes:
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
     - card:2026-12-01/news_02.md
+    - card:2026-12-02/news_02.md
     evidence:
     - source: card:2026-06-16/news_03.md
       subthemes_local: []
@@ -112053,6 +114801,13 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-12-01/news_02.md
+      subthemes_local:
+      - ism
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - ism
       - labour_market
@@ -113874,6 +116629,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -113974,7 +116730,7 @@ episodes:
   - labour_market
   - nfp
   - pmi
-  n_sources: 50
+  n_sources: 51
   events:
   - event_id: 2023-02-03:macro_data:-
     geo: ''
@@ -114046,6 +116802,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -114246,6 +117003,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
@@ -118093,6 +120856,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     ^TNX:
     - card:2026-09-24/news_01.md
     - card:2026-09-26/news_02.md
@@ -118121,7 +120885,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 6
+  n_sources: 7
   events:
   - event_id: 2023-10-06:macro_data:-
     geo: ''
@@ -118141,6 +120905,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - 'kb:Sorprese macro e reaction function dei mercati: fase del ciclo di politica
       monetaria e ampiezza geografica — Stati Uniti, area euro, Regno Unito (2007–2026)/Sorprese
       macro e reaction function dei mercati: fase del ciclo di politica monetaria
@@ -118179,6 +120944,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
@@ -120236,6 +123007,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -120266,7 +123038,7 @@ episodes:
   - australia_release
   - jobless_claims
   - labour_market
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2024-01-18:macro_data:-
     geo: ''
@@ -120306,11 +123078,19 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - labour_market
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - labour_market
@@ -135264,6 +138044,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -135288,7 +138069,7 @@ episodes:
   subthemes_local:
   - australia_release
   - labour_market
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2025-07-17:macro_data:australia_release
     geo: australia_release
@@ -135305,11 +138086,19 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - labour_market
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - labour_market
@@ -140179,6 +142968,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -140204,7 +142994,7 @@ episodes:
   - australia_release
   - inflation_downside
   - inflation_print
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2026-03-25:macro_data:australia_release
     geo: australia_release
@@ -140219,11 +143009,20 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - inflation_downside
@@ -141572,6 +144371,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -141597,7 +144397,7 @@ episodes:
   - australia_release
   - inflation_downside
   - inflation_print
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2026-05-27:macro_data:australia_release
     geo: australia_release
@@ -141612,11 +144412,20 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - inflation_downside
@@ -142461,6 +145270,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - 'kb:Sorprese macro e reaction function dei mercati: fase del ciclo di politica
       monetaria e ampiezza geografica — Stati Uniti, area euro, Regno Unito (2007–2026)/Sorprese
       macro e reaction function dei mercati: fase del ciclo di politica monetaria
@@ -142604,7 +145414,7 @@ episodes:
   - labour_market
   - nfp
   - usa
-  n_sources: 52
+  n_sources: 53
   events:
   - event_id: 2026-06-05:macro_data:-
     geo: ''
@@ -142680,6 +145490,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - 'kb:Sorprese macro e reaction function dei mercati: fase del ciclo di politica
       monetaria e ampiezza geografica — Stati Uniti, area euro, Regno Unito (2007–2026)/Sorprese
       macro e reaction function dei mercati: fase del ciclo di politica monetaria
@@ -142854,6 +145665,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
@@ -144168,6 +146985,7 @@ episodes:
   direction_sources:
     AUD=X:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
@@ -144197,7 +147015,7 @@ episodes:
   - australia_release
   - inflation_downside
   - inflation_print
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2026-07-29:macro_data:australia_release
     geo: australia_release
@@ -144214,11 +147032,20 @@ episodes:
       - pos
     sources:
     - card:2026-11-19/news_05.md
+    - card:2026-12-02/news_03.md
     - kb:Sorprese macro australiane e trasmissione ad AUD, titoli di Stato e ASX 200_
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     evidence:
     - source: card:2026-11-19/news_05.md
+      subthemes_local:
+      - australia_release
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        AUD=X:
+        - pos
+    - source: card:2026-12-02/news_03.md
       subthemes_local:
       - australia_release
       - inflation_downside
@@ -144391,6 +147218,7 @@ episodes:
     - card:2026-10-30/news_02.md
     - card:2026-11-03/news_03.md
     - card:2026-12-01/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -144418,6 +147246,7 @@ episodes:
   - ism
   - ism_manufacturing
   - ism_services
+  - labour_market
   - nonfarm_payrolls
   - prices_paid
   - stagflation_divergence
@@ -144426,7 +147255,7 @@ episodes:
   - activity_growth
   - inflation_print
   - ism
-  n_sources: 4
+  n_sources: 5
   events:
   - event_id: 2026-08-03:macro_data:-
     geo: ''
@@ -144449,6 +147278,7 @@ episodes:
     - card:2026-10-30/news_02.md
     - card:2026-11-03/news_03.md
     - card:2026-12-01/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -144469,6 +147299,14 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-12-01/news_02.md
+      subthemes_local:
+      - activity_growth
+      - inflation_print
+      - ism
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - activity_growth
       - inflation_print
@@ -145590,6 +148428,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -145639,7 +148478,7 @@ episodes:
   - household_spending
   - labour_market
   - nfp
-  n_sources: 5
+  n_sources: 6
   events:
   - event_id: 2026-09-04:macro_data:-
     geo: ''
@@ -145662,6 +148501,7 @@ episodes:
     - card:2026-11-04/news_04.md
     - card:2026-11-05/news_03.md
     - card:2026-11-07/news_02.md
+    - card:2026-12-02/news_02.md
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
@@ -145686,6 +148526,12 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-11-07/news_02.md
+      subthemes_local:
+      - labour_market
+      directions_by_reference:
+        ^FVX:
+        - pos
+    - source: card:2026-12-02/news_02.md
       subthemes_local:
       - labour_market
       directions_by_reference:
