@@ -1,0 +1,28 @@
+{
+  "protocol_version": "1.0.0",
+  "experiment": "Allargamento delle bande p25-p75 delle schede descrittive: test fuori campione",
+  "registered_at": "2026-12-02",
+  "motivation": "Sulle righe descrittive/live maturate al 2026-12-02 la copertura della banda p25-p75 e' 38% contro il 50% nominale; sull'intero campione (compreso il periodo di test) bande x1,5 darebbero ~51%. Quel x1,5 e' stato visto con il test incluso: qui k si stima SOLO sulla calibrazione.",
+  "rows": "daily_analysis/forecast_ledger.csv: uso=descrittiva, registration=live, ingestion_status != quarantine, '@' non nello scenario, realized_return/hist_p25/hist_p75 presenti, hist_p75 > hist_p25",
+  "split": {
+    "calibration": "made_date in [2026-09-28, 2026-11-08] (W40-W45) e target_date < 2026-11-09: nessuna riga di calibrazione matura dentro il periodo di test",
+    "test": "made_date >= 2026-11-09 (W46 in poi), tutte le righe gia' mature al 2026-12-02"
+  },
+  "bands": {
+    "V0": "banda attuale [p25, p75]",
+    "V1": "centro m=(p25+p75)/2 invariato, mezza ampiezza x k*; k* nella griglia 1,00-2,50 passo 0,25 con copertura di calibrazione piu' vicina al 50% (a parita', il k minore)",
+    "V2": "come V1 ma k*_h stimato per orizzonte (1, 3, 5, 10)",
+    "V3": "pavimento: se n_analogues < 5, mezza ampiezza = max(propria, mezza ampiezza di B sullo stesso asset/orizzonte/giorno); altrimenti V0",
+    "B": "banda senza informazione sull'evento: p25-p75 dei rendimenti a h sedute dell'asset con ancora nelle 250 sedute prima di made_date, calcolati con event_study.compute_returns(as_of=made_date) (stesse unita' del realizzato, serie derivate comprese)"
+  },
+  "center": "il centro non si tocca: l'asimmetria sotto/sopra e' la deriva di regime che ha affondato la correzione per rendimento anomalo",
+  "score": "interval score della banda centrale al 50% (alpha=0,5): IS = (u-l) + 4(l-y)1{y<l} + 4(y-u)1{y>u}; piu' basso e' meglio. Copertura riportata ma non e' il criterio.",
+  "unit": "il giorno (made_date): media per giorno dell'IS, poi media sui giorni. Bootstrap per giorno, 10000 ricampionamenti, seed 20261202, IC 95% percentile della differenza.",
+  "primary": "IS(V1) - IS(V0) sui giorni di test",
+  "decision": "V1 si adotta solo se IS(V1) < IS(V0) con IC 95% della differenza tutto sotto 0 E IS(V1) <= IS(B). Se V1 batte V0 ma non B, gli analoghi non danno informazione sulla dispersione: si registra come risultato. V2 e V3 sono secondari, descrittivi.",
+  "secondary": [
+    "copertura per settimana di V0 e V1 nel test (stabilita' vs deriva)",
+    "controllo di regime: k* applicato alle righe 'non dichiarata/legacy' maturate (periodo precedente), copertura e IS contro V0"
+  ],
+  "caveat": "N_eff ~ numero di giorni di test (~17): risultato indicativo. Calibrazione e test cadono entrambi in una fase di deriva al ribasso."
+}
