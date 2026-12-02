@@ -282,6 +282,7 @@ già pronto.
 - **EWZ** — ETF azionario Brasile.
 - **EXH9.DE** — ETF settoriale sulle utility europee (Francoforte); proxy del prezzo dell'elettricità EU.
 - **EXV7.DE** — ETF settoriale sulla chimica europea (Francoforte); energivora e dipendente dai trasporti sul Reno.
+- **EXX6.DE** — ETF iShares eb.rexx sui titoli di Stato tedeschi (prezzo, non rendimento): sale quando i rendimenti dei Bund scendono.
 - **FTSEMIB.MI** — indice FTSE MIB, le 40 maggiori società italiane.
 - **^GDAXI** — indice DAX, le 40 maggiori società quotate tedesche.
 - **GBPUSD=X** — cambio sterlina/dollaro.
