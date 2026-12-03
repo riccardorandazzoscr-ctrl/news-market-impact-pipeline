@@ -1,5 +1,5 @@
-generated_at: '2026-12-02T22:20:29'
-num_episodes: 1946
+generated_at: '2026-12-03T09:03:21'
+num_episodes: 1974
 episodes:
 - date: '1984-01-01'
   theme: commodity_energy
@@ -3924,6 +3924,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -3976,7 +3977,7 @@ episodes:
   - shipping_chokepoint
   - supply_disruption
   - upstream_export_strike
-  n_sources: 63
+  n_sources: 64
   events:
   - event_id: 2019-05-13:commodity_energy:-
     geo: ''
@@ -4055,6 +4056,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -4424,6 +4426,14 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-03/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -4589,6 +4599,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -4660,7 +4671,7 @@ episodes:
   - military_escalation
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 63
+  n_sources: 64
   events:
   - event_id: 2019-06-13:commodity_energy:-
     geo: ''
@@ -4736,6 +4747,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -5113,6 +5125,15 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-03/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
         effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
         e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto
@@ -5200,6 +5221,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5227,7 +5249,7 @@ episodes:
   - hormuz
   - iran
   - military_escalation
-  n_sources: 23
+  n_sources: 24
   events:
   - event_id: 2019-06-20:commodity_energy:-
     geo: ''
@@ -5261,6 +5283,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5421,6 +5444,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -6008,6 +6039,7 @@ episodes:
     - card:2026-11-25/news_01.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6036,7 +6068,7 @@ episodes:
   - iran
   - military_escalation
   - shipping_chokepoint
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2019-07-22:commodity_energy:-
     geo: ''
@@ -6063,6 +6095,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6178,6 +6211,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -26693,6 +26734,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -26742,7 +26784,7 @@ episodes:
   - negotiation_track
   - priced_conflict
   - shipping_chokepoint
-  n_sources: 58
+  n_sources: 59
   events:
   - event_id: 2026-03-27:commodity_energy:-
     geo: ''
@@ -26813,6 +26855,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -27215,6 +27258,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -29705,6 +29757,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:iran_hormuz/compass_artifact_wf-57769786-924f-41b7-8c1e-36177b05bebd_text_markdown.md
     CRACK_321:
     - card:2026-10-17/news_02.md
@@ -29772,7 +29825,7 @@ episodes:
   - refinery_products
   - refinery_strike
   - shipping_chokepoint
-  n_sources: 47
+  n_sources: 48
   events:
   - event_id: 2026-04-18:commodity_energy:-
     geo: ''
@@ -29837,6 +29890,7 @@ episodes:
     - card:2026-11-29/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -30079,6 +30133,15 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-03/news_01.md
+      subthemes_local:
+      - hormuz
+      - infrastructure_attack
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra
         Russia-Ucraina) regime ed episodi storici (2022–2026)/Attacchi alle raffinerie
         e alla capacità di raffinazione russa (guerra Russia-Ucraina)- regime ed
@@ -30157,6 +30220,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -30216,7 +30280,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_return
-  n_sources: 44
+  n_sources: 45
   events:
   - event_id: 2026-04-20:commodity_energy:-
     geo: ''
@@ -30278,6 +30342,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -30595,6 +30660,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -34226,6 +34299,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34256,7 +34330,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 17
+  n_sources: 18
   events:
   - event_id: 2026-06-29:commodity_energy:-
     geo: ''
@@ -34287,6 +34361,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34420,6 +34495,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -34741,6 +34824,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -34796,7 +34880,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 44
+  n_sources: 45
   events:
   - event_id: 2026-07-07:commodity_energy:-
     geo: ''
@@ -34857,6 +34941,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35195,6 +35280,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -35640,6 +35734,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35685,7 +35780,7 @@ episodes:
   - sanctions
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 42
+  n_sources: 43
   events:
   - event_id: 2026-07-13:commodity_energy:-
     geo: ''
@@ -35740,6 +35835,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36056,6 +36152,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - sanctions
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -36794,6 +36899,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36823,7 +36929,7 @@ episodes:
   - iran
   - military_escalation
   - priced_conflict
-  n_sources: 13
+  n_sources: 14
   events:
   - event_id: 2026-08-31:commodity_energy:-
     geo: ''
@@ -36848,6 +36954,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36945,6 +37052,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -37390,6 +37506,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -37451,7 +37568,7 @@ episodes:
   - refinery_products
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 32
+  n_sources: 33
   events:
   - event_id: 2026-09-09:commodity_energy:-
     geo: ''
@@ -37501,6 +37618,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -37757,6 +37875,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -39921,6 +40049,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -39953,7 +40082,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 19
+  n_sources: 20
   events:
   - event_id: 2026-11-05:commodity_energy:-
     geo: ''
@@ -39987,6 +40116,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -40151,6 +40281,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -40206,6 +40346,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -40238,7 +40379,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 19
+  n_sources: 20
   events:
   - event_id: 2026-11-06:commodity_energy:-
     geo: ''
@@ -40272,6 +40413,7 @@ episodes:
     - card:2026-11-28/news_02.md
     - card:2026-11-30/news_03.md
     - card:2026-12-02/news_01.md
+    - card:2026-12-03/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -40435,6 +40577,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-02/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-03/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -100405,6 +100557,55 @@ episodes:
         - neg
         ^FVX:
         - pos
+- date: '2016-11-25'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2016-11-25:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
 - date: '2016-12-01'
   theme: macro_data
   direction: pos
@@ -100617,10 +100818,13 @@ episodes:
   theme: macro_data
   direction: ''
   directions: []
-  directions_declared: []
+  directions_declared:
+  - pos
   directions_by_reference:
     IEF:
     - neg
+    JPY=X:
+    - pos
     ^FVX:
     - pos
   direction_sources:
@@ -100629,6 +100833,10 @@ episodes:
       sul mercato del lavoro — regime ed episodi storici (2000–2026)/Il consumatore
       statunitense- sentimento dichiarato, spesa realizzata e anticipo sul mercato
       del lavoro — regime ed episodi storici (2000–2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     ^FVX:
     - kb:Il consumatore statunitense; sentimento dichiarato, spesa realizzata e anticipo
       sul mercato del lavoro — regime ed episodi storici (2000–2026)/Il consumatore
@@ -100636,14 +100844,19 @@ episodes:
       del lavoro — regime ed episodi storici (2000–2026).md
   directions_local:
   - pos
-  declared: false
+  declared: true
   subthemes:
   - conference_board
   - confidence_broad_drop
   - confidence_rebound
   - consumer
   - consumer_expectations
+  - core_vs_headline
   - expectations_collapse
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
   - labour_differential_break
   - michigan_inflation_expectations
   - sentiment_spending_divergence
@@ -100651,7 +100864,10 @@ episodes:
   subthemes_local:
   - conference_board
   - confidence_rebound
-  n_sources: 1
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 2
   events:
   - event_id: 2016-12-27:macro_data:-
     geo: ''
@@ -100680,6 +100896,30 @@ episodes:
         IEF:
         - neg
         ^FVX:
+        - pos
+  - event_id: 2016-12-27:macro_data:britain_release,japan_release
+    geo: britain_release,japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      JPY=X:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
         - pos
 - date: '2017-03-31'
   theme: macro_data
@@ -102216,6 +102456,58 @@ episodes:
         - neutral
         ^TNX:
         - neutral
+- date: '2018-05-18'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2018-05-18:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      JPY=X:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
 - date: '2018-05-24'
   theme: macro_data
   direction: ''
@@ -102272,6 +102564,58 @@ episodes:
         - pos
         ^TNX:
         - neg
+- date: '2018-05-25'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2018-05-25:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      JPY=X:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
 - date: '2018-06-21'
   theme: macro_data
   direction: ''
@@ -102383,6 +102727,55 @@ episodes:
         IEF:
         - neutral
         ^TNX:
+        - neutral
+- date: '2018-07-20'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2018-07-20:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
         - neutral
 - date: '2018-08-02'
   theme: macro_data
@@ -125024,6 +125417,72 @@ episodes:
       - eurozone_release
       - inflation_print
       directions_by_reference: {}
+- date: '2024-01-09'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2024-01-09:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
 - date: '2024-01-18'
   theme: macro_data
   direction: pos
@@ -125349,6 +125808,99 @@ episodes:
       - pboc
       directions_by_reference:
         EEM:
+        - pos
+- date: '2024-01-26'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2024-01-26:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
         - pos
 - date: '2024-01-29'
   theme: macro_data
@@ -126213,6 +126765,99 @@ episodes:
       directions_by_reference:
         HG=F:
         - pos
+- date: '2024-02-27'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    1482.T:
+    - neg
+    JPY=X:
+    - neg
+    ^N225:
+    - neg
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2024-02-27:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - neg
 - date: '2024-03-12'
   theme: macro_data
   direction: neg
@@ -126434,7 +127079,22 @@ episodes:
   directions:
   - neg
   directions_declared:
+  - neutral
   - pos
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
   direction_review_excluded:
     JPY=X: 'Nota: ''Contaminato'': tre giorni dopo l''uscita dalla NIRP del 19/3.'
     ^N225: 'Nota: ''Contaminato'': tre giorni dopo l''uscita dalla NIRP del 19/3.'
@@ -126446,9 +127106,12 @@ episodes:
   declared: true
   subthemes:
   - activity_growth
+  - core_vs_headline
   - gdp_surprise
   - household_spending
+  - inflation_downside
   - inflation_print
+  - inflation_upside
   - japan_cpi
   - japan_data
   - japan_release
@@ -126460,10 +127123,11 @@ episodes:
   subthemes_local:
   - activity_growth
   - boj_normalization
+  - core_vs_headline
   - inflation_print
   - japan_cpi
   - japan_release
-  n_sources: 4
+  n_sources: 5
   events:
   - event_id: 2024-03-22:macro_data:-
     geo: ''
@@ -126488,11 +127152,20 @@ episodes:
     geo: japan_release
     subthemes_local:
     - boj_normalization
+    - core_vs_headline
     - inflation_print
     - japan_cpi
     - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
     sources:
     - card:2026-09-08/news_04.md
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
@@ -126503,6 +127176,26 @@ episodes:
       - boj_normalization
       - japan_release
       directions_by_reference: {}
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
     - source: kb:Giappone; i dati macroeconomici come canale distinto dalla politica
         della Bank of Japan — regime ed episodi storici (2013–presente)/Giappone-
         i dati macroeconomici come canale distinto dalla politica della Bank of Japan
@@ -128037,6 +128730,72 @@ episodes:
         KWEB:
         - neg
         - pos
+- date: '2024-04-19'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2024-04-19:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
 - date: '2024-04-24'
   theme: macro_data
   direction: neg
@@ -128145,6 +128904,94 @@ episodes:
       directions_by_reference:
         ^AXJO:
         - neg
+- date: '2024-04-26'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2024-04-26:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - pos
 - date: '2024-04-29'
   theme: macro_data
   direction: neg
@@ -129806,6 +130653,94 @@ episodes:
       directions_by_reference:
         ^FVX:
         - pos
+- date: '2024-07-19'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2024-07-19:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - pos
 - date: '2024-07-30'
   theme: macro_data
   direction: ''
@@ -131166,6 +132101,76 @@ episodes:
       - eurozone_release
       - pmi
       directions_by_reference: {}
+- date: '2024-08-23'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2024-08-23:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
 - date: '2024-08-26'
   theme: macro_data
   direction: ''
@@ -132705,6 +133710,72 @@ episodes:
         - pos
         EWZ:
         - pos
+- date: '2024-09-27'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2024-09-27:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
 - date: '2024-10-01'
   theme: macro_data
   direction: mixed
@@ -133793,12 +134864,22 @@ episodes:
   - neg
   - pos
   directions_by_reference:
+    1482.T:
+    - neg
     CNY=X:
     - neg
     - pos
     HG=F:
     - pos
+    JPY=X:
+    - neg
+    ^N225:
+    - neg
   direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     CNY=X:
     - kb:Sorprese dei dati di attività cinesi e trasmissione a yuan, rame e asset
       cinesi (2012–2026)_ catalogo di 35 episodi per event study/Sorprese dei dati
@@ -133809,6 +134890,14 @@ episodes:
       cinesi (2012–2026)_ catalogo di 35 episodi per event study/Sorprese dei dati
       di attività cinesi e trasmissione a yuan, rame e asset cinesi (2012–2026)_
       catalogo di 35 episodi per event study.md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
   directions_local: []
   declared: true
   subthemes:
@@ -133819,6 +134908,11 @@ episodes:
   - china_stimulus
   - cny
   - commodity_demand
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
   - pboc
   - pmi
   - tariff_escalation
@@ -133829,8 +134923,11 @@ episodes:
   - china_stimulus
   - cny
   - commodity_demand
+  - inflation_print
+  - inflation_upside
+  - japan_release
   - pboc
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2024-10-18:macro_data:-
     geo: ''
@@ -133882,6 +134979,54 @@ episodes:
       directions_by_reference:
         HG=F:
         - pos
+  - event_id: 2024-10-18:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - neg
 - date: '2024-10-21'
   theme: macro_data
   direction: mixed
@@ -134732,23 +135877,36 @@ episodes:
   theme: macro_data
   direction: ''
   directions: []
-  directions_declared: []
+  directions_declared:
+  - neg
   directions_by_reference:
     1482.T:
     - neg
     JPY=X:
     - neg
+    ^N225:
+    - neg
   direction_sources:
     1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
       storici (2013–presente).md
     JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
       storici (2013–presente).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
   direction_review_excluded:
     ^FVX: 'Release non USA (Giappone): il canale verso i Treasury è di secondo ordine
       e la sorpresa non riguarda la Fed. Criterio ex ante, nessun prezzo consultato.
@@ -134757,10 +135915,14 @@ episodes:
       e la sorpresa non riguarda la Fed. Criterio ex ante, nessun prezzo consultato.
       Revisione Claude 2026-11-02.'
   directions_local: []
-  declared: false
+  declared: true
   subthemes:
+  - core_vs_headline
   - gdp_surprise
   - household_spending
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - japan_cpi
   - japan_data
   - japan_release
@@ -134772,7 +135934,7 @@ episodes:
   - inflation_upside
   - japan_cpi
   - japan_release
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2024-11-22:macro_data:-
     geo: ''
@@ -134805,6 +135967,54 @@ episodes:
         JPY=X:
         - neg
         1482.T:
+        - neg
+  - event_id: 2024-11-22:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
         - neg
 - date: '2024-11-29'
   theme: macro_data
@@ -138288,6 +139498,94 @@ episodes:
     - source: card:2026-07-01/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2025-03-21'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    1482.T:
+    - neg
+    JPY=X:
+    - neg
+    ^N225:
+    - neg
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2025-03-21:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - neg
 - date: '2025-03-25'
   theme: macro_data
   direction: pos
@@ -140045,23 +141343,36 @@ episodes:
   theme: macro_data
   direction: ''
   directions: []
-  directions_declared: []
+  directions_declared:
+  - neg
   directions_by_reference:
     1482.T:
     - neg
     JPY=X:
     - neg
+    ^N225:
+    - neg
   direction_sources:
     1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
       storici (2013–presente).md
     JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
       storici (2013–presente).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
   direction_review_excluded:
     ^FVX: 'Release non USA (Giappone): il canale verso i Treasury è di secondo ordine
       e la sorpresa non riguarda la Fed. Criterio ex ante, nessun prezzo consultato.
@@ -140070,10 +141381,14 @@ episodes:
       e la sorpresa non riguarda la Fed. Criterio ex ante, nessun prezzo consultato.
       Revisione Claude 2026-11-02.'
   directions_local: []
-  declared: false
+  declared: true
   subthemes:
+  - core_vs_headline
   - gdp_surprise
   - household_spending
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - japan_cpi
   - japan_data
   - japan_release
@@ -140085,7 +141400,7 @@ episodes:
   - inflation_upside
   - japan_cpi
   - japan_release
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2025-05-23:macro_data:-
     geo: ''
@@ -140118,6 +141433,54 @@ episodes:
         JPY=X:
         - neg
         1482.T:
+        - neg
+  - event_id: 2025-05-23:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
         - neg
 - date: '2025-05-27'
   theme: macro_data
@@ -140190,6 +141553,94 @@ episodes:
         - neg
         ^FVX:
         - pos
+- date: '2025-05-30'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    1482.T:
+    - neg
+    JPY=X:
+    - neg
+    ^N225:
+    - neg
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2025-05-30:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - neg
 - date: '2025-06-04'
   theme: macro_data
   direction: ''
@@ -140353,6 +141804,94 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neg
+        - pos
+- date: '2025-06-27'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2025-06-27:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
         - pos
 - date: '2025-06-30'
   theme: macro_data
@@ -140755,6 +142294,72 @@ episodes:
         ^AXJO:
         - neg
         - pos
+- date: '2025-07-18'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2025-07-18:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
 - date: '2025-07-30'
   theme: macro_data
   direction: mixed
@@ -142820,13 +144425,24 @@ episodes:
   direction: ''
   directions: []
   directions_declared:
+  - neg
   - neutral
   directions_by_reference:
+    1482.T:
+    - neg
     EURUSD=X:
     - neutral
     IEAG.AS:
     - neutral
+    JPY=X:
+    - neg
+    ^N225:
+    - neg
   direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     EURUSD=X:
     - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
       trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
@@ -142837,17 +144453,29 @@ episodes:
       trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
       euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
       (2011–presente).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
   directions_local: []
   declared: true
   subthemes:
+  - core_vs_headline
   - eurozone_release
   - inflation_downside
   - inflation_print
   - inflation_upside
+  - japan_release
   subthemes_local:
   - eurozone_release
   - inflation_print
-  n_sources: 1
+  - inflation_upside
+  - japan_release
+  n_sources: 2
   events:
   - event_id: 2025-10-31:macro_data:eurozone_release
     geo: eurozone_release
@@ -142885,6 +144513,54 @@ episodes:
       directions_by_reference:
         EURUSD=X:
         - neutral
+  - event_id: 2025-10-31:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - neg
 - date: '2025-11-11'
   theme: macro_data
   direction: pos
@@ -143968,6 +145644,94 @@ episodes:
       subthemes_local:
       - cny
       directions_by_reference: {}
+- date: '2025-12-26'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2025-12-26:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - pos
 - date: '2025-12-30'
   theme: macro_data
   direction: mixed
@@ -144650,6 +146414,94 @@ episodes:
         - neutral
         ^TNX:
         - neutral
+- date: '2026-01-30'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-01-30:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - pos
 - date: '2026-02-02'
   theme: macro_data
   direction: neg
@@ -145408,6 +147260,99 @@ episodes:
       directions_by_reference:
         VGB.AX:
         - neg
+- date: '2026-02-27'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    1482.T:
+    - neg
+    JPY=X:
+    - neg
+    ^N225:
+    - neg
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-02-27:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - neg
 - date: '2026-03-05'
   theme: macro_data
   direction: ''
@@ -145780,6 +147725,99 @@ episodes:
         - neutral
         ^TNX:
         - neutral
+- date: '2026-03-24'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-03-24:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - pos
 - date: '2026-03-25'
   theme: macro_data
   direction: pos
@@ -145876,6 +147914,99 @@ episodes:
       - inflation_print
       directions_by_reference:
         VGB.AX:
+        - pos
+- date: '2026-03-31'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-03-31:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
         - pos
 - date: '2026-04-10'
   theme: macro_data
@@ -146585,22 +148716,32 @@ episodes:
   - neg
   - pos
   directions_by_reference:
+    1482.T:
+    - pos
     DX-Y.NYB:
     - neg
     - pos
     IEF:
     - neg
     - pos
+    JPY=X:
+    - pos
     ^FVX:
     - neg
     - pos
     ^GSPC:
     - neg
+    - pos
+    ^N225:
     - pos
     ^TNX:
     - neg
     - pos
   direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     DX-Y.NYB:
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
@@ -146611,6 +148752,10 @@ episodes:
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     ^FVX:
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
@@ -146621,6 +148766,10 @@ episodes:
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     ^TNX:
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
@@ -146630,20 +148779,27 @@ episodes:
   declared: true
   subthemes:
   - benchmark_revisions
+  - core_vs_headline
   - energy_shock_2026
   - fed_path_repricing
   - good_news_is_bad_news
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - ism_manufacturing
   - ism_services
+  - japan_release
   - nonfarm_payrolls
   - prices_paid
   - stagflation_divergence
   - wage_inflation
   subthemes_local:
   - energy_passthrough
+  - inflation_downside
   - inflation_print
   - ism
-  n_sources: 1
+  - japan_release
+  n_sources: 2
   events:
   - event_id: 2026-05-01:macro_data:-
     geo: ''
@@ -146732,6 +148888,54 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neg
+        - pos
+  - event_id: 2026-05-01:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
         - pos
 - date: '2026-05-05'
   theme: macro_data
@@ -147422,6 +149626,94 @@ episodes:
       - inflation_print
       directions_by_reference:
         ^GSPC:
+        - pos
+- date: '2026-05-29'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-05-29:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
         - pos
 - date: '2026-06-01'
   theme: macro_data
@@ -148948,6 +151240,72 @@ episodes:
       - japan_release
       - labour_market
       directions_by_reference: {}
+- date: '2026-06-26'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-06-26:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
 - date: '2026-06-30'
   theme: macro_data
   direction: ''
@@ -151974,16 +154332,22 @@ episodes:
   - neg
   - pos
   directions_by_reference:
+    1482.T:
+    - neg
     DX-Y.NYB:
     - neg
     GC=F:
     - pos
     IEF:
     - pos
+    JPY=X:
+    - neg
     ^FVX:
     - neg
     ^GSPC:
     - pos
+    ^N225:
+    - neg
     ^NDX:
     - pos
     ^TNX:
@@ -151991,6 +154355,10 @@ episodes:
     ^TYX:
     - neg
   direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     DX-Y.NYB:
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
@@ -152006,6 +154374,10 @@ episodes:
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     ^FVX:
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
@@ -152016,6 +154388,10 @@ episodes:
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     ^NDX:
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
@@ -152035,19 +154411,27 @@ episodes:
   declared: true
   subthemes:
   - benchmark_revisions
+  - core_vs_headline
   - energy_shock_2026
   - fed_path_repricing
   - good_news_is_bad_news
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
   - ism_manufacturing
   - ism_services
+  - japan_release
   - nonfarm_payrolls
   - prices_paid
   - stagflation_divergence
   - wage_inflation
   subthemes_local:
+  - inflation_print
+  - inflation_upside
+  - japan_release
   - labour_market
   - nfp
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-10-02:macro_data:-
     geo: ''
@@ -152157,6 +154541,54 @@ episodes:
       directions_by_reference:
         ^NDX:
         - pos
+  - event_id: 2026-10-02:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - inflation_print
+    - inflation_upside
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neg
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - neg
 - date: '2026-10-05'
   theme: macro_data
   direction: neg
@@ -152652,6 +155084,76 @@ episodes:
       directions_by_reference:
         HG=F:
         - pos
+- date: '2026-10-23'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-10-23:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
 - date: '2026-10-28'
   theme: macro_data
   direction: ''
@@ -152748,6 +155250,76 @@ episodes:
       directions_by_reference:
         ^AXJO:
         - neg
+- date: '2026-10-30'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    1482.T:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-10-30:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - neutral
 - date: '2026-11-02'
   theme: macro_data
   direction: neg
@@ -153070,6 +155642,99 @@ episodes:
         - neutral
         ^TNX:
         - neutral
+- date: '2026-11-20'
+  theme: macro_data
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    1482.T:
+    - pos
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - inflation_upside
+  - japan_release
+  subthemes_local:
+  - core_vs_headline
+  - inflation_downside
+  - inflation_print
+  - japan_release
+  n_sources: 1
+  events:
+  - event_id: 2026-11-20:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - pos
 - date: '2026-11-27'
   theme: macro_data
   direction: pos
@@ -153079,13 +155744,23 @@ episodes:
   - neg
   - pos
   directions_by_reference:
+    1482.T:
+    - pos
     BONO_BUND_SPREAD:
     - neg
     IEAG.AS:
     - pos
+    JPY=X:
+    - pos
     OAT_BUND_SPREAD:
     - neg
+    ^N225:
+    - pos
   direction_sources:
+    1482.T:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     BONO_BUND_SPREAD:
     - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
       trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
@@ -153097,24 +155772,36 @@ episodes:
       trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
       euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
       (2011–presente).md
+    JPY=X:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     OAT_BUND_SPREAD:
     - kb:Sorprese d'inflazione nell'area euro_ HICP anticipato e stime nazionali,
       trasmissione a bond, euro e spread (2011–presente)/Sorprese d'inflazione nell'area
       euro_ HICP anticipato e stime nazionali, trasmissione a bond, euro e spread
       (2011–presente).md
+    ^N225:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
   directions_local:
   - pos
   declared: true
   subthemes:
+  - core_vs_headline
   - eurozone_release
   - inflation_downside
   - inflation_print
   - inflation_upside
+  - japan_release
   subthemes_local:
+  - core_vs_headline
   - eurozone_release
   - inflation_downside
   - inflation_print
-  n_sources: 2
+  - japan_release
+  n_sources: 3
   events:
   - event_id: 2026-11-27:macro_data:eurozone_release
     geo: eurozone_release
@@ -153177,6 +155864,58 @@ episodes:
       directions_by_reference:
         BONO_BUND_SPREAD:
         - neg
+  - event_id: 2026-11-27:macro_data:japan_release
+    geo: japan_release
+    subthemes_local:
+    - core_vs_headline
+    - inflation_downside
+    - inflation_print
+    - japan_release
+    directions_by_reference:
+      1482.T:
+      - pos
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+      a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+      dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+    evidence:
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        1482.T:
+        - pos
+    - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
+        trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
+        le attese nel ciclo dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+      subthemes_local:
+      - core_vs_headline
+      - inflation_downside
+      - inflation_print
+      - japan_release
+      directions_by_reference:
+        ^N225:
+        - pos
 - date: '2026-11-30'
   theme: macro_data
   direction: ''
@@ -164657,15 +167396,17 @@ episodes:
   direction_sources:
     JPY=X:
     - card:2026-09-19/news_05.md
+    - card:2026-12-03/news_02.md
   directions_local:
   - neg
   declared: true
   subthemes:
+  - boj
   - fx_intervention
   subthemes_local:
   - fx_intervention
   - japan_release
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2022-09-14:monetary_policy:japan_release
     geo: japan_release
@@ -164677,11 +167418,18 @@ episodes:
       - neg
     sources:
     - card:2026-09-19/news_05.md
+    - card:2026-12-03/news_02.md
     evidence:
     - source: card:2026-09-19/news_05.md
       subthemes_local:
       - fx_intervention
       - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
       directions_by_reference:
         JPY=X:
         - neg
@@ -165197,6 +167945,7 @@ episodes:
   direction_sources:
     JPY=X:
     - card:2026-09-19/news_05.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
   directions_local:
@@ -165228,7 +167977,7 @@ episodes:
   - japan_release
   - jpy
   - yen
-  n_sources: 9
+  n_sources: 10
   events:
   - event_id: 2022-09-22:monetary_policy:-
     geo: ''
@@ -165289,6 +168038,7 @@ episodes:
     - card:2026-09-10/news_06.md
     - card:2026-09-13/news_02.md
     - card:2026-09-19/news_05.md
+    - card:2026-12-03/news_02.md
     evidence:
     - source: card:2026-09-05/news_05.md
       subthemes_local:
@@ -165314,6 +168064,12 @@ episodes:
       subthemes_local:
       - fx_intervention
       - japan_release
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
       directions_by_reference:
         JPY=X:
         - neg
@@ -165675,6 +168431,7 @@ episodes:
   direction_sources:
     JPY=X:
     - card:2026-09-19/news_05.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
   directions_local:
@@ -165706,7 +168463,7 @@ episodes:
   - japan_release
   - jpy
   - yen
-  n_sources: 9
+  n_sources: 10
   events:
   - event_id: 2022-10-21:monetary_policy:-
     geo: ''
@@ -165724,6 +168481,7 @@ episodes:
     - card:2026-07-04/news_04.md
     - card:2026-09-01/news_06.md
     - card:2026-09-05/news_05.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     evidence:
@@ -165748,6 +168506,12 @@ episodes:
       - jpy
       - yen
       directions_by_reference: {}
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
+      directions_by_reference:
+        JPY=X:
+        - neg
     - source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade,
         uscita YCC e interventi FX — regime ed episodi storici (1998–2026).md'
       subthemes_local:
@@ -173654,6 +176418,7 @@ episodes:
   direction_sources:
     JPY=X:
     - card:2026-09-19/news_05.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
   directions_local:
@@ -173695,7 +176460,7 @@ episodes:
   - japan_release
   - jpy
   - yen
-  n_sources: 20
+  n_sources: 21
   events:
   - event_id: 2024-04-29:monetary_policy:-
     geo: ''
@@ -173722,6 +176487,7 @@ episodes:
     - card:2026-08-29/news_02.md
     - card:2026-09-01/news_06.md
     - card:2026-09-05/news_05.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     evidence:
@@ -173778,6 +176544,12 @@ episodes:
       - jpy
       - yen
       directions_by_reference: {}
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
+      directions_by_reference:
+        JPY=X:
+        - neg
     - source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade,
         uscita YCC e interventi FX — regime ed episodi storici (1998–2026).md'
       subthemes_local:
@@ -173857,6 +176629,7 @@ episodes:
     - card:2026-09-12/news_04.md
     JPY=X:
     - card:2026-09-19/news_05.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
   direction_review_excluded:
@@ -173937,7 +176710,7 @@ episodes:
   - jpy
   - rate_decision
   - yen
-  n_sources: 52
+  n_sources: 53
   events:
   - event_id: 2024-05-01:monetary_policy:-
     geo: ''
@@ -174002,6 +176775,7 @@ episodes:
     - card:2026-09-04/news_01.md
     - card:2026-09-05/news_05.md
     - card:2026-09-12/news_04.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     evidence:
@@ -174179,6 +176953,12 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
+      directions_by_reference:
+        JPY=X:
+        - neg
     - source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade,
         uscita YCC e interventi FX — regime ed episodi storici (1998–2026).md'
       subthemes_local:
@@ -174980,6 +177760,7 @@ episodes:
   direction_sources:
     JPY=X:
     - card:2026-09-19/news_05.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
   directions_local:
@@ -175021,7 +177802,7 @@ episodes:
   - japan_release
   - jpy
   - yen
-  n_sources: 18
+  n_sources: 19
   events:
   - event_id: 2024-07-11:monetary_policy:-
     geo: ''
@@ -175049,6 +177830,7 @@ episodes:
     - card:2026-08-14/news_03.md
     - card:2026-09-01/news_06.md
     - card:2026-09-05/news_05.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     evidence:
@@ -175106,6 +177888,12 @@ episodes:
       - jpy
       - yen
       directions_by_reference: {}
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
+      directions_by_reference:
+        JPY=X:
+        - neg
     - source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade,
         uscita YCC e interventi FX — regime ed episodi storici (1998–2026).md'
       subthemes_local:
@@ -175139,16 +177927,19 @@ episodes:
   - neg
   - neutral
   - pos
-  directions_declared: []
+  directions_declared:
+  - neg
   directions_by_reference:
     JPY=X:
     - neg
   direction_sources:
     JPY=X:
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
-  directions_local: []
-  declared: false
+  directions_local:
+  - neg
+  declared: true
   subthemes:
   - boj
   - carry_trade
@@ -175179,7 +177970,7 @@ episodes:
   subthemes_local:
   - fx_intervention
   - jpy
-  n_sources: 13
+  n_sources: 14
   events:
   - event_id: 2024-07-12:monetary_policy:-
     geo: ''
@@ -175202,6 +177993,7 @@ episodes:
     - card:2026-08-12/news_04.md
     - card:2026-08-12/news_05.md
     - card:2026-08-14/news_03.md
+    - card:2026-12-03/news_02.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     evidence:
@@ -175241,6 +178033,12 @@ episodes:
     - source: card:2026-08-14/news_03.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
+      directions_by_reference:
+        JPY=X:
+        - neg
     - source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade,
         uscita YCC e interventi FX — regime ed episodi storici (1998–2026).md'
       subthemes_local:
@@ -186255,6 +189053,84 @@ episodes:
         ^AXJO:
         - pos
         EWY:
+        - neg
+- date: '2026-07-30'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - card:2026-12-03/news_02.md
+  directions_local:
+  - neg
+  declared: true
+  subthemes:
+  - boj
+  - fx_intervention
+  subthemes_local:
+  - fx_intervention
+  n_sources: 1
+  events:
+  - event_id: 2026-07-30:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - card:2026-12-03/news_02.md
+    evidence:
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
+      directions_by_reference:
+        JPY=X:
+        - neg
+- date: '2026-07-31'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - card:2026-12-03/news_02.md
+  directions_local:
+  - neg
+  declared: true
+  subthemes:
+  - boj
+  - fx_intervention
+  subthemes_local:
+  - fx_intervention
+  n_sources: 1
+  events:
+  - event_id: 2026-07-31:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - card:2026-12-03/news_02.md
+    evidence:
+    - source: card:2026-12-03/news_02.md
+      subthemes_local:
+      - fx_intervention
+      directions_by_reference:
+        JPY=X:
         - neg
 - date: '2026-08-11'
   theme: monetary_policy

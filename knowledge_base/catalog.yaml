@@ -1,5 +1,5 @@
-generated_at: '2026-12-02T22:20:25'
-num_entries: 64
+generated_at: '2026-12-03T09:03:18'
+num_entries: 65
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -353,6 +353,60 @@ entries:
   - Asilomar
   - ritiro volontario
   - precautionary pause
+- source_file: CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
+    a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
+    dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
+  title: Inflazione giapponese sotto e sopra le attese (CPI nazionale e CPI di Tokyo)
+    nel regime dei rialzi della Bank of Japan — trasmissione a yen, JGB e Nikkei,
+    episodi storici (2013–presente)
+  date_compiled: 2026-12-02
+  primary_theme: macro_data
+  sub_themes:
+  - japan_release
+  - inflation_print
+  - inflation_downside
+  - inflation_upside
+  - core_vs_headline
+  relevant_assets:
+  - JPY=X
+  - 1482.T
+  - ^N225
+  external_assets_mentioned:
+  - Rendimento JGB 2 anni — misura diretta del rialzo BoJ prezzato, più pulita di
+    1482.T
+  - Rendimento JGB 10 anni — canale tassi a lunga; verifica del segno di 1482.T
+  - OIS sul tasso BoJ e probabilità implicite di rialzo (LSEG, Bloomberg) — misurano
+    la sorpresa di policy al posto del segno del consenso CPI
+  - CPI core-core (esclusi alimentari freschi ed energia) — separa le sorprese di
+    domanda da quelle dei sussidi
+  - USD/JPY intraday — isola la finestra 08:30 JST dal lato dollaro e dal problema
+    di fuso della barra giornaliera
+  - Rendimento Treasury USA 2 anni o indice del dollaro — controllo per la componente
+    USA di JPY=X
+  - Futures Nikkei 225 (OSE/CME) — reazione azionaria nelle ore notturne
+  time_window:
+    start: 2013-04-04
+    end: present
+  regime_phases:
+  - qqe_era: 2013-04-04 to 2016-01-28
+  - negative_rates_ycc: 2016-01-29 to 2024-03-18
+  - exit_and_gradual_hikes: 2024-03-19 to 2025-12-18
+  - accelerated_hikes: 2025-12-19 to present
+  keywords:
+  - Giappone
+  - CPI
+  - inflazione
+  - Tokyo CPI
+  - core CPI
+  - core-core
+  - Bank of Japan
+  - BoJ
+  - yen
+  - JPY
+  - JGB
+  - rialzo dei tassi
+  - sotto le attese
+  - below expectations
 - source_file: Ciclo della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026)/Ciclo
     della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026).md
   title: Ciclo della memoria (DRAM/NAND/HBM) e mercato azionario coreano — regime
