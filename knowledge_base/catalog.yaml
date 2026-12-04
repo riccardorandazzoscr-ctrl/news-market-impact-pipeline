@@ -1,5 +1,5 @@
-generated_at: '2026-12-03T09:03:18'
-num_entries: 65
+generated_at: '2026-12-04T11:52:01'
+num_entries: 66
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -3391,6 +3391,80 @@ entries:
   - Jack Ma
   - Pat Gelsinger
   - Lip-Bu Tan
+- source_file: Sorprese ADP negli Stati Uniti e trasmissione a Treasury, dollaro e
+    azionario_ regimi ed episodi storici 2013-presente/Sorprese ADP negli Stati Uniti
+    e trasmissione a Treasury, dollaro e azionario_ regimi ed episodi storici 2013-presente.md
+  title: Sorprese dell'ADP National Employment Report negli Stati Uniti e trasmissione
+    a Treasury, dollaro e azionario — regime ed episodi storici (2013–presente)
+  date_compiled: 2026-12-03
+  primary_theme: macro_data
+  sub_themes:
+  - adp
+  - labour_market
+  - activity_growth
+  - inflation_upside
+  relevant_assets:
+  - ^FVX
+  - ^TNX
+  - IEF
+  - DX-Y.NYB
+  - ^GSPC
+  - IWM
+  - GC=F
+  external_assets_mentioned:
+  - Rendimento Treasury a 2 anni — variabile più sensibile alla revisione delle attese
+    sulla Fed dopo l'ADP (es. 5,12% intraday il 2023-07-06), non in DB
+  - Futures sui Fed funds e probabilità CME FedWatch — misurano direttamente il canale
+    lavoro-Fed (rialzo di marzo 2017 prezzato al 100% dopo l'ADP), non in DB
+  - Dati intraday 8:15-10:00 New York — unico modo per separare l'ADP dall'ISM delle
+    10:00 nelle 29 date contaminate, non in DB
+  - ADP NER Pulse (stime settimanali preliminari) — riducono la sorpresa del dato
+    mensile dall'autunno 2025, serie non in DB
+  - BLS Employment Situation (nonfarm payrolls privati) — termine di confronto per
+    verificare conferme e smentite, serie non in DB
+  - ISM manifatturiero e servizi — release concomitanti che contaminano le date, serie
+    non in DB
+  time_window:
+    start: 2013-01-01
+    end: present
+  regime_phases:
+  - taper_and_liftoff: 2013-01-01 to 2016-12-31
+  - low_rates_pre_covid: 2017-01-01 to 2020-02-29
+  - covid_rebound: 2020-03-01 to 2021-12-31
+  - tightening_good_news_bad: 2022-01-01 to 2023-12-31
+  - easing_and_tariffs: 2024-01-01 to 2026-03-01
+  - energy_shock_tightening: 2026-03-02 to present
+  keywords:
+  - ADP
+  - ADP National Employment Report
+  - National Employment Report
+  - private payrolls
+  - occupazione privata
+  - payroll privati
+  - payroll
+  - nonfarm payrolls
+  - sorpresa macro
+  - macro surprise
+  - consenso
+  - consensus
+  - Stanford Digital Economy Lab
+  - revisione metodologica
+  - mercato del lavoro
+  - labour market
+  - Treasury
+  - rendimenti
+  - yields
+  - dollaro
+  - dollar index
+  - azionario
+  - equities
+  - Fed
+  - FOMC
+  - rialzo dei tassi
+  - rate hike
+  - ISM
+  - event study
+  - good news is bad news
 - source_file: Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
     a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
     d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,

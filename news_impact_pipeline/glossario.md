@@ -48,6 +48,7 @@ già pronto.
 - **Comitato esecutivo della BCE (Executive Board)** — i sei membri a tempo pieno che guidano la BCE: presidente, vicepresidente, capo economista (prepara analisi e proiezioni) e tre membri con portafogli come le operazioni di mercato. Mandato di otto anni non rinnovabile. Li sceglie il Consiglio europeo dopo aver consultato il Parlamento europeo e il Consiglio direttivo, che non hanno potere di veto.
 - **Conference Board (Consumer Confidence Index)** — indice mensile USA della fiducia dei consumatori, costruito da un'associazione privata di imprese; pesa molto la valutazione del mercato del lavoro. Sotto 80 nella componente aspettative è storicamente associato a rischio di recessione.
 - **Consenso** — media delle previsioni degli analisti prima di una release; la "sorpresa" è la differenza fra dato pubblicato e consenso. Fornitori diversi (Reuters, Bloomberg, Wind) pubblicano consensi diversi.
+- **Continuing claims (richieste continuative)** — numero di persone che continuano a ricevere il sussidio di disoccupazione negli USA, pubblicato il giovedì con una settimana di ritardo rispetto alle richieste iniziali. Se salgono mentre le iniziali scendono, i licenziamenti sono pochi ma le assunzioni lente: chi perde il lavoro fatica a ritrovarlo.
 - **Core (inflazione di fondo)** — l'inflazione esclusi energia e alimentari freschi, perché quelle voci sono volatili e guidate da fattori esterni; il core misura meglio la pressione generata dall'economia interna.
 - **Caixin PMI (dal 2025 RatingDog)** — il PMI manifatturiero cinese privato (S&P Global), più orientato alle imprese private e all'export di quello ufficiale NBS; esce pochi giorni dopo il dato ufficiale.
 - **CPI (Consumer Price Index)** — indice dei prezzi al consumo, la misura di inflazione percepita dalle famiglie.
@@ -140,6 +141,7 @@ già pronto.
 - **Futures DI (Depósito Interfinanceiro)** — futures brasiliani sul tasso interbancario medio futuro: dicono dove il mercato vede il costo del denaro in Brasile. Salgono quando cresce il rischio fiscale o l'inflazione attesa.
 - **Futures su indici azionari** — contratti che scambiano il valore futuro di un indice (S&P 500, Nasdaq-100) quasi 24 ore su 24: di notte e al mattino europeo sono la migliore stima di come aprirà Wall Street, ma non sono la chiusura.
 - **Gilt** — i titoli di Stato del Regno Unito. In DB li rappresenta l'ETF `IGLT.L`, che è un prezzo: scende quando i rendimenti dei gilt salgono.
+- **Good news is bad news** — fase in cui un dato economico forte fa scendere le azioni: più crescita e lavoro → più stretta attesa dalla banca centrale → tassi reali più alti → utili futuri scontati di più. Tipica dei cicli di rialzi (2022-2023, 2026); nelle fasi di tassi fermi o in taglio prevale il canale degli utili e il dato forte fa salire le borse.
 - **Guidance (aziendale)** — la previsione che un'azienda fornisce sui propri risultati futuri.
 - **Hyperscaler** — i grandi operatori cloud (Amazon, Microsoft, Google, Meta) che costruiscono data center su scala mondiale; i principali clienti del capex AI.
 - **Ibovespa (Bovespa)** — l'indice principale della borsa di San Paolo, pesato su Petrobras, Vale e le grandi banche. Non è in DB: lo rappresenta `EWZ`.
@@ -186,6 +188,7 @@ già pronto.
 - **Aramco (Saudi Aramco)** — la compagnia petrolifera di Stato saudita, primo esportatore di greggio al mondo; gestisce impianti chiave come Abqaiq (stabilizzazione del greggio), Ras Tanura e il terminal di Yanbu sul Mar Rosso.
 - **Articolo 49.3** — norma della Costituzione francese che consente al governo di far approvare un testo (tipicamente il bilancio) senza voto dell'Assemblea; in cambio l'opposizione può presentare una mozione di sfiducia, che se passa fa cadere il governo.
 - **Articolo 5 (NATO)** — la clausola di difesa collettiva del Trattato del Nord Atlantico: un attacco armato contro un membro è considerato un attacco contro tutti. «Garanzie modellate sull'Articolo 5» per l'Ucraina significa un impegno di difesa da parte di altri Paesi senza l'adesione formale alla NATO.
+- **Ballottaggio (Francia)** — il secondo turno delle presidenziali francesi fra i due candidati più votati al primo, due settimane dopo. Per i mercati conta quali due arrivano al ballottaggio, perché fissa l'insieme dei programmi possibili.
 - **BIS (Bureau of Industry and Security)** — l'ufficio del Dipartimento del Commercio USA che scrive e applica i controlli all'export di tecnologie sensibili (chip avanzati, macchinari per produrli) e gestisce la Entity List.
 - **CENTCOM** — United States Central Command, il comando militare USA competente per Medio Oriente e Asia centrale.
 - **Centrão** — il blocco di partiti di centro-destra del Congresso brasiliano senza un'ideologia forte, che appoggia il governo di turno in cambio di incarichi e fondi; senza di lui nessun presidente ha una maggioranza.
@@ -245,6 +248,7 @@ già pronto.
 - **Crack spread 3-2-1 (`CRACK_321`)** — il margine lordo di una raffineria: il valore di 2 barili di benzina + 1 di distillato meno il costo di 3 barili di greggio. Sale quando i prodotti raffinati sono scarsi rispetto al greggio. Serie *derivata*, calcolata e salvata come ticker nel DB del progetto.
 - **Dazio (tariffa)** — imposta su un bene importato; ne aumenta il prezzo per l'acquirente domestico.
 - **DRAM / NAND / HBM** — tipi di memoria per computer. DRAM = memoria volatile di sistema; NAND = memoria di archiviazione permanente (SSD); HBM (High Bandwidth Memory) = memoria ad altissima banda per acceleratori AI, il segmento a margine più alto.
+- **EIA (Energy Information Administration)** — l'agenzia statistica dell'energia del governo USA. Ogni mercoledì pubblica le scorte settimanali di greggio, benzina e distillati e la produzione americana: scorte che salgono più del previsto indicano un mercato fisico meno teso e pesano sul prezzo.
 - **GNL** — gas naturale liquefatto: gas raffreddato a −162°C per essere trasportato via nave invece che via gasdotto.
 - **GPL (gas di petrolio liquefatto, in inglese LPG)** — propano e butano liquefatti sotto pressione, sottoprodotti di estrazione e raffinazione; viaggiano su navi dedicate (gasiere GPL). Da non confondere con il GNL, che è metano.
 - **Kpler** — società di analisi che traccia via satellite e dati AIS i carichi di petrolio, gas e prodotti raffinati nave per nave; le sue stime dei flussi (es. attraverso Hormuz) sono una delle fonti più citate quando i dati ufficiali non ci sono.
@@ -257,6 +261,7 @@ già pronto.
 - **Scorte settimanali EIA** — il dato del mercoledì dell'Energy Information Administration USA sulle scorte di greggio, benzina e distillati; un calo superiore alle attese segnala domanda forte o offerta scarsa.
 - **Scorte strategiche (SPR, Strategic Petroleum Reserve)** — riserve d'emergenza di greggio e prodotti detenute dai governi; un rilascio coordinato aggiunge offerta temporanea e tende a pesare sul prezzo, per lo più nei giorni successivi all'annuncio.
 - **Shut-in** — produzione petrolifera fermata in via precauzionale (tipicamente le piattaforme del Golfo del Messico all'arrivo di una tempesta): offerta tolta subito ma per lo più temporanea.
+- **SPR (Strategic Petroleum Reserve)** — la riserva strategica di petrolio del governo USA, in caverne saline sulla costa del Golfo del Messico, da immettere sul mercato in caso di shock d'offerta. Più è bassa, più è sottile il cuscinetto disponibile per una crisi.
 - **Staio (bushel)** — unità di misura dei cereali americani, circa 27 kg per il grano; i futures su grano e mais sono quotati in cent per bushel — leggere le variazioni %, mai i livelli.
 
 ## Ticker e asset
