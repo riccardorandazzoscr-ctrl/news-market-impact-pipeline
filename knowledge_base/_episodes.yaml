@@ -1,5 +1,5 @@
-generated_at: '2026-12-04T11:52:05'
-num_episodes: 2006
+generated_at: '2026-12-05T09:09:58'
+num_episodes: 2062
 episodes:
 - date: '1984-01-01'
   theme: commodity_energy
@@ -104217,9 +104217,10 @@ episodes:
         - neg
 - date: '2019-03-08'
   theme: macro_data
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neg
   - pos
@@ -104248,6 +104249,7 @@ episodes:
       regimi ed episodi storici (2017–ottobre 2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -104281,7 +104283,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2019-03-08:macro_data:-
     geo: ''
@@ -104302,12 +104304,20 @@ episodes:
       - neg
     sources:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
     evidence:
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -125122,9 +125132,10 @@ episodes:
         - neutral
 - date: '2023-11-03'
   theme: macro_data
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neg
   - pos
@@ -125159,6 +125170,7 @@ episodes:
       regimi ed episodi storici (2017–ottobre 2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -125192,7 +125204,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2023-11-03:macro_data:-
     geo: ''
@@ -125214,12 +125226,20 @@ episodes:
       - neg
     sources:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
     evidence:
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -133366,9 +133386,10 @@ episodes:
       directions_by_reference: {}
 - date: '2024-08-02'
   theme: macro_data
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neg
   - pos
@@ -133396,6 +133417,7 @@ episodes:
       regimi ed episodi storici (2017–ottobre 2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -133429,7 +133451,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2024-08-02:macro_data:-
     geo: ''
@@ -133449,12 +133471,20 @@ episodes:
       - neg
     sources:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
     evidence:
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -134600,6 +134630,7 @@ episodes:
       regimi ed episodi storici (2017–ottobre 2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -134682,7 +134713,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 24
+  n_sources: 25
   events:
   - event_id: 2024-09-06:macro_data:-
     geo: ''
@@ -134724,6 +134755,7 @@ episodes:
     - card:2026-08-14/news_02.md
     - card:2026-08-14/news_05.md
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -134797,6 +134829,13 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -141215,6 +141254,7 @@ episodes:
       regimi ed episodi storici (2017–ottobre 2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -141304,7 +141344,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 31
+  n_sources: 32
   events:
   - event_id: 2025-03-07:macro_data:-
     geo: ''
@@ -141354,6 +141394,7 @@ episodes:
     - card:2026-08-14/news_02.md
     - card:2026-08-14/news_05.md
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -141448,6 +141489,13 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -144798,9 +144846,10 @@ episodes:
       directions_by_reference: {}
 - date: '2025-08-01'
   theme: macro_data
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neg
   - pos
@@ -144850,6 +144899,7 @@ episodes:
       regimi ed episodi storici (2017–ottobre 2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -144890,7 +144940,7 @@ episodes:
   - inflation_upside
   - labour_market
   - nfp
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2025-08-01:macro_data:-
     geo: ''
@@ -144913,12 +144963,20 @@ episodes:
       - neg
     sources:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
     evidence:
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -150239,9 +150297,10 @@ episodes:
         - neutral
 - date: '2026-03-06'
   theme: macro_data
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neg
   - pos
@@ -150278,6 +150337,7 @@ episodes:
       regimi ed episodi storici (2017–ottobre 2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -150311,7 +150371,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2026-03-06:macro_data:-
     geo: ''
@@ -150335,12 +150395,20 @@ episodes:
       - neg
     sources:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
     evidence:
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -155821,9 +155889,10 @@ episodes:
         - pos
 - date: '2026-08-07'
   theme: macro_data
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neg
   - pos
@@ -155860,6 +155929,7 @@ episodes:
       regimi ed episodi storici (2017–ottobre 2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -155898,7 +155968,7 @@ episodes:
   subthemes_local:
   - labour_market
   - nfp
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2026-08-07:macro_data:-
     geo: ''
@@ -155922,12 +155992,20 @@ episodes:
       - neg
     sources:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
     evidence:
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -157744,9 +157822,10 @@ episodes:
         - neg
 - date: '2026-10-02'
   theme: macro_data
-  direction: neutral
+  direction: mixed
   directions:
   - neutral
+  - pos
   directions_declared:
   - neg
   - pos
@@ -157799,6 +157878,7 @@ episodes:
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
     ^FVX:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
@@ -157854,7 +157934,7 @@ episodes:
   - japan_release
   - labour_market
   - nfp
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2026-10-02:macro_data:-
     geo: ''
@@ -157880,12 +157960,20 @@ episodes:
       - neg
     sources:
     - card:2026-12-04/news_05.md
+    - card:2026-12-05/news_01.md
     - kb:Sorprese su payroll e ISM negli Stati Uniti e trasmissione a Treasury, dollaro,
       oro e azionario; regimi ed episodi storici (2017–ottobre 2026)/Sorprese su payroll
       e ISM negli Stati Uniti e trasmissione a Treasury, dollaro, oro e azionario-
       regimi ed episodi storici (2017–ottobre 2026).md
     evidence:
     - source: card:2026-12-04/news_05.md
+      subthemes_local:
+      - labour_market
+      - nfp
+      directions_by_reference:
+        ^FVX:
+        - neg
+    - source: card:2026-12-05/news_01.md
       subthemes_local:
       - labour_market
       - nfp
@@ -159704,6 +159792,31 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neutral
+- date: '2026-12-04'
+  theme: macro_data
+  direction: pos
+  directions:
+  - pos
+  directions_declared: []
+  directions_local:
+  - neg
+  - pos
+  declared: false
+  subthemes:
+  - labour_market
+  - nfp
+  subthemes_local: []
+  n_sources: 1
+  events:
+  - event_id: 2026-12-04:macro_data:-
+    geo: ''
+    subthemes_local: []
+    sources:
+    - card:2026-12-05/news_01.md
+    evidence:
+    - source: card:2026-12-05/news_01.md
+      subthemes_local: []
+      directions_by_reference: {}
 - date: '1994-02-04'
   theme: monetary_policy
   direction: neg
@@ -160813,6 +160926,136 @@ episodes:
         BTP_BUND_SPREAD:
         - neg
         - pos
+- date: '2011-07-14'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2011-07-14:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - pos
+- date: '2011-08-02'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2011-08-02:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
+        - pos
 - date: '2011-08-04'
   theme: monetary_policy
   direction: pos
@@ -161279,6 +161522,61 @@ episodes:
       - rate_decision
       directions_by_reference:
         BTP_BUND_SPREAD:
+        - pos
+- date: '2012-02-10'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2012-02-10:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
         - pos
 - date: '2012-04-16'
   theme: monetary_policy
@@ -162872,6 +163170,115 @@ episodes:
       subthemes_local:
       - term_premium
       directions_by_reference: {}
+- date: '2015-06-10'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  directions_by_reference:
+    DX-Y.NYB:
+    - neutral
+    JPY=X:
+    - neg
+    ^N225:
+    - neg
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2015-06-10:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      DX-Y.NYB:
+      - neutral
+      ^N225:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        DX-Y.NYB:
+        - neutral
+  - event_id: 2015-06-10:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
 - date: '2015-07-06'
   theme: monetary_policy
   direction: ''
@@ -163889,6 +164296,244 @@ episodes:
       directions_by_reference:
         JPY=X:
         - pos
+- date: '2016-06-14'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2016-06-14:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
+- date: '2016-06-24'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - neg
+    - pos
+    ^N225:
+    - neg
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2016-06-24:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      ^N225:
+      - neg
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
+        - neg
+        - pos
+  - event_id: 2016-06-24:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
+        - pos
+- date: '2016-08-18'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+    ^N225:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2016-08-18:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      ^N225:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
+        - neutral
+  - event_id: 2016-08-18:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
 - date: '2016-09-21'
   theme: monetary_policy
   direction: mixed
@@ -168740,6 +169385,61 @@ episodes:
       directions_by_reference:
         CNY=X:
         - pos
+- date: '2022-03-29'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  n_sources: 1
+  events:
+  - event_id: 2022-03-29:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        JPY=X:
+        - neg
 - date: '2022-04-20'
   theme: monetary_policy
   direction: mixed
@@ -169145,6 +169845,68 @@ episodes:
       directions_by_reference:
         FTSEMIB.MI:
         - neg
+- date: '2022-06-10'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - neg
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - us_data
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2022-06-10:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - us_data
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - us_data
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
+        - pos
 - date: '2022-06-13'
   theme: monetary_policy
   direction: neg
@@ -171013,35 +171775,72 @@ episodes:
   - neg
   directions_declared:
   - neg
+  - neutral
   directions_by_reference:
+    DX-Y.NYB:
+    - neutral
     JPY=X:
     - neg
+    ^N225:
+    - neg
   direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
     JPY=X:
     - card:2026-09-19/news_05.md
     - card:2026-12-03/news_02.md
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
   directions_local:
   - neg
   declared: true
   subthemes:
   - boj
   - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
   subthemes_local:
   - fx_intervention
   - japan_release
-  n_sources: 2
+  - jpy
+  - rate_check
+  - us_data
+  n_sources: 3
   events:
   - event_id: 2022-09-14:monetary_policy:japan_release
     geo: japan_release
     subthemes_local:
     - fx_intervention
     - japan_release
+    - jpy
+    - rate_check
+    - us_data
     directions_by_reference:
+      DX-Y.NYB:
+      - neutral
       JPY=X:
+      - neg
+      ^N225:
       - neg
     sources:
     - card:2026-09-19/news_05.md
     - card:2026-12-03/news_02.md
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
     evidence:
     - source: card:2026-09-19/news_05.md
       subthemes_local:
@@ -171056,6 +171855,42 @@ episodes:
       directions_by_reference:
         JPY=X:
         - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - rate_check
+      - us_data
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - rate_check
+      - us_data
+      directions_by_reference:
+        ^N225:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - rate_check
+      - us_data
+      directions_by_reference:
+        DX-Y.NYB:
+        - neutral
 - date: '2022-09-15'
   theme: monetary_policy
   direction: neg
@@ -171993,6 +172828,68 @@ episodes:
       - fx_intervention
       - jpy
       directions_by_reference: {}
+- date: '2022-10-13'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - neg
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - us_data
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2022-10-13:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - us_data
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - us_data
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
+        - pos
 - date: '2022-10-20'
   theme: monetary_policy
   direction: neutral
@@ -175837,6 +176734,61 @@ episodes:
       - eurozone_release
       - rate_decision
       directions_by_reference: {}
+- date: '2023-06-27'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2023-06-27:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
 - date: '2023-07-04'
   theme: monetary_policy
   direction: ''
@@ -177725,6 +178677,64 @@ episodes:
       directions_by_reference:
         ^FVX:
         - pos
+- date: '2023-09-29'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - us_data
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2023-09-29:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - us_data
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - us_data
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
 - date: '2023-10-03'
   theme: monetary_policy
   direction: neg
@@ -177790,6 +178800,64 @@ episodes:
       directions_by_reference:
         IEF:
         - neg
+- date: '2023-10-04'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - us_data
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2023-10-04:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - us_data
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - us_data
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
 - date: '2023-10-19'
   theme: monetary_policy
   direction: mixed
@@ -178186,6 +179254,8 @@ episodes:
     - neutral
     IEAG.AS:
     - neutral
+    JPY=X:
+    - neutral
   direction_sources:
     BTP_BUND_SPREAD:
     - kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause,
@@ -178199,6 +179269,11 @@ episodes:
     - kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause,
       regimi ed episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_
       sorprese su tassi, guidance e pause, regimi ed episodi storici 2011-2026.md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
   directions_local: []
   declared: true
   subthemes:
@@ -178206,30 +179281,61 @@ episodes:
   - ecb_meeting_day
   - forward_guidance
   - fragmentation_risk
+  - fx_intervention
+  - joint_statement
+  - jpy
   - policy_pause
   - press_conference_reversal
+  - rate_check
   - rate_surprise
   - staff_projections
+  - verbal_warning
   subthemes_local:
   - ecb
+  - fx_intervention
+  - jpy
   - rate_decision
-  n_sources: 1
+  - us_data
+  - verbal_warning
+  n_sources: 2
   events:
   - event_id: 2023-10-26:monetary_policy:-
     geo: ''
     subthemes_local:
     - ecb
+    - fx_intervention
+    - jpy
     - rate_decision
+    - us_data
+    - verbal_warning
     directions_by_reference:
       BTP_BUND_SPREAD:
       - neutral
       EURUSD=X:
       - neutral
+      JPY=X:
+      - neutral
     sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
     - kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause,
       regimi ed episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_
       sorprese su tassi, guidance e pause, regimi ed episodi storici 2011-2026.md
     evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - us_data
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
     - source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance
         e pause, regimi ed episodi storici 2011-2026/Decisioni BCE nelle giornate
         di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi storici
@@ -178272,6 +179378,64 @@ episodes:
       - rate_decision
       directions_by_reference:
         IEAG.AS:
+        - neutral
+- date: '2023-10-27'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - us_data
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2023-10-27:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - us_data
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - us_data
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
         - neutral
 - date: '2023-10-31'
   theme: monetary_policy
@@ -179601,6 +180765,119 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+- date: '2024-03-21'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2024-03-21:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
+- date: '2024-03-27'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - boj_policy
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2024-03-27:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - boj_policy
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - boj_policy
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
 - date: '2024-03-31'
   theme: monetary_policy
   direction: pos
@@ -179674,6 +180951,61 @@ episodes:
     - source: card:2026-08-14/news_03.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2024-04-02'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2024-04-02:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
 - date: '2024-04-10'
   theme: monetary_policy
   direction: neg
@@ -180025,6 +181357,253 @@ episodes:
       directions_by_reference:
         IEF:
         - neg
+- date: '2024-04-17'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    DX-Y.NYB:
+    - neg
+    JPY=X:
+    - neg
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  n_sources: 1
+  events:
+  - event_id: 2024-04-17:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    directions_by_reference:
+      DX-Y.NYB:
+      - neg
+      JPY=X:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        DX-Y.NYB:
+        - neg
+- date: '2024-04-18'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    ^N225:
+    - neutral
+  direction_sources:
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  n_sources: 1
+  events:
+  - event_id: 2024-04-18:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    directions_by_reference:
+      ^N225:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        ^N225:
+        - neutral
+- date: '2024-04-23'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2024-04-23:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
+- date: '2024-04-26'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - neg
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - boj_policy
+  - fx_intervention
+  - jpy
+  - rate_check
+  n_sources: 1
+  events:
+  - event_id: 2024-04-26:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - boj_policy
+    - fx_intervention
+    - jpy
+    - rate_check
+    directions_by_reference:
+      JPY=X:
+      - neg
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - boj_policy
+      - fx_intervention
+      - jpy
+      - rate_check
+      directions_by_reference:
+        JPY=X:
+        - neg
+        - pos
 - date: '2024-04-29'
   theme: monetary_policy
   direction: mixed
@@ -181172,6 +182751,217 @@ episodes:
       directions_by_reference:
         ^FVX:
         - pos
+- date: '2024-06-26'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    DX-Y.NYB:
+    - neutral
+    JPY=X:
+    - neutral
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2024-06-26:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      DX-Y.NYB:
+      - neutral
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        DX-Y.NYB:
+        - neutral
+- date: '2024-06-27'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+    ^N225:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - us_data
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2024-06-27:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - us_data
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+      ^N225:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - us_data
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
+        - neutral
+- date: '2024-06-28'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - us_data
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2024-06-28:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - us_data
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - us_data
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
 - date: '2024-06-30'
   theme: monetary_policy
   direction: mixed
@@ -182736,9 +184526,17 @@ episodes:
     JPY=X:
     - card:2026-09-14/news_04.md
     - card:2026-09-18/news_02.md
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
   directions_local:
@@ -182763,32 +184561,45 @@ episodes:
   - intervention
   - japan
   - japan_release
+  - joint_statement
   - jpy
   - long_end_rates
   - nirp
+  - rate_check
   - rate_decision
   - rate_hike_expected
   - rates
   - risk_off
   - safe_haven
   - term_premium
+  - verbal_warning
   - warsh
   - ycc
   - yen
   subthemes_local:
   - boj
   - boj_divergence
+  - boj_policy
+  - fx_intervention
   - guidance_pivot
   - japan_release
   - jpy
   - risk_off
+  - verbal_warning
   - yen
-  n_sources: 28
+  n_sources: 29
   events:
   - event_id: 2024-08-07:monetary_policy:-
     geo: ''
     subthemes_local:
+    - boj_policy
+    - fx_intervention
     - guidance_pivot
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      ^N225:
+      - pos
     sources:
     - card:2026-07-26/news_02.md
     - card:2026-07-31/news_03.md
@@ -182806,6 +184617,10 @@ episodes:
     - card:2026-09-03/news_04.md
     - card:2026-09-04/news_01.md
     - card:2026-09-10/news_06.md
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
     evidence:
     - source: card:2026-07-26/news_02.md
       subthemes_local: []
@@ -182856,15 +184671,30 @@ episodes:
     - source: card:2026-09-10/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - boj_policy
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
+        - pos
   - event_id: 2024-08-07:monetary_policy:japan_release
     geo: japan_release
     subthemes_local:
     - boj
     - boj_divergence
+    - boj_policy
+    - fx_intervention
     - guidance_pivot
     - japan_release
     - jpy
     - risk_off
+    - verbal_warning
     - yen
     directions_by_reference:
       JPY=X:
@@ -182883,6 +184713,10 @@ episodes:
     - card:2026-09-05/news_05.md
     - card:2026-09-14/news_04.md
     - card:2026-09-18/news_02.md
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     evidence:
@@ -182950,6 +184784,18 @@ episodes:
       - boj
       - guidance_pivot
       - yen
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - boj_policy
+      - fx_intervention
+      - jpy
+      - verbal_warning
       directions_by_reference:
         JPY=X:
         - pos
@@ -188138,6 +189984,102 @@ episodes:
       directions_by_reference:
         EURUSD=X:
         - pos
+- date: '2025-09-12'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  - pos
+  directions_by_reference:
+    DX-Y.NYB:
+    - neutral
+    JPY=X:
+    - pos
+    ^N225:
+    - pos
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  n_sources: 1
+  events:
+  - event_id: 2025-09-12:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    directions_by_reference:
+      DX-Y.NYB:
+      - neutral
+      JPY=X:
+      - pos
+      ^N225:
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        JPY=X:
+        - pos
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        ^N225:
+        - pos
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        DX-Y.NYB:
+        - neutral
 - date: '2025-09-17'
   theme: monetary_policy
   direction: ''
@@ -188474,6 +190416,82 @@ episodes:
       - rate_decision
       directions_by_reference:
         EURUSD=X:
+        - neutral
+- date: '2025-11-21'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neg
+    ^N225:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2025-11-21:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+      ^N225:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
         - neutral
 - date: '2025-12-01'
   theme: monetary_policy
@@ -189329,6 +191347,160 @@ episodes:
       subthemes_local:
       - cny
       directions_by_reference: {}
+- date: '2026-01-13'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    DX-Y.NYB:
+    - neg
+    JPY=X:
+    - neg
+    ^N225:
+    - neg
+    - pos
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  n_sources: 1
+  events:
+  - event_id: 2026-01-13:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    directions_by_reference:
+      DX-Y.NYB:
+      - neg
+      JPY=X:
+      - neg
+      ^N225:
+      - neg
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        ^N225:
+        - neg
+        - pos
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        DX-Y.NYB:
+        - neg
+- date: '2026-01-14'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2026-01-14:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
 - date: '2026-01-15'
   theme: monetary_policy
   direction: neg
@@ -189641,6 +191813,164 @@ episodes:
       - hawkish
       - rate_decision
       directions_by_reference: {}
+- date: '2026-01-23'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    DX-Y.NYB:
+    - neg
+    JPY=X:
+    - neg
+    - pos
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - boj_policy
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  n_sources: 1
+  events:
+  - event_id: 2026-01-23:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    - rate_check
+    directions_by_reference:
+      DX-Y.NYB:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      - rate_check
+      directions_by_reference:
+        DX-Y.NYB:
+        - neg
+  - event_id: 2026-01-23:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - boj_policy
+    - fx_intervention
+    - joint_statement
+    - jpy
+    - rate_check
+    directions_by_reference:
+      JPY=X:
+      - neg
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - boj_policy
+      - fx_intervention
+      - joint_statement
+      - jpy
+      - rate_check
+      directions_by_reference:
+        JPY=X:
+        - neg
+        - pos
+- date: '2026-01-26'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    ^N225:
+    - neg
+  direction_sources:
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  n_sources: 1
+  events:
+  - event_id: 2026-01-26:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    - rate_check
+    directions_by_reference:
+      ^N225:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      - rate_check
+      directions_by_reference:
+        ^N225:
+        - neg
 - date: '2026-01-28'
   theme: monetary_policy
   direction: ''
@@ -190409,6 +192739,64 @@ episodes:
         - pos
         ^AXJO:
         - pos
+- date: '2026-03-30'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    JPY=X:
+    - neg
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - boj_policy
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2026-03-30:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - boj_policy
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - boj_policy
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
 - date: '2026-04-10'
   theme: monetary_policy
   direction: ''
@@ -190521,6 +192909,123 @@ episodes:
       directions_by_reference:
         EWY:
         - neutral
+- date: '2026-04-24'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    JPY=X:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2026-04-24:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neutral
+- date: '2026-04-28'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - neg
+    - pos
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - boj_policy
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2026-04-28:monetary_policy:japan_release
+    geo: japan_release
+    subthemes_local:
+    - boj_policy
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      JPY=X:
+      - neg
+      - pos
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - boj_policy
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
+        - pos
 - date: '2026-04-29'
   theme: monetary_policy
   direction: ''
@@ -194224,6 +196729,102 @@ episodes:
       directions_by_reference:
         EWT:
         - pos
+- date: '2026-11-13'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  directions_by_reference:
+    DX-Y.NYB:
+    - neutral
+    JPY=X:
+    - neg
+    ^N225:
+    - neutral
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2026-11-13:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      DX-Y.NYB:
+      - neutral
+      JPY=X:
+      - neg
+      ^N225:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
+        - neutral
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        DX-Y.NYB:
+        - neutral
 - date: '2026-11-17'
   theme: monetary_policy
   direction: neutral
@@ -194768,6 +197369,260 @@ episodes:
       - pboc
       directions_by_reference:
         KWEB:
+        - neutral
+- date: '2026-12-02'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  directions_by_reference:
+    DX-Y.NYB:
+    - neutral
+    JPY=X:
+    - neg
+    ^N225:
+    - neutral
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  n_sources: 1
+  events:
+  - event_id: 2026-12-02:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - jpy
+    - verbal_warning
+    directions_by_reference:
+      DX-Y.NYB:
+      - neutral
+      JPY=X:
+      - neg
+      ^N225:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        ^N225:
+        - neutral
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - jpy
+      - verbal_warning
+      directions_by_reference:
+        DX-Y.NYB:
+        - neutral
+- date: '2026-12-03'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    DX-Y.NYB:
+    - neg
+    JPY=X:
+    - neg
+  direction_sources:
+    DX-Y.NYB:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  n_sources: 1
+  events:
+  - event_id: 2026-12-03:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    directions_by_reference:
+      DX-Y.NYB:
+      - neg
+      JPY=X:
+      - neg
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        JPY=X:
+        - neg
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        DX-Y.NYB:
+        - neg
+- date: '2026-12-04'
+  theme: monetary_policy
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  - pos
+  directions_by_reference:
+    JPY=X:
+    - neg
+    - pos
+    ^N225:
+    - neutral
+  direction_sources:
+    JPY=X:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    ^N225:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - rate_check
+  - verbal_warning
+  subthemes_local:
+  - fx_intervention
+  - joint_statement
+  - jpy
+  - us_data
+  n_sources: 1
+  events:
+  - event_id: 2026-12-04:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - fx_intervention
+    - joint_statement
+    - jpy
+    - us_data
+    directions_by_reference:
+      JPY=X:
+      - neg
+      - pos
+      ^N225:
+      - neutral
+    sources:
+    - kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+      reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e
+      dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei
+      e dollaro (2011-presente).md
+    evidence:
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      - us_data
+      directions_by_reference:
+        JPY=X:
+        - neg
+        - pos
+    - source: kb:Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+        reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali
+        e dichiarazioni congiunte sullo yen senza intervento_ reazione di USD_JPY,
+        Nikkei e dollaro (2011-presente).md
+      subthemes_local:
+      - fx_intervention
+      - joint_statement
+      - jpy
+      directions_by_reference:
+        ^N225:
         - neutral
 - date: '2016-06-23'
   theme: regulatory
@@ -199533,6 +202388,110 @@ episodes:
       directions_by_reference:
         SOXX:
         - neutral
+- date: '2019-10-23'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neg
+    ETH-USD:
+    - neg
+    GC=F:
+    - neutral
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2019-10-23:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neg
+      ETH-USD:
+      - neg
+      GC=F:
+      - neutral
+      ^NDX:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        GC=F:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        ^NDX:
+        - neutral
 - date: '2020-06-08'
   theme: structural_themes
   direction: ''
@@ -200657,6 +203616,115 @@ episodes:
         SOXX:
         - neg
         - pos
+- date: '2022-07-05'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neutral
+    ETH-USD:
+    - neutral
+    GC=F:
+    - neutral
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2022-07-05:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neutral
+      ETH-USD:
+      - neutral
+      GC=F:
+      - neutral
+      ^NDX:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        GC=F:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ^NDX:
+        - neutral
 - date: '2022-07-20'
   theme: structural_themes
   direction: ''
@@ -205553,27 +208621,121 @@ episodes:
   direction: pos
   directions:
   - pos
-  directions_declared: []
+  directions_declared:
+  - neutral
+  - pos
+  directions_by_reference:
+    BTC-USD:
+    - pos
+    ETH-USD:
+    - pos
+    GC=F:
+    - neutral
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
   directions_local: []
-  declared: false
+  declared: true
   subthemes:
   - ai_semis
+  - bitcoin
   - concentration_risk
   - crisis_resolution
+  - crypto_security
   - governance
   - key_person_risk
-  subthemes_local: []
-  n_sources: 1
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  n_sources: 2
   events:
   - event_id: 2024-08-13:structural_themes:-
     geo: ''
-    subthemes_local: []
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - pos
+      ETH-USD:
+      - pos
+      GC=F:
+      - neutral
+      ^NDX:
+      - neutral
     sources:
     - card:2026-11-24/news_01.md
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
     evidence:
     - source: card:2026-11-24/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        GC=F:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ^NDX:
+        - neutral
 - date: '2024-08-28'
   theme: structural_themes
   direction: neutral
@@ -206146,6 +209308,7 @@ episodes:
       e posizionamento (2016-presente).md
     ^NDX:
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Guidance dei produttori di semiconduttori e reazione dell'indice di settore_
       sorpresa, fase del ciclo e posizionamento (2016-presente)/Guidance dei produttori
       di semiconduttori e reazione dell'indice di settore_ sorpresa, fase del ciclo
@@ -206181,7 +209344,7 @@ episodes:
   - earnings_shock
   - foundry_logic
   - valuation_derisking
-  n_sources: 8
+  n_sources: 9
   events:
   - event_id: 2024-10-15:structural_themes:-
     geo: ''
@@ -206204,6 +209367,7 @@ episodes:
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
       (2023–2026).md
     - kb:Guidance dei produttori di semiconduttori e reazione dell'indice di settore_
@@ -206247,6 +209411,14 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-04/news_02.md
+      subthemes_local:
+      - ai_semis
+      - earnings_shock
+      - valuation_derisking
+      directions_by_reference:
+        ^NDX:
+        - neg
+    - source: card:2026-12-05/news_02.md
       subthemes_local:
       - ai_semis
       - earnings_shock
@@ -206409,6 +209581,58 @@ episodes:
         - neutral
         XLU:
         - neg
+- date: '2024-11-12'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2024-11-12:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neutral
 - date: '2024-11-20'
   theme: structural_themes
   direction: neutral
@@ -206718,6 +209942,177 @@ episodes:
         della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026).md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2024-12-10'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neg
+    ETH-USD:
+    - neg
+    GC=F:
+    - neutral
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2024-12-10:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neg
+      ETH-USD:
+      - neg
+      GC=F:
+      - neutral
+      ^NDX:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        GC=F:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        ^NDX:
+        - neutral
+- date: '2024-12-12'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - pos
+  directions_by_reference:
+    BTC-USD:
+    - pos
+    ETH-USD:
+    - pos
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2024-12-12:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - pos
+      ETH-USD:
+      - pos
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - pos
 - date: '2024-12-13'
   theme: structural_themes
   direction: pos
@@ -208513,6 +211908,58 @@ episodes:
         ^NDX:
         - neg
         - pos
+- date: '2025-03-11'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2025-03-11:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neutral
 - date: '2025-03-13'
   theme: structural_themes
   direction: pos
@@ -208647,6 +212094,7 @@ episodes:
     - card:2026-10-29/news_03.md
     - card:2026-11-03/news_04.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento azionario del capex AI_ emissioni degli hyperscaler, IPO della
       filiera e trasmissione a semiconduttori, indice e credito (2023-presente)/Finanziamento
       azionario del capex AI_ emissioni degli hyperscaler, IPO della filiera e trasmissione
@@ -208690,7 +212138,7 @@ episodes:
   - equity_financing
   - ipo_supply
   - valuation_derisking
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2025-03-28:structural_themes:-
     geo: ''
@@ -208716,6 +212164,7 @@ episodes:
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento azionario del capex AI_ emissioni degli hyperscaler, IPO della
       filiera e trasmissione a semiconduttori, indice e credito (2023-presente)/Finanziamento
       azionario del capex AI_ emissioni degli hyperscaler, IPO della filiera e trasmissione
@@ -208775,6 +212224,14 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-04/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - equity_financing
+      - valuation_derisking
+      directions_by_reference:
+        ^NDX:
+        - neg
+    - source: card:2026-12-05/news_02.md
       subthemes_local:
       - ai_capex_financing
       - equity_financing
@@ -209562,6 +213019,164 @@ episodes:
       subthemes_local:
       - export_controls
       directions_by_reference: {}
+- date: '2025-05-12'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neutral
+    ETH-USD:
+    - neutral
+    GC=F:
+    - neutral
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2025-05-12:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neutral
+      ETH-USD:
+      - neutral
+      GC=F:
+      - neutral
+      ^NDX:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        GC=F:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ^NDX:
+        - neutral
+- date: '2025-05-23'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2025-05-23:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neutral
 - date: '2025-05-28'
   theme: structural_themes
   direction: neutral
@@ -211469,6 +215084,7 @@ episodes:
     - card:2026-10-29/news_03.md
     - card:2026-11-03/news_04.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento azionario del capex AI_ emissioni degli hyperscaler, IPO della
       filiera e trasmissione a semiconduttori, indice e credito (2023-presente)/Finanziamento
       azionario del capex AI_ emissioni degli hyperscaler, IPO della filiera e trasmissione
@@ -211507,7 +215123,7 @@ episodes:
   - earnings_shock
   - equity_financing
   - valuation_derisking
-  n_sources: 11
+  n_sources: 12
   events:
   - event_id: 2025-11-11:structural_themes:-
     geo: ''
@@ -211536,6 +215152,7 @@ episodes:
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento azionario del capex AI_ emissioni degli hyperscaler, IPO della
       filiera e trasmissione a semiconduttori, indice e credito (2023-presente)/Finanziamento
       azionario del capex AI_ emissioni degli hyperscaler, IPO della filiera e trasmissione
@@ -211597,6 +215214,13 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-04/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - equity_financing
+      directions_by_reference:
+        ^NDX:
+        - neg
+    - source: card:2026-12-05/news_02.md
       subthemes_local:
       - ai_capex_financing
       - equity_financing
@@ -211795,6 +215419,77 @@ episodes:
       - valuation_derisking
       directions_by_reference:
         SOXX:
+        - neg
+- date: '2025-11-19'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  directions_by_reference:
+    BTC-USD:
+    - neg
+    ETH-USD:
+    - neg
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - post_quantum
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2025-11-19:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - post_quantum
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neg
+      ETH-USD:
+      - neg
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - post_quantum
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - post_quantum
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
         - neg
 - date: '2025-11-20'
   theme: structural_themes
@@ -212083,6 +215778,7 @@ episodes:
     - card:2026-10-29/news_03.md
     - card:2026-11-03/news_04.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -212118,7 +215814,7 @@ episodes:
   - ai_capex_spending
   - hyperscaler_capex
   - valuation_derisking
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2025-12-17:structural_themes:-
     geo: ''
@@ -212145,6 +215841,7 @@ episodes:
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -212203,6 +215900,13 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-04/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - valuation_derisking
+      directions_by_reference:
+        ^NDX:
+        - neg
+    - source: card:2026-12-05/news_02.md
       subthemes_local:
       - ai_capex_financing
       - valuation_derisking
@@ -212688,6 +216392,74 @@ episodes:
         ^NDX:
         - neg
         - pos
+- date: '2026-02-11'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  - pos
+  directions_by_reference:
+    BTC-USD:
+    - pos
+    ETH-USD:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - post_quantum
+  n_sources: 1
+  events:
+  - event_id: 2026-02-11:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - post_quantum
+    directions_by_reference:
+      BTC-USD:
+      - pos
+      ETH-USD:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - post_quantum
+      directions_by_reference:
+        BTC-USD:
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - post_quantum
+      directions_by_reference:
+        ETH-USD:
+        - neutral
 - date: '2026-02-26'
   theme: structural_themes
   direction: pos
@@ -212918,6 +216690,170 @@ episodes:
       - ai_capex_financing
       directions_by_reference:
         ^TNX:
+        - neg
+        - pos
+- date: '2026-03-31'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  - pos
+  directions_by_reference:
+    BTC-USD:
+    - neg
+    - pos
+    ETH-USD:
+    - neg
+    - pos
+    GC=F:
+    - neutral
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2026-03-31:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neg
+      - pos
+      ETH-USD:
+      - neg
+      - pos
+      GC=F:
+      - neutral
+      ^NDX:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neg
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - neg
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        GC=F:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        ^NDX:
+        - neutral
+- date: '2026-04-14'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BTC-USD:
+    - neg
+    - pos
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - post_quantum
+  n_sources: 1
+  events:
+  - event_id: 2026-04-14:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - post_quantum
+    directions_by_reference:
+      BTC-USD:
+      - neg
+      - pos
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - post_quantum
+      directions_by_reference:
+        BTC-USD:
         - neg
         - pos
 - date: '2026-04-24'
@@ -213429,11 +217365,17 @@ episodes:
   - neutral
   - pos
   directions_by_reference:
+    BTC-USD:
+    - neutral
     SOXX:
     - pos
     ^NDX:
     - neutral
   direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
     SOXX:
     - card:2026-10-28/news_02.md
     - card:2026-11-19/news_04.md
@@ -213458,8 +217400,10 @@ episodes:
   subthemes:
   - ai_capex_financing
   - ai_semis
+  - bitcoin
   - circular_financing
   - concentration_risk
+  - crypto_security
   - debt_financing
   - earnings_shock
   - equity_financing
@@ -213467,22 +217411,30 @@ episodes:
   - hyperscaler_capex
   - ipo_supply
   - memory_cycle
+  - post_quantum
+  - quantum_risk
   - valuation_derisking
   subthemes_local:
   - ai_capex_financing
   - ai_semis
+  - bitcoin
   - equity_financing
   - ipo_supply
-  n_sources: 4
+  - quantum_risk
+  n_sources: 5
   events:
   - event_id: 2026-06-01:structural_themes:-
     geo: ''
     subthemes_local:
     - ai_capex_financing
     - ai_semis
+    - bitcoin
     - equity_financing
     - ipo_supply
+    - quantum_risk
     directions_by_reference:
+      BTC-USD:
+      - neutral
       SOXX:
       - pos
       ^NDX:
@@ -213495,6 +217447,9 @@ episodes:
       filiera e trasmissione a semiconduttori, indice e credito (2023-presente)/Finanziamento
       azionario del capex AI_ emissioni degli hyperscaler, IPO della filiera e trasmissione
       a semiconduttori, indice e credito (2023-presente).md
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
     evidence:
     - source: card:2026-10-28/news_02.md
       subthemes_local:
@@ -213545,6 +217500,16 @@ episodes:
       - ipo_supply
       directions_by_reference:
         ^NDX:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
         - neutral
 - date: '2026-06-02'
   theme: structural_themes
@@ -214800,6 +218765,55 @@ episodes:
       directions_by_reference:
         XLU:
         - neutral
+- date: '2026-07-15'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2026-07-15:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neutral
 - date: '2026-07-16'
   theme: structural_themes
   direction: pos
@@ -215868,6 +219882,7 @@ episodes:
     - card:2026-10-29/news_03.md
     - card:2026-11-03/news_04.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -215899,7 +219914,7 @@ episodes:
   - ai_capex_financing
   - ai_semis
   - concentration_risk
-  n_sources: 5
+  n_sources: 6
   events:
   - event_id: 2026-08-28:structural_themes:-
     geo: ''
@@ -215919,6 +219934,7 @@ episodes:
     - card:2026-10-29/news_03.md
     - card:2026-11-03/news_04.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -215946,6 +219962,13 @@ episodes:
         ^NDX:
         - neg
     - source: card:2026-12-04/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - concentration_risk
+      directions_by_reference:
+        ^NDX:
+        - neg
+    - source: card:2026-12-05/news_02.md
       subthemes_local:
       - ai_capex_financing
       - concentration_risk
@@ -216780,6 +220803,7 @@ episodes:
     - card:2026-10-29/news_03.md
     - card:2026-11-03/news_04.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -216809,7 +220833,7 @@ episodes:
   - ai_semis
   - memory_cycle
   - valuation_derisking
-  n_sources: 9
+  n_sources: 10
   events:
   - event_id: 2026-10-14:structural_themes:-
     geo: ''
@@ -216838,6 +220862,7 @@ episodes:
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -216892,6 +220917,13 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-04/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - valuation_derisking
+      directions_by_reference:
+        ^NDX:
+        - neg
+    - source: card:2026-12-05/news_02.md
       subthemes_local:
       - ai_capex_financing
       - valuation_derisking
@@ -217172,6 +221204,7 @@ episodes:
     - card:2026-10-29/news_03.md
     - card:2026-11-03/news_04.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento azionario del capex AI_ emissioni degli hyperscaler, IPO della
       filiera e trasmissione a semiconduttori, indice e credito (2023-presente)/Finanziamento
       azionario del capex AI_ emissioni degli hyperscaler, IPO della filiera e trasmissione
@@ -217207,7 +221240,7 @@ episodes:
   - hyperscaler_capex
   - ipo_supply
   - valuation_derisking
-  n_sources: 7
+  n_sources: 8
   events:
   - event_id: 2026-10-26:structural_themes:-
     geo: ''
@@ -217234,6 +221267,7 @@ episodes:
     - card:2026-11-19/news_04.md
     - card:2026-11-20/news_01.md
     - card:2026-12-04/news_02.md
+    - card:2026-12-05/news_02.md
     - kb:Finanziamento azionario del capex AI_ emissioni degli hyperscaler, IPO della
       filiera e trasmissione a semiconduttori, indice e credito (2023-presente)/Finanziamento
       azionario del capex AI_ emissioni degli hyperscaler, IPO della filiera e trasmissione
@@ -217285,6 +221319,14 @@ episodes:
       directions_by_reference:
         ^NDX:
         - neg
+    - source: card:2026-12-05/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - equity_financing
+      - valuation_derisking
+      directions_by_reference:
+        ^NDX:
+        - neg
     - source: kb:Finanziamento azionario del capex AI_ emissioni degli hyperscaler,
         IPO della filiera e trasmissione a semiconduttori, indice e credito (2023-presente)/Finanziamento
         azionario del capex AI_ emissioni degli hyperscaler, IPO della filiera e trasmissione
@@ -217322,6 +221364,115 @@ episodes:
       directions_by_reference:
         HYG:
         - pos
+- date: '2026-10-27'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neutral
+    ETH-USD:
+    - neutral
+    GC=F:
+    - neutral
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2026-10-27:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neutral
+      ETH-USD:
+      - neutral
+      GC=F:
+      - neutral
+      ^NDX:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        GC=F:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ^NDX:
+        - neutral
 - date: '2026-11-04'
   theme: structural_themes
   direction: ''
@@ -217998,3 +222149,477 @@ episodes:
       directions_by_reference:
         ^VIX:
         - neg
+- date: '2026-11-30'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neutral
+    ETH-USD:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2026-11-30:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neutral
+      ETH-USD:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - neutral
+- date: '2026-12-02'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  directions_by_reference:
+    BTC-USD:
+    - neg
+    ETH-USD:
+    - neg
+    GC=F:
+    - neutral
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  n_sources: 1
+  events:
+  - event_id: 2026-12-02:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    directions_by_reference:
+      BTC-USD:
+      - neg
+      ETH-USD:
+      - neg
+      GC=F:
+      - neutral
+      ^NDX:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        BTC-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ETH-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        GC=F:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      directions_by_reference:
+        ^NDX:
+        - neutral
+- date: '2026-12-03'
+  theme: structural_themes
+  direction: ''
+  directions: []
+  directions_declared:
+  - neg
+  - neutral
+  - pos
+  directions_by_reference:
+    BTC-USD:
+    - neg
+    DX-Y.NYB:
+    - pos
+    ETH-USD:
+    - neg
+    GC=F:
+    - pos
+    ^NDX:
+    - neutral
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    DX-Y.NYB:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local: []
+  declared: true
+  subthemes:
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  - us_macro
+  n_sources: 1
+  events:
+  - event_id: 2026-12-03:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    - us_macro
+    directions_by_reference:
+      BTC-USD:
+      - neg
+      DX-Y.NYB:
+      - pos
+      ETH-USD:
+      - neg
+      GC=F:
+      - pos
+      ^NDX:
+      - neutral
+    sources:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      - us_macro
+      directions_by_reference:
+        BTC-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      - us_macro
+      directions_by_reference:
+        ETH-USD:
+        - neg
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      - us_macro
+      directions_by_reference:
+        GC=F:
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      - us_macro
+      directions_by_reference:
+        ^NDX:
+        - neutral
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - us_macro
+      directions_by_reference:
+        DX-Y.NYB:
+        - pos
+- date: '2026-12-04'
+  theme: structural_themes
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - neg
+  - pos
+  directions_by_reference:
+    BTC-USD:
+    - neg
+    - pos
+    DX-Y.NYB:
+    - neg
+    - pos
+    ETH-USD:
+    - neg
+    - pos
+    GC=F:
+    - neg
+    - pos
+    ^NDX:
+    - neg
+    - pos
+  direction_sources:
+    BTC-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    DX-Y.NYB:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ETH-USD:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    GC=F:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    ^NDX:
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+  directions_local:
+  - neg
+  - pos
+  declared: true
+  subthemes:
+  - ai_capex_financing
+  - bitcoin
+  - crypto_security
+  - post_quantum
+  - quantum_risk
+  - valuation_derisking
+  subthemes_local:
+  - bitcoin
+  - crypto_security
+  - quantum_risk
+  - risk_off
+  - us_macro
+  n_sources: 2
+  events:
+  - event_id: 2026-12-04:structural_themes:-
+    geo: ''
+    subthemes_local:
+    - bitcoin
+    - crypto_security
+    - quantum_risk
+    - risk_off
+    - us_macro
+    directions_by_reference:
+      BTC-USD:
+      - neg
+      - pos
+      DX-Y.NYB:
+      - neg
+      - pos
+      ETH-USD:
+      - neg
+      - pos
+      GC=F:
+      - neg
+      - pos
+      ^NDX:
+      - neg
+      - pos
+    sources:
+    - card:2026-12-05/news_02.md
+    - kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici
+      e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin ed Ethereum_
+      avvisi istituzionali, shock crittografici e rotazione verso l'oro (2014–presente).md
+    evidence:
+    - source: card:2026-12-05/news_02.md
+      subthemes_local: []
+      directions_by_reference: {}
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      - risk_off
+      - us_macro
+      directions_by_reference:
+        BTC-USD:
+        - neg
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      - risk_off
+      - us_macro
+      directions_by_reference:
+        ETH-USD:
+        - neg
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - crypto_security
+      - quantum_risk
+      - risk_off
+      - us_macro
+      directions_by_reference:
+        GC=F:
+        - neg
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - risk_off
+      - us_macro
+      directions_by_reference:
+        ^NDX:
+        - neg
+        - pos
+    - source: kb:Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali,
+        shock crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico
+        su Bitcoin ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione
+        verso l'oro (2014–presente).md
+      subthemes_local:
+      - bitcoin
+      - us_macro
+      directions_by_reference:
+        DX-Y.NYB:
+        - neg
+        - pos
