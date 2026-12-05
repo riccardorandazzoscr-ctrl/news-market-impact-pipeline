@@ -92,6 +92,7 @@ già pronto.
 - **Selic** — il tasso ufficiale della banca centrale brasiliana, fra i più alti al mondo in termini reali; con un debito pubblico elevato, il suo livello pesa direttamente sul costo degli interessi dello Stato.
 - **SONIA (Sterling Overnight Index Average)** — il tasso overnight di riferimento in sterline, calcolato dalla BoE sulle transazioni effettive; i contratti su SONIA dicono quanti rialzi o tagli della BoE il mercato si aspetta.
 - **Sorpresa macro** — la differenza fra il dato pubblicato e il consenso degli analisti; è la sorpresa, non il livello, a muovere i prezzi.
+- **Tasso di partecipazione (participation rate)** — la quota della popolazione in età da lavoro che lavora o cerca lavoro. Se scende, il tasso di disoccupazione può calare anche senza nuovi posti, perché chi smette di cercare esce dal conteggio dei disoccupati: va letto insieme al numero dei posti (`NFP`).
 - **€STR (euro short-term rate)** — il tasso overnight senza garanzia fra banche dell'area euro, calcolato dalla BCE. I suoi futures prezzano dove il mercato si aspetta il tasso BCE nei mesi successivi: sono il termometro più diretto delle attese su una riunione.
 - **TPI (Transmission Protection Instrument)** — lo "scudo anti-spread" della BCE contro un allargamento ingiustificato dei differenziali sovrani nell'area euro.
 - **U-6** — il tasso di sottoccupazione "allargato" del BLS: ai disoccupati ufficiali aggiunge chi lavora part-time ma vorrebbe un impiego pieno e chi ha smesso di cercare. Se sale mentre il tasso ufficiale scende, il mercato del lavoro è meno solido di quanto dica il titolo.
@@ -105,6 +106,7 @@ già pronto.
 
 ## Mercati e meccanismi
 
+- **10-Q** — la relazione trimestrale che le società quotate negli USA depositano presso la SEC (bilancio non certificato e commento della direzione). Un deposito in ritardo è raro e segnala di solito un problema nei conti o nei controlli interni.
 - **After hours** — le contrattazioni dopo la chiusura ufficiale di Wall Street (16:00–20:00 ora di New York): pochi scambi, prezzi indicativi. Una notizia uscita in after hours si vede nella seduta del giorno dopo, che è la vera seduta di reazione.
 - **Appiattimento della curva** — i rendimenti a breve salgono più di quelli a lungo (o i lunghi scendono mentre i brevi salgono): il mercato crede a una stretta della banca centrale e ne teme gli effetti sulla crescita futura.
 - **Asta del Tesoro: coda (tail) e bid-to-cover** — gli indicatori della domanda a un'asta di titoli di Stato. La *coda* è lo scarto fra il rendimento di aggiudicazione e quello trattato sul mercato poco prima: una coda positiva significa che il Tesoro ha dovuto pagare di più per collocare tutto, cioè domanda debole. Il *bid-to-cover* è il rapporto fra domanda e importo offerto: più è basso, più l'asta è "fiacca".
@@ -150,6 +152,7 @@ già pronto.
 - **Investment grade e high yield** — le due fasce dei rating sul credito. *Investment grade* va da AAA a BBB- (S&P e Fitch; Baa3 per Moody's): sotto quella soglia un'obbligazione è *high yield* («junk»), finanziarsi costa di più e molti fondi non possono più tenerla. Un emittente a BBB- è a un solo gradino dalla soglia.
 - **IPO (Initial Public Offering)** — la prima quotazione in borsa di una società, con vendita di azioni al pubblico. Quando la volatilità sale gli emittenti rinviano o ritirano le IPO: una «finestra chiusa» è un segnale di stress sul finanziamento di un settore.
 - **LDI (Liability-Driven Investment)** — strategia con cui i fondi pensione britannici usano derivati sui Gilt per coprire le passività future; il crollo dei Gilt nel 2022 generò richieste di margine a catena.
+- **Material weakness (debolezza rilevante nel controllo interno)** — la dichiarazione, nel 10-Q o nel bilancio annuale, che i controlli interni sui conti hanno una carenza tale da rendere possibile un errore rilevante non intercettato. Non dice che i conti sono sbagliati, ma che non ci si può fidare del processo che li produce: di solito pesa sul premio per il rischio di governance.
 - **Media mobile a 200 giorni** — la media delle chiusure delle ultime 200 sedute (circa dieci mesi). Molti operatori la usano come spartiacque della tendenza di fondo: una chiusura sotto è letta come segnale tecnico di debolezza, senza un contenuto economico proprio.
 - **Neocloud** — fornitori di potenza di calcolo AI in affitto nati per questo scopo (CoreWeave, Nebius…), finanziati in larga parte a debito garantito dalle GPU; il punto più fragile della filiera del capex AI.
 - **Pass-through** — la quota dell'aumento di un costo (es. dazio, materia prima) che arriva al prezzo finale pagato dal consumatore.

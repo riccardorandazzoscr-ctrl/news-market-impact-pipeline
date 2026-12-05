@@ -1,5 +1,5 @@
-generated_at: '2026-12-04T11:52:01'
-num_entries: 66
+generated_at: '2026-12-05T09:09:54'
+num_entries: 68
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -353,6 +353,91 @@ entries:
   - Asilomar
   - ritiro volontario
   - precautionary pause
+- source_file: Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento_
+    reazione di USD_JPY, Nikkei e dollaro (2011-presente)/Avvertimenti verbali e dichiarazioni
+    congiunte sullo yen senza intervento_ reazione di USD_JPY, Nikkei e dollaro (2011-presente).md
+  title: 'Avvertimenti verbali e dichiarazioni congiunte sullo yen senza intervento:
+    reazione di USD/JPY, Nikkei e dollaro — regime ed episodi storici (2011–presente)'
+  date_compiled: 2026-12-04
+  primary_theme: monetary_policy
+  sub_themes:
+  - fx_intervention
+  - jpy
+  - verbal_warning
+  - rate_check
+  - joint_statement
+  relevant_assets:
+  - JPY=X
+  - ^N225
+  - DX-Y.NYB
+  - ^TNX
+  - GC=F
+  - 1482.T
+  external_assets_mentioned:
+  - EUR/JPY — l'intervento congiunto del luglio 2026 sarebbe stato eseguito in parte
+    sul cross euro-yen; misura l'effetto yen al netto del dollaro
+  - AUD/JPY — proxy del carry trade finanziato in yen, il canale che annulla gli avvertimenti
+  - Volatilità implicita USD/JPY a 1 settimana e risk reversal 25 delta — misura diretta
+    della probabilità di intervento percepita
+  - Posizionamento CFTC sullo yen — dimensione delle posizioni corte esposte allo
+    short-covering
+  - Conti correnti BoJ (previsione e dato effettivo) — unico modo per distinguere
+    in tempo reale un avvertimento da un intervento non annunciato
+  - JGB 10 anni e differenziale USA-Giappone — determinante del carry e del premio
+    fiscale del ciclo Takaichi
+  time_window:
+    start: 2011-01-01
+    end: present
+  regime_phases:
+  - strong_yen_defense_2011_2012: 2011-01-01 to 2012-12-31
+  - abenomics_qqe_2013_2015: 2013-01-01 to 2015-12-31
+  - nirp_ycc_2016_2022: 2016-01-01 to 2022-11-30
+  - normalization_exit_2022_2024: 2022-12-01 to 2024-03-31
+  - post_ycc_2024_2026: 2024-04-01 to present
+  keywords:
+  - yen
+  - USD/JPY
+  - avvertimento verbale
+  - verbal intervention
+  - jawboning
+  - rate check
+  - controllo dei prezzi
+  - azioni decise
+  - decisive action
+  - misure appropriate
+  - appropriate action
+  - nessuna opzione esclusa
+  - not ruling out any options
+  - Ministero delle Finanze
+  - MoF
+  - riunione tripartita
+  - three-party meeting
+  - dichiarazione congiunta
+  - joint statement
+  - Fed di New York
+  - New York Fed
+  - Tesoro USA
+  - US Treasury
+  - Katayama
+  - Bessent
+  - Suzuki
+  - Kanda
+  - Mimura
+  - Kato
+  - Aso
+  - Noda
+  - Azumi
+  - Kuroda
+  - Ueda
+  - Uchida
+  - Asakawa
+  - Yellen
+  - carry trade
+  - differenziale di rendimento
+  - intervento congiunto
+  - coordinated intervention
+  - '160'
+  - '150'
 - source_file: CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
     a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
     dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -3249,6 +3334,102 @@ entries:
   - federal permitting
   - terre federali
   - federal lands
+- source_file: Rischio quantistico su Bitcoin ed Ethereum_ avvisi istituzionali, shock
+    crittografici e rotazione verso l'oro (2014–presente)/Rischio quantistico su Bitcoin
+    ed Ethereum_ avvisi istituzionali, shock crittografici e rotazione verso l'oro
+    (2014–presente).md
+  title: 'Shock di sicurezza crittografica e rischio quantistico su Bitcoin ed Ethereum:
+    avvisi istituzionali, progressi del calcolo quantistico e rotazione verso l''oro
+    — regime ed episodi storici (2014–presente)'
+  date_compiled: 2026-12-04
+  primary_theme: structural_themes
+  sub_themes:
+  - bitcoin
+  - quantum_risk
+  - crypto_security
+  - post_quantum
+  relevant_assets:
+  - BTC-USD
+  - ETH-USD
+  - GC=F
+  - ^NDX
+  - DX-Y.NYB
+  external_assets_mentioned:
+  - IBIT e flussi degli ETF spot su bitcoin — canale di uscita istituzionale; deflussi
+    di novembre 2026 citati come fragilità preesistente
+  - MSTR — azione con leva su BTC; −13%/−15% il 2026-12-03, amplifica il segnale
+  - COIN — exchange quotato; esposto alla fiducia nella crittografia e ai piani di
+    migrazione (code red del 2026-12-04)
+  - SOL, XRP, ZEC, ALGO, QRL — altcoin; token 'resistenti ai quanti' in rialzo durante
+    gli shock (ZEC circa +25%, ALGO +14% a dicembre 2026; QRL +50% a marzo 2026)
+  - Quota di BTC su output esposti (P2PK, indirizzi riusati, Taproot) — da 5,3 a 7
+    milioni di BTC secondo la fonte; misura diretta del canale delle monete esposte
+  - Volatilità implicita di BTC e premio di volatilità BTC/oro — indicatore della
+    percezione del rischio (massimo da aprile 2025 il 2026-12-04)
+  - Rendimento del Treasury a 10 anni e VIX — contaminazione macro e amplificatore
+    di rischio
+  - Indice dei titoli di cybersicurezza (PANW, NET, ZS, FTNT) — beneficiari dello
+    stesso avviso; spiegano il ^NDX positivo il 2026-12-03
+  time_window:
+    start: 2014-01-01
+    end: present
+  regime_phases:
+  - distant_threat_era: 2014-09-17 to 2022-07-04
+  - pqc_selection_era: 2022-07-05 to 2024-08-12
+  - pqc_standards_institutional_flow: 2024-08-13 to 2026-03-30
+  - crypto_specific_estimates: 2026-03-31 to 2026-12-01
+  - immediate_transition_regime: 2026-12-02 to present
+  keywords:
+  - bitcoin
+  - ethereum
+  - rischio quantistico
+  - quantum risk
+  - crittografia post-quantistica
+  - post-quantum cryptography
+  - PQC
+  - ECDSA
+  - Schnorr
+  - secp256k1
+  - ECDLP
+  - Shor
+  - NIST
+  - FIPS 203
+  - FIPS 204
+  - FIPS 205
+  - NIST IR 8547
+  - NSA
+  - CISA
+  - ONCD
+  - CNSA 2.0
+  - avviso NSA
+  - NSA advisory
+  - qubit
+  - qubit logici
+  - logical qubits
+  - chiave pubblica
+  - public key exposure
+  - indirizzo esposto
+  - exposed address
+  - P2PK
+  - Taproot
+  - BIP-360
+  - P2MR
+  - P2QRH
+  - BIP-361
+  - congelamento delle monete
+  - coin freeze
+  - Willow
+  - Sycamore
+  - Google Quantum AI
+  - Gidney
+  - Anthropic
+  - rotazione verso l'oro
+  - gold rotation
+  - bene rifugio
+  - safe haven
+  - liquidazioni
+  - liquidations
+  - Q-Day
 - source_file: Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi
     datati per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime
     sanzioni — mappa di episodi datati per event study (2022–2026).md
