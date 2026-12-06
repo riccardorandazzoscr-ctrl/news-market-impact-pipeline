@@ -1,5 +1,5 @@
-generated_at: '2026-12-05T09:09:54'
-num_entries: 68
+generated_at: '2026-12-06T11:44:52'
+num_entries: 69
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -2571,6 +2571,114 @@ entries:
   - CFETS
   - capital controls
   - asian fx spillover
+- source_file: Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei
+    proxy azionari e valutari cinesi (2018-presente)/Misure non tariffarie USA-Cina
+    e ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
+  title: 'Misure non tariffarie USA-Cina e ritorsioni di Pechino: reazione dei proxy
+    azionari e valutari cinesi (2018–presente)'
+  date_compiled: 2026-12-05
+  primary_theme: geopolitical
+  sub_themes:
+  - export_controls
+  - administrative_retaliation
+  - negotiation_track
+  - de_escalation
+  - sanctions
+  relevant_assets:
+  - KWEB
+  - CQQQ
+  - CNY=X
+  - REMX
+  - SOXX
+  - EEM
+  external_assets_mentioned:
+  - CNH (yuan offshore) — reagisce prima e senza il filtro del fixing PBoC, miglior
+    misura del canale valutario
+  - Indice Hang Seng Tech — cattura la seduta di Hong Kong che segue le misure cinesi
+    annunciate di notte per New York
+  - Tencent, Alibaba — primi pesi di KWEB, dove si concentrano gli shock su piattaforme
+    e capacità di calcolo
+  - SMIC, Hua Hong, Naura — bersagli diretti dei controlli sui chip, diluiti in CQQQ
+  - Huawei, ByteDance, YMTC — bersagli principali non quotati
+  - NVDA — principale canale di ricavi colpito da H20, H200, indagini SAMR
+  - Unitree, UBTech — bersagli dei controlli cinesi sull'export di robot del 2026
+  - Basket delle terre rare cinesi — componente di REMX con segno opposto ai produttori
+    non cinesi
+  - ADR delistati — assenti dalle serie storiche, fonte di errore di sopravvivenza
+  time_window:
+    start: 2018-04-16
+    end: present
+  regime_phases:
+  - tech_war_pre_pandemic: 2018-04-16 to 2020-05-14
+  - entity_list_and_delisting: 2020-05-15 to 2022-10-06
+  - chip_controls_metal_retaliation: 2022-10-07 to 2025-01-19
+  - tariff_escalation_and_truces: 2025-01-20 to 2026-05-12
+  - summit_phase: 2026-05-13 to present
+  keywords:
+  - controlli sull'export
+  - export controls
+  - lista delle entità
+  - Entity List
+  - terre rare
+  - rare earths
+  - gallio
+  - gallium
+  - germanio
+  - germanium
+  - antimonio
+  - antimony
+  - grafite
+  - graphite
+  - lista delle entità inaffidabili
+  - unreliable entity list
+  - investimenti in uscita
+  - outbound investment
+  - delisting
+  - HFCAA
+  - PCAOB
+  - avviso alle imprese
+  - business advisory
+  - ritorsione
+  - retaliation
+  - Ministero del Commercio cinese
+  - MOFCOM
+  - BIS
+  - Dipartimento del Commercio
+  - Bureau of Industry and Security
+  - foreign direct product rule
+  - regola Affiliates
+  - affiliates rule
+  - 50%
+  - 0,1%
+  - accesso remoto
+  - remote access
+  - data center
+  - Nvidia
+  - H20
+  - H200
+  - SAMR
+  - antitrust
+  - Huawei
+  - SMIC
+  - ZTE
+  - YMTC
+  - WeChat
+  - TikTok
+  - robot
+  - export di robot
+  - NDRC
+  - decreti del Consiglio di Stato
+  - State Council decrees
+  - tregua di Busan
+  - Busan truce
+  - vertice Trump-Xi
+  - Trump-Xi summit
+  - KWEB
+  - CQQQ
+  - REMX
+  - SOXX
+  - yuan
+  - CNY
 - source_file: Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba
     e impatto su euro, spread e titoli di Stato/Nomine nel comitato esecutivo BCE
     2011-2026_ lettura falco_colomba e impatto su euro, spread e titoli di Stato.md
