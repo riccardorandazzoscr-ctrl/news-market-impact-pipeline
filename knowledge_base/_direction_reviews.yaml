@@ -16553,3 +16553,1694 @@ reviews:
   - negotiation_track
   - export_controls
   description: Esenzione di smartphone e semiconduttori
+- date: '2026-11-17'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-10-29'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-10-28'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-09-30'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-09-29'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-09-10'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-09-02'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-08-27'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-08-26'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-08-18'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: Fase di selloff globale della parte lunga, non una decisione FOMC. Criterio ex ante, nessun
+    prezzo consultato. Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2026-08-11'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-07-29'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-07-23'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-07-16'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-06-16'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-06-11'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-05-28'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-05-27'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-05-13'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: Fase di transizione alla presidenza Warsh, nessuna decisione datata. Criterio ex ante, nessun
+    prezzo consultato. Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2026-05-05'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-04-29'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-04-10'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-03-25'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-03-19'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-03-17'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-02-26'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-02-25'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-02-05'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-02-03'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2026-01-21'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: Fase di tensione sull'indipendenza, non una decisione FOMC. Criterio ex ante, nessun prezzo
+    consultato. Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2026-01-15'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-12-24'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-12/news_04.md
+  reason: Nessuna riunione FOMC in questa data. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.
+  status: excluded
+- date: '2025-12-19'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-21/news_05.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-12-18'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-12-01'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-11-30/news_02.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-10-30'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-10-29'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-10-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-20/news_07.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-10-01'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-29/news_01.md
+  reason: Comunicazione generica, nessuna riunione FOMC datata. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2025-09-17'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-09-11'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-08-25'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: 'Lunedì dopo Jackson Hole (22/08) e giorno della rimozione di Cook: data non ancorata alla comunicazione
+    Fed. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2025-07-31'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi
+    FX — regime ed episodi storici (1998–2026).md'
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-07-24'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-07-08'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-06-18'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-31/news_04.md
+  reason: 'FOMC di giugno 2025: proiezioni che tengono i tagli ma alzano l''inflazione, lettura restrittiva
+    → rendimenti a 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2025-06-05'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-01-29'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-01-24'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-21/news_05.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2025-01-23'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-21/news_05.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-12-09'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:La gestione del cambio da parte della People's Bank of China fixing, strumenti, regimi ed
+    episodi datati (2005–2026)/La gestione del cambio da parte della People's Bank of China- fixing, strumenti,
+    regimi ed episodi datati (2005–2026).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-11-29'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-11-28'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-11-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-29/news_02.md
+  reason: 'FOMC post-elettorale: taglio di 25 pb interamente prezzato, nessuna svolta di guidance. Criterio
+    ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: neutral
+- date: '2024-10-11'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-09-24'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sostegno pubblico alle borse di Cina, Corea del Sud e Taiwan_ squadre nazionali, fondi di
+    stabilizzazione e divieti di vendita allo scoperto (2011-2026)/Sostegno pubblico alle borse di Cina,
+    Corea del Sud e Taiwan_ squadre nazionali, fondi di stabilizzazione e divieti di vendita allo scoperto
+    (2011-2026).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-09-18'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: 'FOMC: primo taglio da 50 pb, più grande di quanto il consenso degli economisti indicava → 5
+    anni giù. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: neg
+- date: '2024-09-04'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-08-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi
+    FX — regime ed episodi storici (1998–2026).md'
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-08-06'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-22/news_03.md
+  reason: Non è una riunione FOMC (la Fed si era riunita il 31/07). Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2024-07-31'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi
+    FX — regime ed episodi storici (1998–2026).md'
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-06-06'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-06-05'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-05-01'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: 'FOMC: QT rallentato più del previsto e Powell esclude rialzi → 5 anni giù. Criterio ex ante,
+    nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: neg
+- date: '2024-04-16'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-19/news_03.md
+  reason: 'Powell: servirà «più tempo del previsto» prima di tagliare; rinvio dei tagli → 5 anni su. Criterio
+    ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2024-04-10'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-03-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: 'FOMC: il dot plot mantiene tre tagli nonostante l''inflazione sopra le attese → 5 anni giù.
+    Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: neg
+- date: '2024-03-19'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi
+    FX — regime ed episodi storici (1998–2026).md'
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2024-01-31'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-16/news_02.md
+  reason: 'FOMC: Powell esclude un taglio a marzo contro le attese di mercato → 5 anni su. Criterio ex
+    ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2024-01-24'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-12-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-12-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-11-30/news_02.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-11-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-11-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-22/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-10-31'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi
+    FX — regime ed episodi storici (1998–2026).md'
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-10-26'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-10-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-10-19'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: 'Fase del selloff della parte lunga di ottobre 2023: canale premio a termine, non sorpresa di
+    politica monetaria. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2023-09-14'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-08-15'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-20/news_07.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-08-01'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-31/news_04.md
+  reason: 'Riprezzamento della parte lunga per offerta di Treasury: non una decisione FOMC. Criterio ex
+    ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2023-07-28'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-21/news_05.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-07-27'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-21/news_05.md
+  reason: 'Rialzo BCE: la Fed si era riunita il giorno prima. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2023-07-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-07-04'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-06-13'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-20/news_07.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-06-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-06-06'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-05-22'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-05-04'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: Giorno di riunione BCE; il FOMC era il 03/05. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.
+  status: excluded
+- date: '2023-05-02'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-22/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-04-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-03-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-03-16'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-02/news_01.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-02-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-02-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-02-02'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: Giorno di riunione BCE e BoE; il FOMC era il 01/02. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2023-01-25'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-01-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2023-01-13'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-12-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-12-15'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-12-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-11-21'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-11-02'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-16/news_02.md
+  reason: 'FOMC: rialzo di 75 pb atteso, ma conferenza «higher for longer» e tasso terminale più alto
+    → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2022-10-27'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-10-26'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-10-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-09-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-09-08'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-08-26'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-20/news_02.md
+  reason: 'Jackson Hole 2022, Powell: «ci sarà del dolore», nessuna svolta → 5 anni su. Criterio ex ante,
+    nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2022-08-15'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-20/news_07.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-07-21'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-07-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-07-13'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-06-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-06-15'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-16/news_02.md
+  reason: 'FOMC: il rialzo da 75 pb era già stato anticipato il 13/06; Powell dice che non sarà la norma:
+    sorpresa residua di segno incerto. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: neutral
+- date: '2022-06-13'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-15/news_03.md
+  reason: 'CPI sopra le attese e, in serata, l''anticipazione di un rialzo da 75 pb: riprezzamento restrittivo
+    → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2022-06-09'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-06-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-22/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-05-03'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-22/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-04-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-20/news_03.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-03-21'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-19/news_03.md
+  reason: 'Powell (NABE): rialzi da 50 pb se necessario, accelerazione rispetto al percorso prezzato →
+    5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2022-03-16'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-16/news_02.md
+  reason: 'FOMC: primo rialzo del ciclo, atteso; il dot plot indica sei rialzi ulteriori nel 2022, più
+    del prezzato → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2022-01-26'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2022-01-17'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-20/news_07.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2021-12-15'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-16/news_02.md
+  reason: 'FOMC: tapering accelerato e tre rialzi indicati per il 2022 → 5 anni su. Criterio ex ante,
+    nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2021-09-22'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-19/news_03.md
+  reason: 'FOMC: dot plot con metà comitato per un rialzo nel 2022 e tapering annunciato a breve → 5 anni
+    su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2021-08-26'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2021-04-21'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2021-03-18'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Premio a termine globale e selloff sincronizzati della parte lunga regime ed episodi storici
+    (1994–2026)/Premio a termine globale e selloff sincronizzati della parte lunga- regime ed episodi
+    storici (1994–2026).md
+  reason: 'Giorno dopo il FOMC: seguito, non la decisione. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2020-03-27'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2020-03-16'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2020-03-13'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2020-03-12'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2020-03-04'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2019-10-30'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2019-09-25'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2019-09-12'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2019-09-04'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2019-07-03'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2019-07-02'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2019-03-06'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2018-12-19'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: 'FOMC: rialzo con guidance percepita come troppo restrittiva (bilancio «col pilota automatico»)
+    → pressione attesa sul 5 anni al rialzo. Criterio ex ante, nessun prezzo consultato. Revisione Claude
+    2026-12-11.'
+  direction: pos
+- date: '2018-12-05'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2018-10-24'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2018-10-03'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-15/news_03.md
+  reason: 'Powell: tassi «molto lontani dal neutrale» → 5 anni su. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2018-09-26'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-16/news_02.md
+  reason: 'FOMC: rialzo atteso, dot plot invariato nella sostanza; la rimozione di «accomodante» ha letture
+    opposte. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: neutral
+- date: '2018-08-24'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:La gestione del cambio da parte della People's Bank of China fixing, strumenti, regimi ed
+    episodi datati (2005–2026)/La gestione del cambio da parte della People's Bank of China- fixing, strumenti,
+    regimi ed episodi datati (2005–2026).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2018-07-11'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2018-05-30'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2017-09-06'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2017-07-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2017-07-12'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2017-06-14'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-19/news_03.md
+  reason: 'FOMC: rialzo più piano di riduzione del bilancio → 5 anni su. Criterio ex ante, nessun prezzo
+    consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2016-12-14'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-19/news_03.md
+  reason: 'FOMC: rialzo con dot plot a tre rialzi nel 2017 contro due → 5 anni su. Criterio ex ante, nessun
+    prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2016-12-08'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2016-11-09'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-01/news_02.md
+  reason: 'Elezione di Trump: shock fiscale, non una decisione FOMC. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2016-09-21'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-14/news_04.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2016-01-29'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi
+    FX — regime ed episodi storici (1998–2026).md'
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2016-01-20'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2015-12-16'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-16/news_02.md
+  reason: 'FOMC: primo rialzo dopo sette anni, interamente prezzato; guidance «graduale». Criterio ex
+    ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: neutral
+- date: '2015-12-03'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2015-08-25'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sostegno pubblico alle borse di Cina, Corea del Sud e Taiwan_ squadre nazionali, fondi di
+    stabilizzazione e divieti di vendita allo scoperto (2011-2026)/Sostegno pubblico alle borse di Cina,
+    Corea del Sud e Taiwan_ squadre nazionali, fondi di stabilizzazione e divieti di vendita allo scoperto
+    (2011-2026).md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2015-07-15'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2015-01-22'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2015-01-21'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2014-09-04'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2014-06-05'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2014-03-19'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-23/news_05.md
+  reason: 'Yellen: primo rialzo «circa sei mesi» dopo la fine degli acquisti, prima di quanto prezzato
+    → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2013-10-23'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2013-09-16'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-28/news_05.md
+  reason: 'Ritiro di Summers dalla corsa alla Fed: nomina, non una decisione FOMC. Criterio ex ante, nessun
+    prezzo consultato. Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2013-06-19'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-01/news_02.md
+  reason: Bernanke formalizza il calendario del tapering → 5 anni su. Criterio ex ante, nessun prezzo
+    consultato. Revisione Claude 2026-12-11.
+  direction: pos
+- date: '2013-05-22'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Premio a termine globale e selloff sincronizzati della parte lunga regime ed episodi storici
+    (1994–2026)/Premio a termine globale e selloff sincronizzati della parte lunga- regime ed episodi
+    storici (1994–2026).md
+  reason: 'Testimonianza di Bernanke: riduzione degli acquisti possibile «nei prossimi incontri» → 5 anni
+    su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2013-04-04'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-09-14/news_04.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2012-04-17'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2011-12-08'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2011-11-03'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2011-09-09'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2011-08-09'
+  theme: monetary_policy
+  reference: ^FVX
+  source: 2026-08-21/news_05.md
+  reason: 'FOMC: tassi a zero «almeno fino a metà 2013», prima guidance a calendario → 5 anni giù. Criterio
+    ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: neg
+- date: '2011-07-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2011-04-07'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed
+    episodi storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e
+    pause, regimi ed episodi storici 2011-2026.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2011-02-09'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+    generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.'
+  status: excluded
+- date: '2003-06-25'
+  theme: monetary_policy
+  reference: ^FVX
+  source: kb:Premio a termine globale e selloff sincronizzati della parte lunga regime ed episodi storici
+    (1994–2026)/Premio a termine globale e selloff sincronizzati della parte lunga- regime ed episodi
+    storici (1994–2026).md
+  reason: Prima del 2011, fuori dallo storico prezzi del DB. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2026-11-17'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: 'Nomine nel comitato esecutivo BCE: il verso sul dollaro sarebbe solo il riflesso di EURUSD=X,
+    non indipendenza della Fed. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2026-10-29'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: Evento BCE, non indipendenza della Fed. Criterio ex ante, nessun prezzo consultato. Revisione
+    Claude 2026-12-11.
+  status: excluded
+- date: '2026-08-18'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: 2026-09-09/news_02.md
+  reason: 'Irripidimento con gestione del debito e dati britannici: canali misti, nessun verso univoco
+    sul dollaro. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2026-05-13'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: 2026-08-28/news_05.md
+  reason: Fase di transizione a Warsh, nessun evento datato nella fonte. Criterio ex ante, nessun prezzo
+    consultato. Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2026-01-21'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: 2026-08-23/news_05.md
+  reason: «Fase di tensione» senza evento datato nella fonte. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.
+  status: excluded
+- date: '2025-08-25'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: 2026-08-28/news_05.md
+  reason: 'Trump annuncia la rimozione della governatrice Cook: attacco all''indipendenza, credibilità
+    più bassa → dollaro giù (verso coerente con GC=F pos già dichiarato). Criterio ex ante, nessun prezzo
+    consultato. Revisione Claude 2026-12-11.'
+  direction: neg
+- date: '2025-06-18'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: 2026-08-20/news_02.md
+  reason: 'Fed ferma nonostante la pressione esplicita per tagliare: segnale di indipendenza e di linea
+    restrittiva → dollaro su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  direction: pos
+- date: '2022-12-20'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: 2026-09-09/news_02.md
+  reason: 'BoJ che allarga la banda YCC: indipendenza non c''entra, e il canale sul dollaro passa solo
+    dallo yen. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  status: excluded
+- date: '2011-02-09'
+  theme: monetary_policy
+  reference: DX-Y.NYB
+  source: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  reason: 'Uscita di Weber dalla corsa alla BCE: evento BCE. Criterio ex ante, nessun prezzo consultato.
+    Revisione Claude 2026-12-11.'
+  status: excluded
