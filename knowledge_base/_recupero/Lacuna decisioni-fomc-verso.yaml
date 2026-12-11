@@ -1,0 +1,2899 @@
+research: lacuna decisioni-fomc-verso (monetary_policy, rate_decision,guidance_pivot, rif ^FVX; sotto-tema
+  locale)
+voci:
+- data: '2026-11-17'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '- Su 16 episodi datati (32 coppie data-asset), solo 5 sono sorprese direzionali su `EURUSD=X`
+    e tutte hanno verso `neg`. Sono sorprese colomba o uscite di falchi: Weber 2011-02-09, Stark 2011-09-09,
+    Lagarde 2019-07-02, Schnabel 2026-09-24, de Cos/Brunnermeier 2026-11-17. Il campione non contiene
+    alc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-10-29'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Amplificatore 3 — divergenza con la Fed nella stessa settimana.** In 10 delle 31 riunioni del
+    catalogo c''è una decisione Fed entro tre giorni, per esempio 2022-12-15 (Fed il giorno prima), 2025-10-30
+    (Fed il 29 ottobre), 2026-03-19 (Fed il 18 marzo), 2026-04-30 (Fed il 29 aprile) e 2026-10-29 (Fed'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-10-28'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: 'La sorpresa della Bank of Canada (BoC) rispetto al prezzato muove in modo affidabile `CAD=X`
+    nella seduta della decisione: nel catalogo del §3 il segno atteso coincide con la reazione immediata
+    riportata dalla stampa in 16 casi su 17. Una decisione in linea con il prezzato, invece, quasi non
+    lascia '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-09-30'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '- Dal passaggio dell''ABS al CPI mensile completo (fine 2025) il dato australiano esce il mercoledì
+    alle 11:30 ora di Sydney, cioè martedì sera a New York. Precede di 0–2 giorni il PCE americano di
+    fine mese. Nei due casi in cui le release sono cadute nello stesso giorno di calendario la direzione
+    è '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-09-29'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '- Le decisioni RBA con sorpresa hawkish hanno rafforzato l''AUD nella seduta della decisione
+    in 4 casi su 5. Quando la mossa era già prezzata (92% il 2026-09-29) la reazione si è invertita durante
+    la conferenza stampa. Per la Bank of Korea su `KRW=X` il segno è coerente solo in 3 episodi su 4 documen'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-09-10'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: Tutte le date sono giorni di riunione ordinaria. Le date sono verificate sulle pagine BCE dei
+    comunicati o delle conferenze stampa quando disponibili (2011-07-07, 2011-11-03, 2014-06-05, 2016-12-08,
+    2017-07-20, 2020-03-12, 2022-07-21, 2025-06-05, 2025-12-18, 2026-02-05, 2026-03-19, 2026-04-30, 2026-
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-09-02'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2026-09-02 | CAD=X | neg | canada_release, guidance_pivot | Tasso invariato al 2,25%, Macklem
+    pronto a «multiple» rialzi, eliminata la frase sul livello giusto | Hold «widely expected» (Reuters);
+    dopo le parole di Macklem, prezzati un rialzo entro dicembre e circa tre nel 2027.\[87\] Reazione
+    di U'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-08-27'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-08-27 | La Bank of Korea alza di 25pb al 3,00% (6-1), secondo rialzo consecutivo; il governatore
+    Shin: "I''m expecting (rate increases) to be gradual, because we need to assess the impact of the
+    two (rate) hikes in a row" (Reuters) | rba_bok_policy (hawkish atteso a metà, tono letto come dovis'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-08-26'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '- Dal passaggio dell''ABS al CPI mensile completo (fine 2025) il dato australiano esce il mercoledì
+    alle 11:30 ora di Sydney, cioè martedì sera a New York. Precede di 0–2 giorni il PCE americano di
+    fine mese. Nei due casi in cui le release sono cadute nello stesso giorno di calendario la direzione
+    è '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-08-18'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2026-08-18` | pos | guidance_pivot, term_premium | Selloff sincronizzato della parte lunga
+    globale della settimana scorsa: **il contesto immediato** in cui Warsh parlerà |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Fase di selloff globale della parte lunga, non una decisione FOMC. Criterio ex ante, nessun
+      prezzo consultato. Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2026-08-11'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-08-11 | La RBA lascia il cash rate al 4,35% per la seconda riunione consecutiva, come
+    atteso\[63\] | rba_bok_policy (in linea) | AUD=X: neutral / VGB.AX: neutral / ^AXJO: neutral | AUD=X,
+    VGB.AX, ^AXJO | AUD sopra 0,705, vicino ai massimi di otto settimane (Trading Economics). Mercato
+    al 50% '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-07-29'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '**Canale D: ciclo export/memoria coreano (separato dalla politica monetaria, domanda 2).** Catena:
+    `export primi 10/20 giorni KCS, mensile MOTIR, trimestrali SK Hynix/Samsung → stima di utili e prezzi
+    DRAM/HBM → Samsung/SK Hynix → EWY; in seconda battuta afflussi in dollari → KRW=X`. Il canale agisc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-07-23'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: Tutte le date sono giorni di riunione ordinaria. Le date sono verificate sulle pagine BCE dei
+    comunicati o delle conferenze stampa quando disponibili (2011-07-07, 2011-11-03, 2014-06-05, 2016-12-08,
+    2017-07-20, 2020-03-12, 2022-07-21, 2025-06-05, 2025-12-18, 2026-02-05, 2026-03-19, 2026-04-30, 2026-
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-07-16'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-07-16 | La Bank of Korea alza il Base Rate di 25pb dal 2,50% al 2,75%, primo rialzo da
+    gennaio 2023, all''unanimità\[58\]\[59\] | rba_bok_policy (hawkish atteso) | KRW=X: neg / EWY: neutral
+    | KRW=X, EWY | Divergenza dichiarata: secondo AJP (fonte secondaria, da verificare) il KOSPI quel
+    giorno'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-06-16'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-06-16 | La RBA lascia il cash rate al 4,35% (prima pausa del 2026)\[56\] | rba_bok_policy
+    (in linea) | AUD=X: neutral / VGB.AX: neutral / ^AXJO: neutral | AUD=X, VGB.AX, ^AXJO | Data dal tracker
+    Finspo; reazione non raccolta. Purezza non verificata |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-06-11'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: Tutte le date sono giorni di riunione ordinaria. Le date sono verificate sulle pagine BCE dei
+    comunicati o delle conferenze stampa quando disponibili (2011-07-07, 2011-11-03, 2014-06-05, 2016-12-08,
+    2017-07-20, 2020-03-12, 2022-07-21, 2025-06-05, 2025-12-18, 2026-02-05, 2026-03-19, 2026-04-30, 2026-
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-05-28'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-05-28 | La Bank of Korea tiene il tasso al 2,50%, un anno intero senza modifiche; il governatore
+    segnala una svolta restrittiva\[55\] | rba_bok_policy (hawkish su guidance) | KRW=X: neg / EWY: neutral
+    | KRW=X, EWY | PCE USA di aprile nella seduta USA dello stesso giorno: EWY contaminato. MULT'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-05-27'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-05-27 | Dato ABS rilevante per la RBA: CPI di aprile 4,2% sotto le attese (taglio delle
+    accise sui carburanti), trimmed mean in salita a 3,4%\[54\] | australia_release (misto: headline dovish,
+    core hawkish) | AUD=X: pos / VGB.AX: neutral | AUD=X, VGB.AX | AUD −0,39% sull''USD (Babypips);\[54\]'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-05-13'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2026-05-13` | pos | guidance_pivot | Episodio di svolta di comunicazione del regime corrente
+    |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Fase di transizione alla presidenza Warsh, nessuna decisione datata. Criterio ex ante, nessun
+      prezzo consultato. Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2026-05-05'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-05-05 | La RBA alza il cash rate di 25pb al 4,35% (8-1), terzo rialzo consecutivo\[49\]\[51\]\[52\]
+    | rba_bok_policy (hawkish atteso circa all''80%) | AUD=X: neg / VGB.AX: neg / ^AXJO: neg | AUD=X,
+    VGB.AX, ^AXJO | Prima della riunione Fusion Markets riportava "Current pricing puts the odds of '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-04-29'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-04-29 | Dato ABS rilevante per la RBA: CPI di marzo al 4,6%, massimo dalla fine del 2023;\[48\]
+    trimmed mean ferma al 3,3%\[49\]\[50\] | australia_release (hawkish headline) | AUD=X: neg / VGB.AX:
+    neg / ^AXJO: neg | AUD=X, VGB.AX | PCE USA di marzo pubblicato il giorno dopo (calendario BEA):\'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-04-10'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-04-10 | La Bank of Korea tiene il tasso al 2,50% citando lo shock d''offerta della guerra
+    in Medio Oriente\[45\] | rba_bok_policy (in linea) | KRW=X: neutral / EWY: neutral | KRW=X, EWY |
+    Seduta di venerdì; EWY nella seduta USA dello stesso giorno. MULTI-CAUSA (petrolio) |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-03-25'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-03-25 | Dato ABS rilevante per la RBA: CPI di febbraio 3,7% contro 3,8% atteso, trimmed
+    mean 3,3% contro 3,4%\[44\] | australia_release (dovish) | AUD=X: pos / VGB.AX: pos / ^AXJO: pos |
+    AUD=X, VGB.AX | Nessun PCE USA nella stessa settimana (PCE di febbraio a inizio aprile): prior non
+    testabi'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-03-19'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Canale direzionale 3 — proiezioni dello staff** (marzo, giugno, settembre, dicembre). La catena
+    è `revisione dell''inflazione o della crescita → funzione di reazione implicita → tassi attesi → EURUSD=X
+    e IEAG.AS`. Nel 2024-06-06 la revisione al rialzo dell''inflazione al 2,5% per il 2024 trasformò u'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-03-17'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-03-17 | La RBA alza il cash rate di 25pb al 4,10% (secondo rialzo consecutivo)\[42\]\[43\]
+    | rba_bok_policy (hawkish atteso) | AUD=X: neg / VGB.AX: neg / ^AXJO: neg | AUD=X, VGB.AX, ^AXJO |
+    Previsto all''unanimità dalle quattro grandi banche.\[42\] Reazione di prezzo non raccolta. MULTI-CAUSA '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-02-26'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-02-26 | La Bank of Korea tiene il tasso al 2,50% all''unanimità (sesta pausa), in linea
+    con le attese\[41\] | rba_bok_policy (in linea) | KRW=X: neutral / EWY: neutral | KRW=X, EWY | Nessuna
+    notizia memoria datata in quella settimana nel materiale raccolto. PURO (presunto): candidato a control'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-02-25'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2026-02-25 | Dato ABS rilevante per la RBA: CPI di gennaio 3,8% contro 3,7% atteso, trimmed
+    mean 3,4% contro 3,3% (massimo da 16 mesi)\[37\]\[38\] | australia_release (hawkish) | AUD=X: neg
+    / VGB.AX: neg / ^AXJO: neg | AUD=X, VGB.AX | Release 11:30 AEDT (martedì sera a New York). AUD/USD
+    +0,80% (F'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-02-05'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 3 — Le pause sono il caso statisticamente più frequente e il meno documentato.** Il catalogo
+    contiene 9 riunioni `neutral` su tutti e tre gli asset principali. Nelle pause pienamente attese i
+    movimenti riportati dalle fonti sono di 0,2–0,3% sull''euro (2023-10-26, 2025-10-30, 2026-02-05).
+    Le p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-02-03'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: 'La tesi centrale si articola in quattro punti. Primo: per l''Australia il canale diretto della
+    decisione RBA su `AUD=X` è documentabile e ha il segno atteso (hawkish → `AUD=X` scende) quando c''è
+    sorpresa rispetto al prezzato. Il canale redistributivo su `^AXJO` è invece debole e spesso di segno
+    oppos'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-01-21'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2026-01-21` | pos | guidance_pivot, cb_independence | Fase di tensione sull''indipendenza
+    della banca centrale nel regime corrente |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Fase di tensione sull'indipendenza, non una decisione FOMC. Criterio ex ante, nessun prezzo
+      consultato. Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2026-01-15'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '**Canale E: intervento valutario o verbale della Bank of Korea.** Catena: `dichiarazione/riunione
+    straordinaria BOK o vendita di dollari con il MOEF → offerta di dollari e aspettative sul livello
+    tollerato → KRW=X → EWY (traduzione valutaria)`. Va separato dalla decisione ordinaria perché avviene
+    fu'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-12-24'
+  tema: monetary_policy
+  fonte: 2026-09-12/news_04.md
+  riga: '| `2025-12-24` | pos | rate_decision, hawkish | Decisione di fine 2025 in fase di riaccelerazione
+    dei prezzi. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Nessuna riunione FOMC in questa data. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.
+  stato: promossa
+- data: '2025-12-19'
+  tema: monetary_policy
+  fonte: 2026-08-21/news_05.md
+  riga: '| `2025-12-19` | neg | boj, rate_decision | Riunione di dicembre 2025 della Bank of Japan. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-12-18'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: Tutte le date sono giorni di riunione ordinaria. Le date sono verificate sulle pagine BCE dei
+    comunicati o delle conferenze stampa quando disponibili (2011-07-07, 2011-11-03, 2014-06-05, 2016-12-08,
+    2017-07-20, 2020-03-12, 2022-07-21, 2025-06-05, 2025-12-18, 2026-02-05, 2026-03-19, 2026-04-30, 2026-
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-12-01'
+  tema: monetary_policy
+  fonte: 2026-11-30/news_02.md
+  riga: La libreria (`find --subtheme boj --subtheme hawkish --match-all --direction neg --direction-reference
+    JPY=X`) dà solo 2 episodi, entrambi **decisioni** di riunione (stesso risultato con `guidance_pivot`
+    al posto di `hawkish`; il token largo `jpy` aggiunge 7 interventi del Ministero delle Finanze, u
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-10-30'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 3 — Le pause sono il caso statisticamente più frequente e il meno documentato.** Il catalogo
+    contiene 9 riunioni `neutral` su tutti e tre gli asset principali. Nelle pause pienamente attese i
+    movimenti riportati dalle fonti sono di 0,2–0,3% sull''euro (2023-10-26, 2025-10-30, 2026-02-05).
+    Le p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-10-29'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 3 — l''event study è affidabile solo sotto tre condizioni.** Serve che la sorpresa sia
+    ricostruibile, con consenso e OIS. Serve che la seduta non coincida con FOMC, CPI USA o shock petroliferi.
+    Serve che l''orizzonte sia breve, T+1 o al massimo T+3. Nel campione nove decisioni su 33 sono marcat'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-10-20'
+  tema: monetary_policy
+  fonte: 2026-08-20/news_07.md
+  riga: '| `2025-10-20` | neutral | pboc, rate_decision | LPR invariati per il quinto mese (1 anno al
+    3,0%, 5 anni al 3,5%): preferenza dichiarata per la stabilità, poco segnale. **È l''analogo più vicino
+    alla parte "tassi fermi" della notizia di oggi.** |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-10-01'
+  tema: monetary_policy
+  fonte: 2026-08-29/news_01.md
+  riga: '| `2025-10-01` | neg | hawkish, guidance_pivot | Comunicazione restrittiva in apertura di trimestre
+    con dati in ritardo: la Fed dichiara di navigare a vista. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Comunicazione generica, nessuna riunione FOMC datata. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2025-09-17'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 1 — conta lo scarto, non la mossa.** Le reazioni più ampie del campione vengono da decisioni
+    non prezzate o prezzate male. Il taglio del 2015-01-21, che «virtually no economists» si aspettavano,
+    portò il loonie a 81,07 cents US, con un calo di oltre 1,5 cents, e il TSX a +1,8% (CBC).\[1\]\[2\'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-09-11'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 3 — Le pause sono il caso statisticamente più frequente e il meno documentato.** Il catalogo
+    contiene 9 riunioni `neutral` su tutti e tre gli asset principali. Nelle pause pienamente attese i
+    movimenti riportati dalle fonti sono di 0,2–0,3% sull''euro (2023-10-26, 2025-10-30, 2026-02-05).
+    Le p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-08-25'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2025-08-25` | pos | guidance_pivot | Jackson Hole 2025: il riferimento stagionale più diretto
+    per l''evento di venerdì |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Lunedì dopo Jackson Hole (22/08) e giorno della rimozione di Cook: data non ancorata alla
+      comunicazione Fed. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-07-31'
+  tema: monetary_policy
+  fonte: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi FX
+    — regime ed episodi storici (1998–2026).md'
+  riga: '| 2025-07-31 | BoJ ferma a 0,50%; alza outlook inflazione FY2025 a 2,7% | BoJ | JPY neutrale
+    | JPY=X | Pausa; incertezza dazi USA |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-07-24'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 3 — Le pause sono il caso statisticamente più frequente e il meno documentato.** Il catalogo
+    contiene 9 riunioni `neutral` su tutti e tre gli asset principali. Nelle pause pienamente attese i
+    movimenti riportati dalle fonti sono di 0,2–0,3% sull''euro (2023-10-26, 2025-10-30, 2026-02-05).
+    Le p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-07-08'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2025-07-08 | La RBA lascia a sorpresa il cash rate al 3,85% (6-3), contro il 96% di probabilità
+    di taglio prezzata\[30\] | rba_bok_policy (sorpresa hawkish) | AUD=X: neg / VGB.AX: neg / ^AXJO: neg
+    | AUD=X, VGB.AX, ^AXJO | AUD +0,9% a 65,45 centesimi USA (ABC); swap a breve +12pb (KBC via PSL).
+    ASX'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-06-18'
+  tema: monetary_policy
+  fonte: 2026-08-31/news_04.md
+  riga: '| `2025-06-18` | neg | dot_plot, guidance_pivot, hawkish | Proiezioni Fed che mantengono i tagli
+    ma alzano le stime d''inflazione: guidance restrittiva sul livello terminale. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC di giugno 2025: proiezioni che tengono i tagli ma alzano l''inflazione, lettura restrittiva
+      → rendimenti a 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-06-05'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Canale direzionale 2 — sorpresa sulla guidance.** La catena è `linguaggio sul percorso futuro
+    (impegno, "meeting-by-meeting", "sufficiently long duration", "direction of travel") → riprezzamento
+    dei tassi attesi a 6-24 mesi → EURUSD=X e IEAG.AS`. È il canale dominante dopo il 2022, quando la
+    BCE h'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-01-29'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Canale 2 — sorpresa di guidance a parità di mossa (direzionale, spesso più forte del canale
+    1).** La catena è: frase del comunicato, MPR o conferenza stampa → spostamento del percorso atteso
+    dei tassi nei 6-12 mesi successivi → differenziale a 2 anni → USD/CAD. Asset-proxy: `CAD=X`, e `^GSPTSE`
+    in'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-01-24'
+  tema: monetary_policy
+  fonte: 2026-08-21/news_05.md
+  riga: '| `2025-01-24` | neg | boj, rate_decision | Seconda giornata: decisione «ordinata», carry meno
+    affollato, yen leggermente più forte, Nikkei sotto pressione ma senza panico. ⭐ **L''altro analogo
+    di riferimento.** |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-01-23'
+  tema: monetary_policy
+  fonte: 2026-08-21/news_05.md
+  riga: '| `2025-01-23` | neg | boj, rate_decision | La Bank of Japan alza a 0,5%: gradino ben telegrafato
+    dal governatore Ueda. ⭐ **Analogo più vicino per struttura** — rialzo anticipato dal consenso in un
+    regime di Fed ferma. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-12-09'
+  tema: monetary_policy
+  fonte: kb:La gestione del cambio da parte della People's Bank of China fixing, strumenti, regimi ed
+    episodi datati (2005–2026)/La gestione del cambio da parte della People's Bank of China- fixing, strumenti,
+    regimi ed episodi datati (2005–2026).md
+  riga: '| 2024-12-09 | Politburo: svolta a politica monetaria "moderatamente accomodante" (prima dal
+    2010) | stimolo_fiscale_o_creditizio | reflazione | EEM, ^GSPC, HG=F | Cambio di stance verbale, senza
+    importo puntuale; Hang Seng +2,8%. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-11-29'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2024-11-28 | La Bank of Korea taglia a sorpresa di 25pb al 3,00% (secondo taglio consecutivo,
+    primo back-to-back dal 2009)\[25\]\[26\] | rba_bok_policy (sorpresa dovish) | KRW=X: pos / EWY: neutral
+    | KRW=X, EWY | Won −0,58% a 1.396,64 (Tradingpedia), perdite contenute da probabile vendita di dolla'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-11-28'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '**Canale C: decisione di tasso Bank of Korea (diretto su KRW=X; amplificatore o attenuante su
+    EWY).** Catena: `decisione BOK vs consenso → differenziale KR-US a breve e flussi su KTB → KRW=X →
+    EWY (in USD = azionario locale × cambio)`. Un rialzo fa scendere `KRW=X`. Su `EWY` l''effetto è ambiguo
+    per '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-11-07'
+  tema: monetary_policy
+  fonte: 2026-08-29/news_02.md
+  riga: '| `2024-11-07` | neg | jpy, rate_decision | FOMC post-elettorale con dollaro forte: rinnovata
+    pressione al ribasso sullo yen. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: neutral
+    perché: 'FOMC post-elettorale: taglio di 25 pb interamente prezzato, nessuna svolta di guidance. Criterio
+      ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-10-11'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2024-10-11 | La Bank of Korea taglia di 25pb al 3,25%, primo taglio dal 2020\[22\] | rba_bok_policy
+    (dovish, atteso) | KRW=X: pos / EWY: neutral | KRW=X, EWY | Atteso nel sondaggio Reuters. Finimize:
+    KOSPI +0,48% a 2.611,75 (non chiaro se chiusura), won più forte: segno opposto all''atteso su KRW=X'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-09-24'
+  tema: monetary_policy
+  fonte: kb:Sostegno pubblico alle borse di Cina, Corea del Sud e Taiwan_ squadre nazionali, fondi di
+    stabilizzazione e divieti di vendita allo scoperto (2011-2026)/Sostegno pubblico alle borse di Cina,
+    Corea del Sud e Taiwan_ squadre nazionali, fondi di stabilizzazione e divieti di vendita allo scoperto
+    (2011-2026).md
+  riga: 'La tesi centrale è che il sostegno pubblico alle borse di Cina, Corea e Taiwan funziona come
+    un *put* condizionato. Nella seduta di reazione l''esito dipende dalla dimensione della sorpresa e
+    dall''origine dello shock: misure con cifre precise e shock domestico producono rimbalzi forti, mentre
+    misure '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-09-18'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2024-09-18` | pos | guidance_pivot, rate_decision | Primo taglio della Fed, di 50 punti base:
+    taglio grande con guidance prudente → curva che si irripidisce |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: neg
+    perché: 'FOMC: primo taglio da 50 pb, più grande di quanto il consenso degli economisti indicava →
+      5 anni giù. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-09-04'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 1 — conta lo scarto, non la mossa.** Le reazioni più ampie del campione vengono da decisioni
+    non prezzate o prezzate male. Il taglio del 2015-01-21, che «virtually no economists» si aspettavano,
+    portò il loonie a 81,07 cents US, con un calo di oltre 1,5 cents, e il TSX a +1,8% (CBC).\[1\]\[2\'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-08-07'
+  tema: monetary_policy
+  fonte: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi FX
+    — regime ed episodi storici (1998–2026).md'
+  riga: '| 2024-08-07 | Uchida (vice-governatore BoJ): "niente rialzi in periodi di instabilità" → USD/JPY
+    +2% a ~147,8 | BoJ (verbale) | risk-on, JPY debole | JPY=X, ^N225 | Walk-back dovish che spense l''incendio
+    |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-08-06'
+  tema: monetary_policy
+  fonte: 2026-09-22/news_03.md
+  riga: '| `2024-08-06` | neg | guidance_pivot | Mantenimento dei tassi accompagnato dall''esclusione
+    esplicita di tagli nel breve: **sorpresa restrittiva senza movimento dei tassi** — è il meccanismo
+    che assomiglia di più alla notizia di oggi, in cui non c''è una decisione ma una comunicazione. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Non è una riunione FOMC (la Fed si era riunita il 31/07). Criterio ex ante, nessun prezzo
+      consultato. Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2024-07-31'
+  tema: monetary_policy
+  fonte: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi FX
+    — regime ed episodi storici (1998–2026).md'
+  riga: '| 2024-07-31 | Rialzo BoJ a 0,25% (+15 pb) + piano di riduzione acquisti JGB; tono hawkish |
+    BoJ | JPY forte | JPY=X, ^N225 | Innesco prossimale dell''unwind di agosto. A sorpresa nel timing
+    |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-06-06'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 1 — Conta la sorpresa, non la decisione.** Delle 31 riunioni in catalogo solo cinque hanno
+    un tasso diverso da quello prezzato: il taglio inatteso del 2011-11-03, il taglio inatteso del 2014-09-04,
+    il rialzo di 50 invece di 25 punti base del 2022-07-21, il mancato taglio del 2020-03-12 e il p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-06-05'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Canale 4 — divergenza dalla Fed (direzionale, opera anche a mossa attesa).** La catena è: BoC
+    che taglia prima o più della Fed, o che alza meno → il differenziale a 2 anni si allarga a sfavore
+    del Canada → USD/CAD sale. Asset-proxy: `CAD=X`, con `DX-Y.NYB` come controllo. Questo canale spiega
+    perc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-05-01'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2024-05-01` | pos | guidance_pivot | FOMC con rallentamento del QT annunciato e guidance sui
+    tagli rinviata |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: neg
+    perché: 'FOMC: QT rallentato più del previsto e Powell esclude rialzi → 5 anni giù. Criterio ex ante,
+      nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-04-16'
+  tema: monetary_policy
+  fonte: 2026-09-19/news_03.md
+  riga: '| `2024-04-16` | neg | guidance_pivot | Powell dice che servirà "più tempo del previsto" per
+    avere fiducia sull''inflazione: i tagli attesi vengono rinviati. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'Powell: servirà «più tempo del previsto» prima di tagliare; rinvio dei tagli → 5 anni su.
+      Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-04-10'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2024-04-10 | CAD=X | pos, neg | canada_release, guidance_pivot | Tasso invariato al 5%, nessuna
+    fretta di tagliare\[73\] | Hold atteso; probabilità di un taglio a giugno da 84% a 56% (Reuters, via
+    Global News), comunicato restrittivo.\[74\] Alle 08:30 ET dello stesso giorno CPI USA sopra le attese'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-03-20'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2024-03-20` | pos | guidance_pivot, dot_plot | FOMC che mantiene tre tagli nel dot plot nonostante
+    l''inflazione più alta → lettura dovish, poi corretta |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: neg
+    perché: 'FOMC: il dot plot mantiene tre tagli nonostante l''inflazione sopra le attese → 5 anni giù.
+      Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-03-19'
+  tema: monetary_policy
+  fonte: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi FX
+    — regime ed episodi storici (1998–2026).md'
+  riga: '| 2024-03-19 | **Uscita da NIRP e YCC**: primo rialzo dal 2007, tasso a 0-0,1%; stop acquisti
+    ETF/J-REIT | BoJ/POLICY | JPY forte atteso, ma "contraria" | JPY=X, ^N225 | **Ben telegrafato.** Reazione
+    contraria: yen sotto 150 (più debole), Nikkei su, per guidance accomodante ("accommodative condition'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-01-31'
+  tema: monetary_policy
+  fonte: 2026-09-16/news_02.md
+  riga: '| `2024-01-31` | neg | guidance_pivot | Powell esclude esplicitamente un taglio a marzo, contro
+    le attese di mercato |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC: Powell esclude un taglio a marzo contro le attese di mercato → 5 anni su. Criterio
+      ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2024-01-24'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 2 — la guidance pesa quanto la mossa, spesso di più.** Le dieci righe `CAD=X` del catalogo
+    con sorpresa puramente verbale e reazione documentata vanno tutte nel verso atteso (10 su 10, N=10).
+    Fra queste: «some modest withdrawal … may become appropriate» del 2012-04-17, con il loonie a +1,33
+    c'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-12-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-12-20` | pos | rate_decision, pboc, cny | Invariato: ultimo episodio prima che il mercato
+    iniziasse a prezzare i tagli Fed, chiudendo il regime di divergenza. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-12-07'
+  tema: monetary_policy
+  fonte: 2026-11-30/news_02.md
+  riga: '- Caratterizzazione: la BoJ è uscita dai tassi negativi e dal controllo della curva nel 2024
+    e alza i tassi a piccoli passi (oggi 1,25%, atteso 1,5% a dicembre). L''inflazione dei prezzi alla
+    produzione intorno al 7% (domanda legata all''AI, petrolio, yen debole) le dà spazio; lo yen debole
+    è esso ste'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-11-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-11-20` | pos | rate_decision, pboc, cny | Invariato con la Fed ferma al picco. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-11-07'
+  tema: monetary_policy
+  fonte: 2026-09-22/news_03.md
+  riga: '| `2023-11-07` | neg | rate_decision | Rialzo al 4,35%, il primo sotto la guida di Michele Bullock:
+    rilevante perché è la **stessa autorità** che parla oggi, quindi il precedente più informativo sul
+    suo stile di comunicazione. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-10-31'
+  tema: monetary_policy
+  fonte: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi FX
+    — regime ed episodi storici (1998–2026).md'
+  riga: '| 2023-10-31 | Cap 1% reso "riferimento" (non più tetto rigido): termine effettivo dello YCC
+    | BoJ/POLICY | JPY debole | JPY=X, (JGB est.) | Yen restò debole nonostante l''hawkishness (differenziale
+    ancora ampio) |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-10-26'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 3 — Le pause sono il caso statisticamente più frequente e il meno documentato.** Il catalogo
+    contiene 9 riunioni `neutral` su tutti e tre gli asset principali. Nelle pause pienamente attese i
+    movimenti riportati dalle fonti sono di 0,2–0,3% sull''euro (2023-10-26, 2025-10-30, 2026-02-05).
+    Le p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-10-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-10-20` | pos | rate_decision, pboc, cny | Invariato con i rendimenti americani a dieci
+    anni vicini al 5%. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-10-19'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2023-10-19` | pos | guidance_pivot, term_premium | Fase del selloff della parte lunga di ottobre
+    2023, con il 10 anni verso il 5%: **episodio guidato dal premio a termine**, il più affine al canale
+    di oggi |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Fase del selloff della parte lunga di ottobre 2023: canale premio a termine, non sorpresa
+      di politica monetaria. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-09-14'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 1 — Conta la sorpresa, non la decisione.** Delle 31 riunioni in catalogo solo cinque hanno
+    un tasso diverso da quello prezzato: il taglio inatteso del 2011-11-03, il taglio inatteso del 2014-09-04,
+    il rialzo di 50 invece di 25 punti base del 2022-07-21, il mancato taglio del 2020-03-12 e il p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-08-15'
+  tema: monetary_policy
+  fonte: 2026-08-20/news_07.md
+  riga: '| `2023-08-15` | pos, neg | pboc, rate_decision, cny | Taglio MLF a sorpresa (-15 pb al 2,50%)
+    con dati di luglio deboli; lo yuan rompe 7,30 per la prima volta. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-08-01'
+  tema: monetary_policy
+  fonte: 2026-08-31/news_04.md
+  riga: '| `2023-08-01` | neg | guidance_pivot, term_premium | Riprezzamento della parte lunga americana
+    su offerta di titoli e resilienza dell''attività: premio a termine in allargamento. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Riprezzamento della parte lunga per offerta di Treasury: non una decisione FOMC. Criterio
+      ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-07-28'
+  tema: monetary_policy
+  fonte: 2026-08-21/news_05.md
+  riga: '| `2023-07-28` | neg | boj, guidance_pivot | La Bank of Japan rende **flessibile** il controllo
+    della curva dei rendimenti (la banda diventa un «riferimento» e non un limite rigido): secondo gradino,
+    ancora senza rialzo del tasso. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-07-27'
+  tema: monetary_policy
+  fonte: 2026-08-21/news_05.md
+  riga: '| `2023-07-27` | neg | rate_decision | Rialzo di 25 punti base. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Rialzo BCE: la Fed si era riunita il giorno prima. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-07-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-07-20` | pos | rate_decision, pboc, cny | Invariato sui due tassi dopo il taglio di giugno,
+    con la Fed al rialzo finale del 26 luglio. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-07-04'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2023-07-04 | La RBA lascia a sorpresa il cash rate al 4,10%\[20\] | rba_bok_policy (sorpresa
+    dovish) | AUD=X: pos / VGB.AX: pos / ^AXJO: pos | AUD=X, VGB.AX, ^AXJO | Reuters: 16 economisti su
+    31 attendevano un rialzo. AUD/USD −40 pip a 0,6650, −0,25% (FXStreet).\[20\] Mercati USA chiusi per
+    festiv'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-06-13'
+  tema: monetary_policy
+  fonte: 2026-08-20/news_07.md
+  riga: '| `2023-06-13` | pos | pboc, rate_decision | Taglio dei pronti contro termine a 7 giorni (-10
+    pb all''1,9%), primo del 2023: la ripresa post-riapertura si era arenata. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-06-07'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 1 — conta lo scarto, non la mossa.** Le reazioni più ampie del campione vengono da decisioni
+    non prezzate o prezzate male. Il taglio del 2015-01-21, che «virtually no economists» si aspettavano,
+    portò il loonie a 81,07 cents US, con un calo di oltre 1,5 cents, e il TSX a +1,8% (CBC).\[1\]\[2\'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-06-06'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2023-06-06 | La RBA alza a sorpresa di 25pb al 4,10%\[19\] | rba_bok_policy (sorpresa hawkish)
+    | AUD=X: neg / VGB.AX: neg / ^AXJO: neg | AUD=X, VGB.AX, ^AXJO | AUD/USD +0,63% a 0,6659 (FXStreet),
+    quarto rialzo di fila. Il PIL australiano usciva il giorno dopo. PURO (con riserva)\[19\] |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-05-22'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-05-22` | pos | rate_decision, pboc, cny | Invariato (il 20 cadeva di sabato), con la
+    Fed al penultimo rialzo del ciclo. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-05-04'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2023-05-04` | pos | guidance_pivot | FOMC con segnalazione di possibile pausa dopo il ciclo
+    di rialzi |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Giorno di riunione BCE; il FOMC era il 03/05. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2023-05-02'
+  tema: monetary_policy
+  fonte: 2026-09-22/news_03.md
+  riga: '| `2023-05-02` | neg | rate_decision, guidance_pivot | Rialzo a sorpresa dopo la pausa di aprile:
+    il caso-scuola di una banca centrale che riprende a stringere dopo aver segnalato una pausa — massima
+    sorpresa a parità di entità. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-04-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-04-20` | pos | rate_decision, pboc, cny | Invariato alla vigilia dell''ultimo rialzo
+    Fed da 25 punti base di maggio. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-03-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-03-20` | pos | rate_decision, pboc, cny | Invariato in piena turbolenza bancaria americana
+    (Silicon Valley Bank), con la Fed che avrebbe comunque alzato il 22. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-03-16'
+  tema: monetary_policy
+  fonte: 2026-09-02/news_01.md
+  riga: '| `2023-03-16` | neg | rate_decision, hawkish, ecb | BCE alza di 50bp in piena crisi Credit Suisse:
+    priorità ai prezzi sulla stabilità |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-02-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-02-20` | pos | rate_decision, pboc, cny | Invariato dopo il rialzo Fed da 25 punti base
+    del 1° febbraio. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-02-07'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2023-02-07 | La RBA alza il cash rate di 25pb a 3,35% (nono rialzo consecutivo) con guidance
+    più hawkish del previsto\[18\] | rba_bok_policy (hawkish su guidance) | AUD=X: neg / VGB.AX: neg /
+    ^AXJO: neg | AUD=X, VGB.AX, ^AXJO | Annuncio 14:30 AEDT, reazione nella stessa seduta ASX e FX. AUD/USD
+    +0'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-02-02'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2023-02-02` | pos | guidance_pivot | Riunioni con guidance ammorbidita ma dati successivi
+    contrari → riprezzamento al rialzo |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Giorno di riunione BCE e BoE; il FOMC era il 01/02. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2023-01-25'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 2 — la guidance pesa quanto la mossa, spesso di più.** Le dieci righe `CAD=X` del catalogo
+    con sorpresa puramente verbale e reazione documentata vanno tutte nel verso atteso (10 su 10, N=10).
+    Fra queste: «some modest withdrawal … may become appropriate» del 2012-04-17, con il loonie a +1,33
+    c'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-01-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2023-01-20` | pos | rate_decision, pboc, cny | Invariato con la Fed in rallentamento ma ancora
+    in rialzo. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2023-01-13'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2023-01-13 | La Bank of Korea alza di 25pb a 3,50%, ultimo rialzo del ciclo (10° consecutivo,
+    +300pb totali; Reuters)\[17\] | rba_bok_policy (hawkish, atteso) | KRW=X: neg / EWY: neutral | KRW=X,
+    EWY | Reuters intraday prima della conferenza stampa: won +0,75% sul dollaro, futures KTB a 3 anni
+    +8 '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-12-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2022-12-20` | pos | rate_decision, pboc, cny | Invariato dopo il rialzo Fed da 50 punti base
+    del 14 dicembre. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-12-15'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Amplificatore 1 — riunione con proiezioni.** Le quattro riunioni trimestrali concentrano le
+    sorprese di guidance e proiezioni: 2015-12-03, 2019-09-12, 2022-12-15, 2023-09-14, 2024-06-06, 2026-03-19.
+    L''amplificatore cambia l''ampiezza della reazione, non il segno.'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-12-07'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2022-12-07 | CAD=X | pos, neg | canada_release, rate_decision, guidance_pivot | Rialzo di 50
+    pb al 4,25%, «will be considering whether the policy interest rate needs to rise further» | Mercato
+    al 50/50 fra 25 e 50 pb (Guardian Capital); 16 economisti su 30 per 50 (Reuters). Mossa restrittiva
+    contr'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-11-21'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2022-11-21` | pos | rate_decision, pboc, cny | Invariato (il 20 cadeva di domenica — **stessa
+    meccanica di calendario di oggi**). |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-11-02'
+  tema: monetary_policy
+  fonte: 2026-09-16/news_02.md
+  riga: '| `2022-11-02` | neg | rate_decision, guidance_pivot | Rialzo di 75bp e conferenza stampa «higher
+    for longer»: il livello finale sarà più alto del previsto |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC: rialzo di 75 pb atteso, ma conferenza «higher for longer» e tasso terminale più alto
+      → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-10-27'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Dove l''event study è affidabile.** È ragionevolmente affidabile per `EURUSD=X` e `IEAG.AS`
+    sulle sorprese chiare di tasso o bilancio (2014-09-04, 2015-01-22, 2015-12-03, 2022-07-21, 2022-10-27),
+    su finestre T+1 e T+3, e come riferimento di "rumore" per le pause attese.'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-10-26'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2022-10-26 | CAD=X | pos | canada_release, rate_decision, guidance_pivot | Rialzo di 50 pb
+    al 3,75% contro 75 prezzati | «Markets had baked in a 75 basis point hike» (Globe and Mail). USD/CAD
+    +150 pip dai minimi di tre settimane (FXStreet); il CAD recuperò in parte in giornata. Macklem: «getting
+    c'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-10-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2022-10-20` | pos | rate_decision, pboc, cny | Invariato con lo yuan ai minimi pluriennali
+    e la Fed non ancora in rallentamento. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-09-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2022-09-20` | pos | rate_decision, pboc, cny | Invariato il giorno prima del rialzo Fed da
+    75 punti base del 21 settembre. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-09-08'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2022-09-08` | pos | guidance_pivot, ecb | BCE a 75 punti base con guidance esplicitamente
+    rifiutata |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-08-26'
+  tema: monetary_policy
+  fonte: 2026-08-20/news_02.md
+  riga: '| `2022-08-26` | neg | hawkish, guidance_pivot | Discorso di Powell a Jackson Hole («ci sarà
+    del dolore»): la Fed spegne le speranze di pivot → rendimenti su, azionario giù. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'Jackson Hole 2022, Powell: «ci sarà del dolore», nessuna svolta → 5 anni su. Criterio ex
+      ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-08-15'
+  tema: monetary_policy
+  fonte: 2026-08-20/news_07.md
+  riga: '| `2022-08-15` | pos, neg | pboc, rate_decision | Taglio MLF a sorpresa (-10 pb a 2,75%) dopo
+    dati di luglio deboli: allentamento non atteso → yuan debole ma commodity in calo, perché il taglio
+    confermava la debolezza della domanda. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-07-21'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 1 — Conta la sorpresa, non la decisione.** Delle 31 riunioni in catalogo solo cinque hanno
+    un tasso diverso da quello prezzato: il taglio inatteso del 2011-11-03, il taglio inatteso del 2014-09-04,
+    il rialzo di 50 invece di 25 punti base del 2022-07-21, il mancato taglio del 2020-03-12 e il p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-07-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2022-07-20` | pos | rate_decision, pboc, cny | Invariato alla vigilia del secondo rialzo Fed
+    da 75 punti base. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-07-13'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 3 — l''event study è affidabile solo sotto tre condizioni.** Serve che la sorpresa sia
+    ricostruibile, con consenso e OIS. Serve che la seduta non coincida con FOMC, CPI USA o shock petroliferi.
+    Serve che l''orizzonte sia breve, T+1 o al massimo T+3. Nel campione nove decisioni su 33 sono marcat'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-06-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2022-06-20` | pos | rate_decision, pboc, cny | Invariato subito dopo il rialzo Fed da 75 punti
+    base del 15 giugno. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-06-15'
+  tema: monetary_policy
+  fonte: 2026-09-16/news_02.md
+  riga: '| `2022-06-15` | neg | rate_decision, hawkish | Rialzo effettivo di 75 punti base, il più ampio
+    dal 1994 |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: neutral
+    perché: 'FOMC: il rialzo da 75 pb era già stato anticipato il 13/06; Powell dice che non sarà la norma:
+      sorpresa residua di segno incerto. Criterio ex ante, nessun prezzo consultato. Revisione Claude
+      2026-12-11.'
+  stato: promossa
+- data: '2022-06-13'
+  tema: monetary_policy
+  fonte: 2026-09-15/news_03.md
+  riga: '| `2022-06-13` | neg | rate_decision, hawkish | Dopo un dato di inflazione sopra attese il mercato
+    riprezza in due giorni la riunione FOMC da 50 a 75 punti base — riprezzamento restrittivo alla vigilia
+    di una riunione, come oggi. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'CPI sopra le attese e, in serata, l''anticipazione di un rialzo da 75 pb: riprezzamento restrittivo
+      → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-06-09'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 2 — Il segno sull''euro e sul Bund è stabile, quello sullo spread BTP-Bund no.** Una sorpresa
+    restrittiva spinge `EURUSD=X` al rialzo e `IEAG.AS` al ribasso in modo abbastanza coerente nel campione.
+    Su `BTP_BUND_SPREAD` invece il segno dipende dall''esistenza di una rete anti-frammentazione. Pr'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-06-07'
+  tema: monetary_policy
+  fonte: 2026-09-22/news_03.md
+  riga: '| `2022-06-07` | neg | rate_decision | Rialzo di 50 punti base contro i 25 attesi: la sorpresa
+    più ampia del ciclo in termini di scostamento dal consenso. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-05-03'
+  tema: monetary_policy
+  fonte: 2026-09-22/news_03.md
+  riga: '| `2022-05-03` | neg | rate_decision, guidance_pivot | Primo rialzo del ciclo (25 punti base):
+    la banca centrale abbandona la politica di tassi a zero prima di quanto il consenso si aspettasse
+    → pressione al rialzo sul dollaro australiano, cioè al ribasso su `AUD=X`. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-04-20'
+  tema: monetary_policy
+  fonte: 2026-09-20/news_03.md
+  riga: '| `2022-04-20` | pos | rate_decision, pboc, cny | Invariato con la Fed avviata a un rialzo da
+    50 punti base: fase di massima divergenza attesa. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-03-21'
+  tema: monetary_policy
+  fonte: 2026-09-19/news_03.md
+  riga: '| `2022-03-21` | neg | guidance_pivot | Powell segnala rialzi da 50 punti base se necessario:
+    accelerazione del ritmo, non solo della destinazione. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'Powell (NABE): rialzi da 50 pb se necessario, accelerazione rispetto al percorso prezzato
+      → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-03-16'
+  tema: monetary_policy
+  fonte: 2026-09-16/news_02.md
+  riga: '| `2022-03-16` | neg | rate_decision | Primo rialzo del ciclo 2022, con l''inflazione sopra il
+    7% |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC: primo rialzo del ciclo, atteso; il dot plot indica sei rialzi ulteriori nel 2022, più
+      del prezzato → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-01-26'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2022-01-26 | CAD=X | pos, neg | canada_release, rate_decision, guidance_pivot | Tasso invariato
+    a 0,25% contro un mercato che prezzava il decollo; eliminata la forward guidance eccezionale | Hold
+    in linea con il consenso, ma i mercati prezzavano «a much higher probability of liftoff» (TD Securitie'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-01-17'
+  tema: monetary_policy
+  fonte: 2026-08-20/news_07.md
+  riga: '| `2022-01-17` | pos | pboc, rate_decision | La PBoC taglia il tasso MLF a un anno di 10 punti
+    base (a 2,85%) e i pronti contro termine a 7 giorni: primo taglio del ciclo, controcorrente rispetto
+    a una Fed che stava diventando restrittiva → yuan più debole, rame in rialzo. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2021-12-15'
+  tema: monetary_policy
+  fonte: 2026-09-16/news_02.md
+  riga: '| `2021-12-15` | neg | guidance_pivot, dot_plot | Accelerazione del tapering e tre rialzi indicati
+    per il 2022: il pivot restrittivo formale del ciclo |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC: tapering accelerato e tre rialzi indicati per il 2022 → 5 anni su. Criterio ex ante,
+      nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2021-09-22'
+  tema: monetary_policy
+  fonte: 2026-09-19/news_03.md
+  riga: '| `2021-09-22` | neg | guidance_pivot | *Dot plot* che sposta il primo rialzo al 2022 e comitato
+    spaccato: la Fed abbandona la tesi dell''inflazione transitoria. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC: dot plot con metà comitato per un rialzo nel 2022 e tapering annunciato a breve → 5
+      anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2021-08-26'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2021-08-26 | La Bank of Korea alza il Base Rate di 25pb da 0,50% a 0,75%: primo rialzo del
+    ciclo post-pandemia (comunicato BOK)\[15\] | rba_bok_policy (hawkish, atteso a metà) | KRW=X: neg
+    / EWY: neutral | KRW=X, EWY | Il comunicato BOK segnalava calo dell''azionario e won "considerevolmente"
+    più d'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2021-04-21'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Canale 2 — sorpresa di guidance a parità di mossa (direzionale, spesso più forte del canale
+    1).** La catena è: frase del comunicato, MPR o conferenza stampa → spostamento del percorso atteso
+    dei tassi nei 6-12 mesi successivi → differenziale a 2 anni → USD/CAD. Asset-proxy: `CAD=X`, e `^GSPTSE`
+    in'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2021-03-18'
+  tema: monetary_policy
+  fonte: kb:Premio a termine globale e selloff sincronizzati della parte lunga regime ed episodi storici
+    (1994–2026)/Premio a termine globale e selloff sincronizzati della parte lunga- regime ed episodi
+    storici (1994–2026).md
+  riga: '| 2021-03-18 | Post-FOMC, 10 anni a 1,74%, 30 anni oltre 2,4% | term_premium_shock | Rendimenti
+    lunghi ↑, ^NDX ↓ | ^NDX, ^TNX, IEF | Reazione al FOMC del 17 marzo, sessione USA successiva |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Giorno dopo il FOMC: seguito, non la decisione. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2020-03-27'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2020-03-27 | CAD=X | pos | canada_release, rate_decision, balance_sheet | Taglio fuori calendario
+    di 50 pb a 0,25% e primo QE (≥5 mld CAD a settimana) | Annuncio intorno alle 09:00-09:20 ET (Bloomberg
+    13:20 UTC), prima dell''apertura: stessa seduta.\[53\] Il taglio era atteso «at some point», non l'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2020-03-16'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2020-03-16 | La Bank of Korea (BOK) taglia d''emergenza di 50pb a 0,75% in una riunione straordinaria
+    iniziata intorno alle 16:30 KST, dopo il taglio d''emergenza della Fed\[14\] | rba_bok_policy (emergenza,
+    dovish) | KRW=X: pos / EWY: neutral | KRW=X, EWY | Annuncio dopo la chiusura KRX delle 15:30'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2020-03-13'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Canale 5 — petrolio (confondente e amplificatore).** La catena è: prezzo del Brent → ragioni
+    di scambio e reddito nazionale canadese → CAD e settore energetico del TSX, e insieme → inflazione
+    e funzione di reazione BoC. Asset-proxy: `BZ=F`. Il petrolio entra in due modi. Come confondente si
+    muove '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2020-03-12'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 1 — Conta la sorpresa, non la decisione.** Delle 31 riunioni in catalogo solo cinque hanno
+    un tasso diverso da quello prezzato: il taglio inatteso del 2011-11-03, il taglio inatteso del 2014-09-04,
+    il rialzo di 50 invece di 25 punti base del 2022-07-21, il mancato taglio del 2020-03-12 e il p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2020-03-04'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2020-03-04 | CAD=X | pos, neg | canada_release, rate_decision, guidance_pivot | Taglio di 50
+    pb all''1,25%, «material negative shock», pronta ad allentare ancora | Il giorno dopo il taglio d''emergenza
+    Fed del 2020-03-03. Prezzato interamente per Reuters, al 65% negli OIS per FXStreet: fonti in conf'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2019-10-30'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 3 — l''event study è affidabile solo sotto tre condizioni.** Serve che la sorpresa sia
+    ricostruibile, con consenso e OIS. Serve che la seduta non coincida con FOMC, CPI USA o shock petroliferi.
+    Serve che l''orizzonte sia breve, T+1 o al massimo T+3. Nel campione nove decisioni su 33 sono marcat'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2019-09-25'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '| 2019-09-25 | EURUSD=X | pos, neg | ecb_appointment, ecb, guidance_pivot | Membro: Sabine Lautenschläger,
+    falco tedesco contraria alla ripresa del QE del 12/9, annuncia le dimissioni dal 31/10/2019\[48\]\[49\]
+    | Comunicato BCE del 25/9, ora non verificata: per i proxy obbligazionari la seduta è inc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2019-09-12'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Canale redistributivo 2 — banche contro resto del listino.** La catena è `tassi più alti, tiering
+    o condizioni TLTRO → margine di interesse delle banche → indici con peso bancario alto (FTSEMIB.MI)
+    contro indici più ciclici o tecnologici`. Il canale si vede bene nel 2019-09-12, quando il tiering
+    s'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2019-09-04'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2019-09-04 | CAD=X | neg | canada_release, guidance_pivot | Tasso invariato all''1,75%, nessuna
+    preparazione esplicita di un taglio a ottobre | Il mercato si aspettava un''apertura al taglio; comunicato
+    meno accomodante del previsto, loonie +40 pip (FXStreet).\[43\] OIS circa al 55% per un taglio a '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2019-07-03'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '| 2019-07-03 | IEAG.AS | pos | ecb_appointment, ecb, guidance_pivot | Presidenza: prima seduta
+    obbligazionaria dopo l''indicazione di Lagarde | La decisione esce a mercato obbligazionario chiuso.
+    Il 3/7 Bund a -0,399% (Reuters), -0,397% (Irish Times), -0,38% (BusinessDay): variante intraday. Rendimen'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2019-07-02'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '- Su 16 episodi datati (32 coppie data-asset), solo 5 sono sorprese direzionali su `EURUSD=X`
+    e tutte hanno verso `neg`. Sono sorprese colomba o uscite di falchi: Weber 2011-02-09, Stark 2011-09-09,
+    Lagarde 2019-07-02, Schnabel 2026-09-24, de Cos/Brunnermeier 2026-11-17. Il campione non contiene
+    alc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2019-03-06'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Canale 5 — petrolio (confondente e amplificatore).** La catena è: prezzo del Brent → ragioni
+    di scambio e reddito nazionale canadese → CAD e settore energetico del TSX, e insieme → inflazione
+    e funzione di reazione BoC. Asset-proxy: `BZ=F`. Il petrolio entra in due modi. Come confondente si
+    muove '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2018-12-19'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2018-12-19` | pos | guidance_pivot, hawkish | FOMC di dicembre 2018: rialzo con guidance percepita
+    come troppo rigida sul bilancio → selloff azionario e appiattimento |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC: rialzo con guidance percepita come troppo restrittiva (bilancio «col pilota automatico»)
+      → pressione attesa sul 5 anni al rialzo. Criterio ex ante, nessun prezzo consultato. Revisione Claude
+      2026-12-11.'
+  stato: promossa
+- data: '2018-12-05'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Canale 2 — sorpresa di guidance a parità di mossa (direzionale, spesso più forte del canale
+    1).** La catena è: frase del comunicato, MPR o conferenza stampa → spostamento del percorso atteso
+    dei tassi nei 6-12 mesi successivi → differenziale a 2 anni → USD/CAD. Asset-proxy: `CAD=X`, e `^GSPTSE`
+    in'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2018-10-24'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 2 — la guidance pesa quanto la mossa, spesso di più.** Le dieci righe `CAD=X` del catalogo
+    con sorpresa puramente verbale e reazione documentata vanno tutte nel verso atteso (10 su 10, N=10).
+    Fra queste: «some modest withdrawal … may become appropriate» del 2012-04-17, con il loonie a +1,33
+    c'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2018-10-03'
+  tema: monetary_policy
+  fonte: 2026-09-15/news_03.md
+  riga: '| `2018-10-03` | neg | guidance_pivot, hawkish | Powell dichiara che i tassi sono "molto lontani
+    dal neutrale": il decennale sfonda il 3,2% e l''azionario avvia una correzione di due mesi. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'Powell: tassi «molto lontani dal neutrale» → 5 anni su. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2018-09-26'
+  tema: monetary_policy
+  fonte: 2026-09-16/news_02.md
+  riga: '| `2018-09-26` | neg | rate_decision, dot_plot | Rialzo accompagnato da proiezioni («dot plot»)
+    che indicano ulteriori strette nel 2019 |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: neutral
+    perché: 'FOMC: rialzo atteso, dot plot invariato nella sostanza; la rimozione di «accomodante» ha
+      letture opposte. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2018-08-24'
+  tema: monetary_policy
+  fonte: kb:La gestione del cambio da parte della People's Bank of China fixing, strumenti, regimi ed
+    episodi datati (2005–2026)/La gestione del cambio da parte della People's Bank of China- fixing, strumenti,
+    regimi ed episodi datati (2005–2026).md
+  riga: '| 2018-08-24 | Fattore controciclico reintrodotto nel fixing | strumento_amministrativo | difesa
+    (CNY forte) | CNY=X, CNH | Statement CFETS ven 24 ago; Reuters stesso giorno. Ripristino dopo la sospensione
+    di gennaio 2018. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2018-07-11'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 1 — conta lo scarto, non la mossa.** Le reazioni più ampie del campione vengono da decisioni
+    non prezzate o prezzate male. Il taglio del 2015-01-21, che «virtually no economists» si aspettavano,
+    portò il loonie a 81,07 cents US, con un calo di oltre 1,5 cents, e il TSX a +1,8% (CBC).\[1\]\[2\'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2018-05-30'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2018-05-30 | CAD=X | neg | canada_release, guidance_pivot | Tasso invariato all''1,25%: «higher
+    interest rates will be warranted» | Hold atteso; comunicato «much more hawkish than the market anticipated»
+    (BMO, via CBC). Loonie +0,82 cents a 77,64 cents US. PIL del T1 il giorno dopo\[39\] |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2017-09-06'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 1 — conta lo scarto, non la mossa.** Le reazioni più ampie del campione vengono da decisioni
+    non prezzate o prezzate male. Il taglio del 2015-01-21, che «virtually no economists» si aspettavano,
+    portò il loonie a 81,07 cents US, con un calo di oltre 1,5 cents, e il TSX a +1,8% (CBC).\[1\]\[2\'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2017-07-20'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: Tutte le date sono giorni di riunione ordinaria. Le date sono verificate sulle pagine BCE dei
+    comunicati o delle conferenze stampa quando disponibili (2011-07-07, 2011-11-03, 2014-06-05, 2016-12-08,
+    2017-07-20, 2020-03-12, 2022-07-21, 2025-06-05, 2025-12-18, 2026-02-05, 2026-03-19, 2026-04-30, 2026-
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2017-07-12'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 1 — conta lo scarto, non la mossa.** Le reazioni più ampie del campione vengono da decisioni
+    non prezzate o prezzate male. Il taglio del 2015-01-21, che «virtually no economists» si aspettavano,
+    portò il loonie a 81,07 cents US, con un calo di oltre 1,5 cents, e il TSX a +1,8% (CBC).\[1\]\[2\'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2017-06-14'
+  tema: monetary_policy
+  fonte: 2026-09-19/news_03.md
+  riga: '| `2017-06-14` | neg | rate_decision, balance_sheet | Rialzo più annuncio del piano di riduzione
+    del bilancio: due strette annunciate insieme. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC: rialzo più piano di riduzione del bilancio → 5 anni su. Criterio ex ante, nessun prezzo
+      consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2016-12-14'
+  tema: monetary_policy
+  fonte: 2026-09-19/news_03.md
+  riga: '| `2016-12-14` | neg | rate_decision, guidance_pivot | Rialzo accompagnato da un *dot plot* (il
+    grafico delle previsioni dei singoli membri sui tassi futuri) rivisto verso l''alto: più rialzi attesi
+    per l''anno seguente. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'FOMC: rialzo con dot plot a tre rialzi nel 2017 contro due → 5 anni su. Criterio ex ante,
+      nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2016-12-08'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: Tutte le date sono giorni di riunione ordinaria. Le date sono verificate sulle pagine BCE dei
+    comunicati o delle conferenze stampa quando disponibili (2011-07-07, 2011-11-03, 2014-06-05, 2016-12-08,
+    2017-07-20, 2020-03-12, 2022-07-21, 2025-06-05, 2025-12-18, 2026-02-05, 2026-03-19, 2026-04-30, 2026-
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2016-11-09'
+  tema: monetary_policy
+  fonte: 2026-09-01/news_02.md
+  riga: '| `2016-11-09` | pos | term_premium, guidance_pivot | Elezione di Trump: il mercato prezza espansione
+    fiscale non finanziata (tagli fiscali + infrastrutture) → premio a termine e attese di inflazione
+    salgono insieme. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Elezione di Trump: shock fiscale, non una decisione FOMC. Criterio ex ante, nessun prezzo
+      consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2016-09-21'
+  tema: monetary_policy
+  fonte: 2026-09-14/news_04.md
+  riga: '| `2016-09-21` | pos | boj, japan_release, rate_decision | Introduzione del controllo della curva:
+    il rendimento decennale viene ancorato vicino a zero e il differenziale estero resta ampio. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2016-01-29'
+  tema: monetary_policy
+  fonte: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC e interventi FX
+    — regime ed episodi storici (1998–2026).md'
+  riga: '| 2016-01-29 | Introduzione NIRP: tasso -0,1% (voto 5-4), a sorpresa (Kuroda aveva negato una
+    settimana prima) | BoJ/POLICY | JPY debole atteso, ma reazione "contraria" | JPY=X, ^N225 | **Sorpresa.**
+    Reazione insolita: yen più forte e azioni giù nei giorni successivi nonostante lo stimolo. TOPIX +3%'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2016-01-20'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '| 2016-01-20 | CAD=X | neg | canada_release, rate_decision | Tasso invariato a 0,50% contro un
+    consenso diviso | Economisti «evenly split» fra taglio e hold (CBC): l''hold è la variante restrittiva.
+    Il loonie salì a 68,89 cents US ma tornò in rosso entro un''ora;\[35\] giornata di forte calo del
+    gregg'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2015-12-16'
+  tema: monetary_policy
+  fonte: 2026-09-16/news_02.md
+  riga: '| `2015-12-16` | neg | rate_decision | Primo rialzo dopo sette anni a tasso zero: fine formale
+    dell''emergenza post-2008 |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: neutral
+    perché: 'FOMC: primo rialzo dopo sette anni, interamente prezzato; guidance «graduale». Criterio ex
+      ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2015-12-03'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 1 — Conta la sorpresa, non la decisione.** Delle 31 riunioni in catalogo solo cinque hanno
+    un tasso diverso da quello prezzato: il taglio inatteso del 2011-11-03, il taglio inatteso del 2014-09-04,
+    il rialzo di 50 invece di 25 punti base del 2022-07-21, il mancato taglio del 2020-03-12 e il p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2015-08-25'
+  tema: monetary_policy
+  fonte: kb:Sostegno pubblico alle borse di Cina, Corea del Sud e Taiwan_ squadre nazionali, fondi di
+    stabilizzazione e divieti di vendita allo scoperto (2011-2026)/Sostegno pubblico alle borse di Cina,
+    Corea del Sud e Taiwan_ squadre nazionali, fondi di stabilizzazione e divieti di vendita allo scoperto
+    (2011-2026).md
+  riga: '**(d) Amplificatore: politica monetaria o fiscale nella stessa giornata.** La catena è `misura
+    di sostegno + taglio dei tassi o RRR nello stesso giorno → effetto ricchezza e sconto più basso sui
+    flussi → ampiezza maggiore della reazione, stesso segno`. Gli asset coinvolti sono tutti. Il 2024-09-24
+    c'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2015-07-15'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Canale 5 — petrolio (confondente e amplificatore).** La catena è: prezzo del Brent → ragioni
+    di scambio e reddito nazionale canadese → CAD e settore energetico del TSX, e insieme → inflazione
+    e funzione di reazione BoC. Asset-proxy: `BZ=F`. Il petrolio entra in due modi. Come confondente si
+    muove '
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2015-01-22'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Dove l''event study è affidabile.** È ragionevolmente affidabile per `EURUSD=X` e `IEAG.AS`
+    sulle sorprese chiare di tasso o bilancio (2014-09-04, 2015-01-22, 2015-12-03, 2022-07-21, 2022-10-27),
+    su finestre T+1 e T+3, e come riferimento di "rumore" per le pause attese.'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2015-01-21'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 1 — conta lo scarto, non la mossa.** Le reazioni più ampie del campione vengono da decisioni
+    non prezzate o prezzate male. Il taglio del 2015-01-21, che «virtually no economists» si aspettavano,
+    portò il loonie a 81,07 cents US, con un calo di oltre 1,5 cents, e il TSX a +1,8% (CBC).\[1\]\[2\'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2014-09-04'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 1 — Conta la sorpresa, non la decisione.** Delle 31 riunioni in catalogo solo cinque hanno
+    un tasso diverso da quello prezzato: il taglio inatteso del 2011-11-03, il taglio inatteso del 2014-09-04,
+    il rialzo di 50 invece di 25 punti base del 2022-07-21, il mancato taglio del 2020-03-12 e il p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2014-06-05'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: Tutte le date sono giorni di riunione ordinaria. Le date sono verificate sulle pagine BCE dei
+    comunicati o delle conferenze stampa quando disponibili (2011-07-07, 2011-11-03, 2014-06-05, 2016-12-08,
+    2017-07-20, 2020-03-12, 2022-07-21, 2025-06-05, 2025-12-18, 2026-02-05, 2026-03-19, 2026-04-30, 2026-
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2014-03-19'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2014-03-19` | pos | guidance_pivot, dot_plot | Prima conferenza stampa di Yellen, con il "circa
+    sei mesi" non previsto → riprezzamento al rialzo del percorso dei tassi, curva in salita |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'Yellen: primo rialzo «circa sei mesi» dopo la fine degli acquisti, prima di quanto prezzato
+      → 5 anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2013-10-23'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 2 — la guidance pesa quanto la mossa, spesso di più.** Le dieci righe `CAD=X` del catalogo
+    con sorpresa puramente verbale e reazione documentata vanno tutte nel verso atteso (10 su 10, N=10).
+    Fra queste: «some modest withdrawal … may become appropriate» del 2012-04-17, con il loonie a +1,33
+    c'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2013-09-16'
+  tema: monetary_policy
+  fonte: 2026-08-28/news_05.md
+  riga: '| `2013-09-16` | pos | guidance_pivot, term_premium | Fase finale del *taper tantrum*: il mercato
+    riprezza il ritiro degli acquisti, premio a termine in salita |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Ritiro di Summers dalla corsa alla Fed: nomina, non una decisione FOMC. Criterio ex ante,
+      nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2013-06-19'
+  tema: monetary_policy
+  fonte: 2026-09-01/news_02.md
+  riga: '| `2013-06-19` | pos | term_premium, guidance_pivot | Conferenza di Bernanke che formalizza il
+    *taper tantrum*: la Fed annuncia che ridurrà gli acquisti di titoli → premio a termine si riapre di
+    colpo, decennale da 2,2% a 3,0% in due mesi. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: Bernanke formalizza il calendario del tapering → 5 anni su. Criterio ex ante, nessun prezzo
+      consultato. Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2013-05-22'
+  tema: monetary_policy
+  fonte: kb:Premio a termine globale e selloff sincronizzati della parte lunga regime ed episodi storici
+    (1994–2026)/Premio a termine globale e selloff sincronizzati della parte lunga- regime ed episodi
+    storici (1994–2026).md
+  riga: '| 2013-05-22 | Testimonianza Bernanke, "taper tantrum" | rate_expectations_shock | Rendimenti
+    ↑, azionario ↓, valute EM ↓ | ^TNX, ^GSPC, ^NDX | 10 anni da 1,94% (21 mag) a 2,03% (22 mag); il picco
+    a 2,96% è del 10 settembre 2013 (non-ISO) |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: pos
+    perché: 'Testimonianza di Bernanke: riduzione degli acquisti possibile «nei prossimi incontri» → 5
+      anni su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2013-04-04'
+  tema: monetary_policy
+  fonte: 2026-09-14/news_04.md
+  riga: '| `2013-04-04` | pos | boj, japan_release, guidance_pivot | Lancio del massiccio allentamento
+    quantitativo: più liquidità e tassi giapponesi compressi esercitano pressione al ribasso sullo yen.
+    |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2012-04-17'
+  tema: monetary_policy
+  fonte: kb:Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime ed episodi
+    storici 2011-presente/Sorprese della Bank of Canada e trasmissione al dollaro canadese e al TSX_ regime
+    ed episodi storici 2011-presente.md
+  riga: '**Tesi 2 — la guidance pesa quanto la mossa, spesso di più.** Le dieci righe `CAD=X` del catalogo
+    con sorpresa puramente verbale e reazione documentata vanno tutte nel verso atteso (10 su 10, N=10).
+    Fra queste: «some modest withdrawal … may become appropriate» del 2012-04-17, con il loonie a +1,33
+    c'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2011-12-08'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '| 2011-12-08 | EURUSD=X | neg | ecb, rate_decision, balance_sheet, hawkish | Taglio atteso all''1,00%
+    e LTRO a 36 mesi; in conferenza Draghi raffredda le attese su più acquisti di titoli | Fonte secondaria
+    (Benzinga): EURUSD "slammed" dopo la conferenza; vertice UE 8-9 dicembre (multi-causa); data de'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2011-11-03'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '**Tesi 1 — Conta la sorpresa, non la decisione.** Delle 31 riunioni in catalogo solo cinque hanno
+    un tasso diverso da quello prezzato: il taglio inatteso del 2011-11-03, il taglio inatteso del 2014-09-04,
+    il rialzo di 50 invece di 25 punti base del 2022-07-21, il mancato taglio del 2020-03-12 e il p'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2011-09-09'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '- Su 16 episodi datati (32 coppie data-asset), solo 5 sono sorprese direzionali su `EURUSD=X`
+    e tutte hanno verso `neg`. Sono sorprese colomba o uscite di falchi: Weber 2011-02-09, Stark 2011-09-09,
+    Lagarde 2019-07-02, Schnabel 2026-09-24, de Cos/Brunnermeier 2026-11-17. Il campione non contiene
+    alc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2011-08-09'
+  tema: monetary_policy
+  fonte: 2026-08-21/news_05.md
+  riga: '⚠ **Mixing di regimi**: il pool include due episodi Fed statunitensi (2011-08-09, 2024-12-18)
+    e uno BCE (2026-06-11) accanto a quelli giapponesi — vedi caveat.'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: neg
+    perché: 'FOMC: tassi a zero «almeno fino a metà 2013», prima guidance a calendario → 5 anni giù. Criterio
+      ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2011-07-07'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: Tutte le date sono giorni di riunione ordinaria. Le date sono verificate sulle pagine BCE dei
+    comunicati o delle conferenze stampa quando disponibili (2011-07-07, 2011-11-03, 2014-06-05, 2016-12-08,
+    2017-07-20, 2020-03-12, 2022-07-21, 2025-06-05, 2025-12-18, 2026-02-05, 2026-03-19, 2026-04-30, 2026-
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2011-04-07'
+  tema: monetary_policy
+  fonte: kb:Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi ed episodi
+    storici 2011-2026/Decisioni BCE nelle giornate di riunione_ sorprese su tassi, guidance e pause, regimi
+    ed episodi storici 2011-2026.md
+  riga: '| 2011-04-07 | EURUSD=X | neutral | ecb, rate_decision | Primo rialzo dal 2008, +25 pb (MRO all''1,25%),
+    quasi interamente prezzato; Trichet nega che sia il primo di una serie\[29\] | Reuters/France24: 76
+    economisti su 80 attendevano +25 pb; euro prima in calo poi sopra 1,43; BBVA: "no much market re'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2011-02-09'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '- Su 16 episodi datati (32 coppie data-asset), solo 5 sono sorprese direzionali su `EURUSD=X`
+    e tutte hanno verso `neg`. Sono sorprese colomba o uscite di falchi: Weber 2011-02-09, Stark 2011-09-09,
+    Lagarde 2019-07-02, Schnabel 2026-09-24, de Cos/Brunnermeier 2026-11-17. Il campione non contiene
+    alc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: 'Decisione o comunicazione di un''altra banca centrale (BCE, BoJ, BoC, RBA, BoK, PBoC) o paragrafo
+      generico di una research: non è una sorpresa FOMC. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.'
+  stato: promossa
+- data: '2003-06-25'
+  tema: monetary_policy
+  fonte: kb:Premio a termine globale e selloff sincronizzati della parte lunga regime ed episodi storici
+    (1994–2026)/Premio a termine globale e selloff sincronizzati della parte lunga- regime ed episodi
+    storici (1994–2026).md
+  riga: '| 2003-06-25 | FOMC che delude sulle "misure non convenzionali", avvio del selloff estivo da
+    convessità MBS | term_premium_shock | Rendimenti ↑, azionario misto | ^TNX, IEF | Il minimo del 10
+    anni al 3,11% è di metà giugno 2003 (non-ISO, estremo di serie); 10 anni oltre 4,40% a fine luglio
+    |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: ^FVX
+    verso: escluso
+    perché: Prima del 2011, fuori dallo storico prezzi del DB. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.
+  stato: promossa

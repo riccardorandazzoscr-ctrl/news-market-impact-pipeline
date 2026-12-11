@@ -1,0 +1,134 @@
+research: lacuna indipendenza-fed-verso (monetary_policy, cb_independence, rif DX-Y.NYB; sotto-tema locale)
+voci:
+- data: '2026-11-17'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '- Su 16 episodi datati (32 coppie data-asset), solo 5 sono sorprese direzionali su `EURUSD=X`
+    e tutte hanno verso `neg`. Sono sorprese colomba o uscite di falchi: Weber 2011-02-09, Stark 2011-09-09,
+    Lagarde 2019-07-02, Schnabel 2026-09-24, de Cos/Brunnermeier 2026-11-17. Il campione non contiene
+    alc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: escluso
+    perché: 'Nomine nel comitato esecutivo BCE: il verso sul dollaro sarebbe solo il riflesso di EURUSD=X,
+      non indipendenza della Fed. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-10-29'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '- Il momento informativo è quasi sempre l''indiscrezione o la candidatura (Handelsblatt alle
+    12:09 CET del 9 febbraio 2011 per Weber; Bloomberg il 17 novembre 2026 per de Cos e Brunnermeier).
+    La decisione formale del Consiglio europeo non lo è quasi mai: Draghi il 2011-06-24, de Cos il 2026-11-26
+    e l'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: escluso
+    perché: Evento BCE, non indipendenza della Fed. Criterio ex ante, nessun prezzo consultato. Revisione
+      Claude 2026-12-11.
+  stato: promossa
+- data: '2026-08-18'
+  tema: monetary_policy
+  fonte: 2026-09-09/news_02.md
+  riga: '| `2026-08-18` | pos | curve_steepening, debt_management, cb_independence, britain_release |
+    Episodio del regime corrente: irripidimento della curva con componente di gestione del debito e di
+    indipendenza della banca centrale. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: escluso
+    perché: 'Irripidimento con gestione del debito e dati britannici: canali misti, nessun verso univoco
+      sul dollaro. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2026-05-13'
+  tema: monetary_policy
+  fonte: 2026-08-28/news_05.md
+  riga: '| `2026-05-13` | pos | guidance_pivot, cb_independence | Maggio 2026, in prossimità dell''insediamento
+    di Warsh (22 maggio): transizione alla nuova presidenza |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: escluso
+    perché: Fase di transizione a Warsh, nessun evento datato nella fonte. Criterio ex ante, nessun prezzo
+      consultato. Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2026-01-21'
+  tema: monetary_policy
+  fonte: 2026-08-23/news_05.md
+  riga: '| `2026-01-21` | pos | guidance_pivot, cb_independence | Fase di tensione sull''indipendenza
+    della banca centrale nel regime corrente |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: escluso
+    perché: «Fase di tensione» senza evento datato nella fonte. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.
+  stato: promossa
+- data: '2025-08-25'
+  tema: monetary_policy
+  fonte: 2026-08-28/news_05.md
+  riga: '| `2025-08-25` | pos | guidance_pivot, cb_independence | **Agosto 2025**: la questione dell''indipendenza
+    della Fed entra nel prezzo — l''analogo più stretto sul canale `cb_independence` |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: neg
+    perché: 'Trump annuncia la rimozione della governatrice Cook: attacco all''indipendenza, credibilità
+      più bassa → dollaro giù (verso coerente con GC=F pos già dichiarato). Criterio ex ante, nessun prezzo
+      consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2025-06-18'
+  tema: monetary_policy
+  fonte: 2026-08-20/news_02.md
+  riga: '| `2025-06-18` | neg | hawkish, cb_independence | Fed ferma nonostante la pressione politica
+    esplicita per tagliare: segnale di funzione di reazione e di indipendenza. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: pos
+    perché: 'Fed ferma nonostante la pressione esplicita per tagliare: segnale di indipendenza e di linea
+      restrittiva → dollaro su. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2022-12-20'
+  tema: monetary_policy
+  fonte: 2026-09-09/news_02.md
+  riga: '| `2022-12-20` | pos | boj_rate_hike, carry_trade_unwind, cb_independence | La Bank of Japan
+    allarga a sorpresa la banda del controllo della curva (YCC): l''ultima curva ancorata al mondo si
+    sgancia e il selloff diventa globale. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: escluso
+    perché: 'BoJ che allarga la banda YCC: indipendenza non c''entra, e il canale sul dollaro passa solo
+      dallo yen. Criterio ex ante, nessun prezzo consultato. Revisione Claude 2026-12-11.'
+  stato: promossa
+- data: '2011-02-09'
+  tema: monetary_policy
+  fonte: kb:Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su euro, spread
+    e titoli di Stato/Nomine nel comitato esecutivo BCE 2011-2026_ lettura falco_colomba e impatto su
+    euro, spread e titoli di Stato.md
+  riga: '- Su 16 episodi datati (32 coppie data-asset), solo 5 sono sorprese direzionali su `EURUSD=X`
+    e tutte hanno verso `neg`. Sono sorprese colomba o uscite di falchi: Weber 2011-02-09, Stark 2011-09-09,
+    Lagarde 2019-07-02, Schnabel 2026-09-24, de Cos/Brunnermeier 2026-11-17. Il campione non contiene
+    alc'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: DX-Y.NYB
+    verso: escluso
+    perché: 'Uscita di Weber dalla corsa alla BCE: evento BCE. Criterio ex ante, nessun prezzo consultato.
+      Revisione Claude 2026-12-11.'
+  stato: promossa
