@@ -230,6 +230,7 @@ regulatory:
     - MXN=X           # dazi/misure commerciali verso il Messico, USMCA (dal 2026-11-13)
     - XLV             # sanitario: drug pricing e regolazione farmaceutica
     - IGV             # software: antitrust e regolazione delle piattaforme
+    - CARB.L          # prezzo CO2 (ETS UE): riforme ETS/ETS2, CBAM (dal 2026-12-17)
     - REMX            # terre rare: controlli all'export come strumento regolatorio
     - DX-Y.NYB        # dollaro: canale aggregato delle misure commerciali
   notes: |
@@ -250,6 +251,7 @@ commodity_energy:
     - GC=F            # oro spesso correlato a regime inflation
   secondary:
     - EXH9.DE         # utility europee = proxy prezzo elettricità EU
+    - CARB.L          # prezzo CO2 (ETS UE), costo carbonio per utility e industria (dal 2026-12-17)
     - EXV7.DE         # chimica europea: energivora E dipendente dal Reno (dal 2026-08-18)
     - ^GSPC           # energy sector pesa nei principali indici
     - ^N225           # Giappone importatore netto, molto esposto a oil price

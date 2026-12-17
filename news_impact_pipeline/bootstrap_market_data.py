@@ -88,6 +88,12 @@ ASSETS = [
     {"ticker": "TTF=F",       "name": "Dutch TTF natural gas futures",       "asset_class": "commodity", "region": "eurozone", "currency": "EUR", "source": "yfinance", "description": "Gas naturale europeo (Dutch TTF) — benchmark del prezzo del gas in Europa; storia da 2017-10", "download": True},
     {"ticker": "EXH9.DE",     "name": "iShares STOXX Europe 600 Utilities",  "asset_class": "equity",    "region": "europe",   "currency": "EUR", "source": "yfinance", "description": "Settore utility europeo — proxy dell'elettricità EU (i prezzi power si trasmettono a margini/valutazioni utility)", "download": True},
 
+    # --- Carbonio UE (2026-12-17, lacuna `prezzo-carbonio-ue`: congelamento riforma ETS, 2026-12-13) ---
+    # Il future EUA non e' su yfinance: CARB.L (WisdomTree Carbon, ETC sui future carbonio) e' il
+    # proxy. Audit 2022-2026 (soglia 0,85): max 0,24 (FTSEMIB.MI), quindi non duplica nulla.
+    # KRBN (carbonio globale, max 0,26) scartato: mescola California e RGGI, non l'ETS europeo.
+    {"ticker": "CARB.L",      "name": "WisdomTree Carbon (ETC)",             "asset_class": "commodity", "region": "eurozone", "currency": "USD", "source": "yfinance", "description": "ETC sui future delle quote di carbonio: proxy del prezzo della CO2 (ETS UE); non e' il future EUA diretto", "download": True},
+
     # --- Cina (2026-07-13, canale valuta cinese assente — dazi/EM/commodity) ---
     {"ticker": "CNY=X",       "name": "USD/CNY (yuan onshore)",              "asset_class": "fx",        "region": "china",    "currency": "CNY", "source": "yfinance", "description": "Cambio dollaro/yuan onshore — termometro della guerra commerciale e del sentiment sulla Cina; gestito da PBOC ma segue trend/policy", "download": True},
 
