@@ -307,6 +307,7 @@ già pronto.
 - **HYG** — ETF su obbligazioni high yield USA; primo termometro dello stress sul credito.
 - **IDR=X** — cambio dollaro/rupia indonesiana.
 - **IEAG.AS** — ETF iShares Core Euro Aggregate Bond (prezzo); proxy duration eurozona.
+- **CARB.L** — ETC WisdomTree Carbon (Londra, in dollari): segue i future delle quote di carbonio; proxy del prezzo della CO₂ dell'ETS UE, non il future EUA diretto. ⚠ Titolo poco scambiato: prezzi affidabili dal 2021-10, prima radi e sporchi.
 - **IEF** — ETF iShares 7-10 Year Treasury Bond (prezzo); proxy duration USA.
 - **IGLT.L** — ETF quotato a Londra su Gilt UK. È un **prezzo**: scende quando i rendimenti salgono.
 - **IGV** — ETF sul software; proxy per single-name e per la rotazione interna al tema AI (letto insieme a SOXX).
