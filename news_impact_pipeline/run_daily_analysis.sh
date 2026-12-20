@@ -392,7 +392,7 @@ if (( SERVE_AGENTE )); then   # ⬇⬇ da qui a "fine del tratto con l'agente" �
 # ticker vuoto non vale 15 anni di download: lo segnala `update_market_data.py --check`.
 read -r DBCHECK DBMIN <<< "$("$PY" - <<'PY'
 import sqlite3, os
-p = os.path.expanduser('~/Claude/mercati_finanza/market_data/market_data.db')
+p = os.environ.get('NEWSIMPACT_DB') or os.path.expanduser('~/Claude/mercati_finanza/market_data/market_data.db')
 try:
     c = sqlite3.connect(p)
     t = c.execute("SELECT COUNT(DISTINCT ticker) FROM prices").fetchone()[0]
@@ -625,7 +625,13 @@ if [[ "$FASE" == "triage_completato" || "$FASE" == "schede_validate" ]]; then
   INCOMPLETA=1
   PARZIALI=("$DAILY/$TODAY"/news_*.md(N))
   PENDENTI=$(grep -c '⏳' "$INDEX" 2>/dev/null)
-  MSG="analisi $TODAY INCOMPLETA (exit $RC): ${#PARZIALI} schede prodotte, $PENDENTI notizie non triate. Rilancia: run_daily_analysis.sh $TODAY"
+  # Il motivo vero lo dà stato_giornata (prima nota della fase ferma): il solo conteggio
+  # dei ⏳ diceva "0 notizie non triate" quando mancava una RIGA intera (09/12, 13/12).
+  MOTIVO=$("$PY" "$PIPE/stato_giornata.py" --date "$TODAY" --json 2>/dev/null | "$PY" -c '
+import json, sys
+s = json.load(sys.stdin)
+print(next(("; ".join(f["note"]) for f in s["fasi"] if f["fase"] == s["fase"]), ""))' 2>/dev/null)
+  MSG="analisi $TODAY INCOMPLETA (exit $RC): ${#PARZIALI} schede prodotte, $PENDENTI notizie non triate${MOTIVO:+ ($MOTIVO)}. Rilancia: run_daily_analysis.sh $TODAY"
   # L'ora di reset la scrive Claude stesso nell'ultima riga utile del log
   # ("You've hit your session limit · resets 12:40pm (Europe/Rome)"): riportarla
   # evita il rilancio a vuoto prima che il limite si sia azzerato.
