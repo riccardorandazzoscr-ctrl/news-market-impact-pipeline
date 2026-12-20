@@ -1,0 +1,200 @@
+research: lacuna versi-interventi-yen-2026 (monetary_policy, fx_intervention, rif JPY=X; sotto-tema locale)
+voci:
+- data: '2026-08-20'
+  tema: monetary_policy
+  fonte: 2026-10-16/news_03.md
+  riga: '**Motivazione classificazione**: è una scelta di politica del cambio della banca centrale (monetary_policy,
+    sotto-tema `cny`); "dovish" nel senso di tolleranza per una valuta più debole. Confidence **bassa**:
+    lo scarto (273 pip) è metà di quello del 2026-08-20 (598 pip) e secondo la research il fixi'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2026-02-27'
+  tema: monetary_policy
+  fonte: 2026-10-16/news_03.md
+  riga: '- Caratterizzazione: lo yuan è forte (USD/CNY a 6,72, contro 7,3 di inizio 2025) e la PBOC lo
+    **frena** invece di difenderlo: fixing più deboli del consenso da novembre 2025, azzeramento della
+    riserva di rischio sui forward il 2026-02-27. La research indica come analoghi usabili le fasi di
+    apprezzam'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2026-01-15'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '**Canale E: intervento valutario o verbale della Bank of Korea.** Catena: `dichiarazione/riunione
+    straordinaria BOK o vendita di dollari con il MOEF → offerta di dollari e aspettative sul livello
+    tollerato → KRW=X → EWY (traduzione valutaria)`. Va separato dalla decisione ordinaria perché avviene
+    fu'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2025-12-23'
+  tema: monetary_policy
+  fonte: kb:Reserve Bank of Australia e Bank of Korea; regime ed episodi storici (1999–presente)/Reserve
+    Bank of Australia e Bank of Korea- regime ed episodi storici (1999–presente).md
+  riga: '| 2025-12-23 | Un membro del board della Bank of Korea (Chang Yong-sung) avverte sulla volatilità
+    del won mentre la valuta tocca 1.483,5, minimo da aprile (Rapporto di stabilità finanziaria BOK)\[32\]
+    | fx_intervention (verbale) | KRW=X: neg | KRW=X | Jawboning verbale con il rapporto semestrale; ne'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2024-12-04'
+  tema: monetary_policy
+  fonte: kb:Sostegno pubblico alle borse di Cina, Corea del Sud e Taiwan_ squadre nazionali, fondi di
+    stabilizzazione e divieti di vendita allo scoperto (2011-2026)/Sostegno pubblico alle borse di Cina,
+    Corea del Sud e Taiwan_ squadre nazionali, fondi di stabilizzazione e divieti di vendita allo scoperto
+    (2011-2026).md
+  riga: '**(e) Valuta: canale direzionale sul cambio, redistributivo fra azioni e cambio solo se la misura
+    include un intervento sul cambio.** La catena è `sostegno che ferma la fuga dei capitali → minori
+    vendite di valuta locale → won o yuan più forte → KRW=X e CNY=X giù`. Fra i rami redistributivi, un
+    tagl'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2022-07-06'
+  tema: monetary_policy
+  fonte: 2026-10-12/news_03.md
+  riga: '| `2022-07-06` | neg | capital_controls, fx_intervention | RBI liberalizza gli afflussi: limiti
+    agli investimenti esteri nel debito, tassi sui depositi dei non residenti, prestiti esteri delle imprese
+    → più dollari in entrata, INR=X giù (comunicato RBI «Liberalisation of Forex Flows» 6/7/2022) |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2021-12-09'
+  tema: monetary_policy
+  fonte: 2026-10-16/news_03.md
+  riga: '| `2021-12-09` | pos | cny, pboc, fx_intervention | secondo rialzo della riserva in valuta (7%→9%):
+    freno all''apprezzamento, CNH ai minimi del mese |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2021-05-31'
+  tema: monetary_policy
+  fonte: 2026-10-16/news_03.md
+  riga: '| `2021-05-31` | pos | cny, pboc, fx_intervention | primo rialzo in 14 anni della riserva obbligatoria
+    in valuta (5%→7%): meno dollari liquidi onshore → freno all''apprezzamento |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2020-10-12'
+  tema: monetary_policy
+  fonte: 2026-10-16/news_03.md
+  riga: '| `2020-10-12` | pos | cny, pboc, fx_intervention | azzeramento della riserva di rischio sui
+    forward (20%→0%) con yuan al massimo da 2 anni: freno all''apprezzamento → yuan più debole |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2018-09-14'
+  tema: monetary_policy
+  fonte: 2026-10-12/news_03.md
+  riga: '| `2018-09-14` | neg | capital_controls, fx_intervention | Il governo annuncia (venerdì sera)
+    cinque misure contro il deficit esterno: allentamento dei limiti sui prestiti esteri e sui bond in
+    rupie, stretta su importazioni non essenziali → INR=X giù (comunicato del Ministero delle Finanze
+    14/9/2018'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2016-01-07'
+  tema: monetary_policy
+  fonte: 2026-08-26/news_06.md
+  riga: '| `2016-01-07` | neg | pboc, cny, fx_intervention | Fixing marcatamente più debole in piena fuga
+    di capitali: il mercato azionario cinese attiva il *circuit breaker* e la seduta chiude in anticipo.
+    Prototipo del fixing debole letto come **stress**. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2015-08-11'
+  tema: monetary_policy
+  fonte: 2026-08-26/news_06.md
+  riga: '| `2015-08-11` | neg | pboc, cny, fx_intervention | Riforma del meccanismo di fixing con svalutazione
+    di circa il 2%: l''episodio fondativo del canale, seguito da tre giorni di deprezzamento guidato e
+    da un forte risk-off globale. |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2013-09-04'
+  tema: monetary_policy
+  fonte: 2026-10-12/news_03.md
+  riga: '| `2013-09-04` | neg | fx_intervention, capital_controls | Primo giorno di Rajan governatore:
+    finestra di swap agevolata sui depositi in valuta dei non residenti (FCNR-B) per attirare dollari
+    → INR=X giù (discorso e comunicato RBI 4/9/2013) |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2013-08-28'
+  tema: monetary_policy
+  fonte: 2026-10-12/news_03.md
+  riga: '| `2013-08-28` | neg | fx_intervention, capital_controls | RBI apre uno sportello speciale di
+    dollari per le compagnie petrolifere statali, togliendo la loro domanda dal mercato: **lo stesso strumento
+    annunciato oggi** → INR=X giù (comunicato RBI 28/8/2013) |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2013-08-14'
+  tema: monetary_policy
+  fonte: 2026-10-12/news_03.md
+  riga: '| `2013-08-14` | neg | capital_controls, fx_intervention | RBI riduce i limiti agli investimenti
+    diretti all''estero e alle rimesse dei residenti (LRS da 200 mila a 75 mila $) → meno deflussi, INR=X
+    giù (comunicato RBI 14/8/2013) |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere
+- data: '2013-07-15'
+  tema: monetary_policy
+  fonte: 2026-10-12/news_03.md
+  riga: '| `2013-07-15` | neg | fx_intervention, capital_controls | RBI alza il tasso marginale (MSF)
+    al 10,25% e limita la liquidità alle banche per rendere costoso finanziarsi in rupie per comprare
+    dollari → difesa del cambio, INR=X giù (comunicato RBI 15/7/2013) |'
+  evento: ''
+  meccanismo: []
+  dichiarazioni:
+  - asset: JPY=X
+    domanda: Pressione ATTESA all'epoca su questo asset? pos/neg/neutral/escluso + perché; niente prezzi.
+  stato: da_rivedere

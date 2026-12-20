@@ -133,6 +133,18 @@ def refresh_daily_spread(dry_run: bool = False, keep_monthly_before: str | None 
     try:
         create_database(conn)
         cutoff = keep_monthly_before
+        # Guardia (audit 2026-12-20): la sostituzione completa cancella TUTTA la
+        # serie, che oggi mescola storico dal 1991, righe manuali e CSV importati a
+        # mano. Se Stooq restituisce uno storico che parte piu' tardi di quello in
+        # DB, la parte piu' vecchia andrebbe persa: ci si ferma, come la guardia
+        # sulle righe. Per tenerla c'e' --keep-monthly-before.
+        prima_in_db = conn.execute("SELECT MIN(date) FROM prices WHERE ticker = ?",
+                                   (TICKER_SPREAD,)).fetchone()[0]
+        if not cutoff and prima_in_db and df.index.min() > pd.Timestamp(prima_in_db):
+            raise SystemExit(
+                f"\n⛔ Guardia: Stooq parte dal {df.index.min().date()}, il DB dal "
+                f"{prima_in_db}. Non sovrascrivo: si perderebbe lo storico precedente. "
+                "Usa --keep-monthly-before per tenerlo.")
         if cutoff:
             conn.execute("DELETE FROM prices WHERE ticker = ? AND date >= ?",
                          (TICKER_SPREAD, cutoff))

@@ -362,12 +362,14 @@ def create_database(conn):
     conn.commit()
 
 
-def populate_assets(conn):
-    """Riempie la tabella anagrafica con tutti gli asset dell'universo."""
+def populate_assets(conn, assets=None):
+    """Riempie la tabella anagrafica con tutti gli asset dell'universo.
+
+    `assets` serve a update_market_data, che passa la sua lista (nei test e' finta)."""
     rows = [
         (a["ticker"], a["name"], a["asset_class"], a["region"],
          a["currency"], a["source"], a["description"])
-        for a in ASSETS
+        for a in (ASSETS if assets is None else assets)
     ]
     # INSERT OR REPLACE = se il ticker esiste gia', lo sovrascrive (idempotente).
     conn.executemany(
@@ -387,12 +389,14 @@ def _to_int(value):
     return None if pd.isna(value) else int(value)
 
 
-def download_one(ticker):
-    """Scarica i prezzi di UN ticker da yfinance e restituisce una tabella."""
+def download_one(ticker, start=START_DATE, end=END_DATE):
+    """Scarica i prezzi di UN ticker da yfinance e restituisce una tabella.
+
+    `end` e' escluso, come in yfinance. update_market_data passa la sua finestra."""
     df = yf.download(
         ticker,
-        start=START_DATE,
-        end=END_DATE,
+        start=start,
+        end=end,
         auto_adjust=False,   # vogliamo sia "Close" sia "Adj Close"
         progress=False,
         threads=False,
@@ -404,7 +408,7 @@ def download_one(ticker):
     return df
 
 
-def store_prices(conn, ticker, df, source="yfinance", oggi=None):
+def store_prices(conn, ticker, df, source="yfinance", oggi=None, salta_weekend=False):
     """Salva nel database i prezzi di un ticker. Restituisce il n. di righe scritte.
 
     Due regole proteggono lo storico ora che l'update riscarica una finestra
@@ -415,12 +419,20 @@ def store_prices(conn, ticker, df, source="yfinance", oggi=None):
        cancellerebbe il valore buono gia' in database (INSERT OR REPLACE).
     2. la barra della giornata corrente nasce 'provisional'. L'update del giorno
        dopo la riscarica dentro la finestra e la promuove a 'final'.
+    3. con `salta_weekend` una barra di sabato o domenica NON viene scritta. Yahoo
+       restituisce una barra "di oggi" anche a mercati dei cambi chiusi, se l'update
+       gira nel fine settimana: era una seduta in piu' che sfalsava T+1...T+10, e
+       non venendo mai ripubblicata restava 'provisional' per sempre, tenendo
+       aperta la finestra di riparazione (audit 2026-12-20: 492 righe). Lo storico
+       da Yahoo non ha nessuna seduta vera nel weekend tranne le cripto.
     """
     oggi = oggi or date.today().isoformat()
     fetched_at = datetime.now().isoformat(timespec="seconds")
     rows, senza_prezzo = [], 0
     for timestamp, row in df.iterrows():
         giorno = timestamp.strftime("%Y-%m-%d")
+        if salta_weekend and timestamp.weekday() >= 5:
+            continue
         close = _to_float(row.get("Close"))
         adj_close = _to_float(row.get("Adj Close"))
         if close is None and adj_close is None:
@@ -469,7 +481,8 @@ def main():
                     print(f"  [VUOTO]  {ticker:<12} {a['name']}: nessun dato restituito")
                     falliti.append(ticker)
                     continue
-                n = store_prices(conn, ticker, df)
+                n = store_prices(conn, ticker, df,
+                                 salta_weekend=a["asset_class"] != "crypto")
                 righe_totali += n
                 primo = df.index.min().strftime("%Y-%m-%d")
                 ultimo = df.index.max().strftime("%Y-%m-%d")

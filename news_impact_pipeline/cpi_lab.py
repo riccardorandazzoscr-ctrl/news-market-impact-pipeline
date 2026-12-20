@@ -711,7 +711,7 @@ def reversal_test(protocol, release_times, cal, conn):
 def _read_episodes(path):
     if not path.exists():
         return []
-    payload = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    payload = yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader) or {}  # loader in C: 6,9 s → 1,2 s
     if not isinstance(payload, dict) or not isinstance(payload.get("episodes", []), list):
         raise ValueError("libreria analoghi YAML non ha una lista episodes")
     return payload.get("episodes", [])

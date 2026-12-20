@@ -22,8 +22,7 @@ import sqlite3
 import sys
 import time
 
-import pandas as pd
-import yfinance as yf
+import yfinance as yf  # il download vero e' download_one; i test fingono yf.download da qui
 
 # Riusiamo le definizioni gia' scritte nel bootstrap, per non duplicarle:
 # la lista degli asset, il percorso del database e le funzioni di supporto.
@@ -31,7 +30,8 @@ from diagnosi_serie import (LOOKBACK_DEFAULT, PONTE_MASSIMO, Problema,  # noqa: 
                             salto_normale,
                             diagnostica, stampa_diagnosi)
 from bootstrap_market_data import (ASSETS, DB_PATH, START_DATE,
-                                   create_database, store_prices)
+                                   create_database, download_one,
+                                   populate_assets, store_prices)
 
 
 # Quanti giorni di calendario riscaricare PRIMA dell'ultima data gia' in DB.
@@ -125,14 +125,7 @@ def main():
         # un asset in bootstrap (ASSETS) e si lancia solo questo update, il registro
         # resterebbe stale (i prezzi entrano ma l'anagrafica no) → build_catalog e i
         # validatori lo vedrebbero "non in DB". Upsert idempotente, niente prezzi.
-        conn.executemany(
-            "INSERT OR REPLACE INTO assets "
-            "(ticker,name,asset_class,region,currency,source,description) "
-            "VALUES (?,?,?,?,?,?,?)",
-            [(a["ticker"], a["name"], a["asset_class"], a["region"],
-              a["currency"], a["source"], a["description"]) for a in ASSETS]
-        )
-        conn.commit()
+        populate_assets(conn, ASSETS)
 
         oggi = date.today()
         # Passata profonda: a mano con --deep, o da sola il sabato. Riscarica
@@ -153,23 +146,17 @@ def main():
 
             tentativi += 1
             try:
-                df = yf.download(
-                    ticker,
-                    start=start,
-                    end=(oggi + timedelta(days=1)).isoformat(),  # +1 = include oggi
-                    auto_adjust=False,
-                    progress=False,
-                    threads=False,
-                )
-                if isinstance(df.columns, pd.MultiIndex):
-                    df.columns = df.columns.get_level_values(0)
+                df = download_one(ticker, start=start,
+                                  end=(oggi + timedelta(days=1)).isoformat())  # +1 = include oggi
                 if df.empty:
                     print(f"  [=] {ticker:<12} la fonte non restituisce nulla da "
                           f"{start} (ultimo in DB: {last})")
                     continue
                 # store_prices riscrive le righe della finestra: scarta le barre
-                # senza prezzo e marca provvisoria quella di oggi.
-                n = store_prices(conn, ticker, df, oggi=oggi.isoformat())
+                # senza prezzo e quelle del weekend (cripto escluse), e marca
+                # provvisoria quella di oggi.
+                n = store_prices(conn, ticker, df, oggi=oggi.isoformat(),
+                                 salta_weekend=a["asset_class"] != "crypto")
                 righe_totali += n
                 ultimo_nuovo = df.index.max().strftime("%Y-%m-%d")
                 print(f"  [+] {ticker:<12} {n} righe riscritte da {start} "

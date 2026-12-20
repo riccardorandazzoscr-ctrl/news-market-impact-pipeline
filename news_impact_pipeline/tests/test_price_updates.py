@@ -169,6 +169,60 @@ class Diagnosi(unittest.TestCase):
                       "\n".join(pr.testo for pr in umd.diagnostica(self.conn, OGGI)))
 
 
+class BarreDelWeekend(unittest.TestCase):
+    """Yahoo da' una barra "di oggi" anche a cambi chiusi: nel weekend non si scrive."""
+
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        create_database(self.conn)
+
+    def date(self, ticker):
+        return [r[0] for r in self.conn.execute(
+            "SELECT date FROM prices WHERE ticker = ? ORDER BY date", (ticker,))]
+
+    def test_sabato_e_domenica_saltati_se_richiesto(self):
+        df = barre([("2026-11-27", 1.42, 1.42), ("2026-11-28", 1.43, 1.43),
+                    ("2026-11-29", 1.43, 1.43), ("2026-11-30", 1.44, 1.44)])
+        scritte = store_prices(self.conn, "CAD=X", df, oggi="2026-12-01",
+                               salta_weekend=True)
+        self.assertEqual(scritte, 2)
+        self.assertEqual(self.date("CAD=X"), ["2026-11-27", "2026-11-30"])
+
+    def test_cripto_tiene_il_weekend(self):
+        df = barre([("2026-11-28", 90.0, 90.0), ("2026-11-29", 91.0, 91.0)])
+        store_prices(self.conn, "BTC-USD", df, oggi="2026-12-01")
+        self.assertEqual(self.date("BTC-USD"), ["2026-11-28", "2026-11-29"])
+
+
+class GuardiaSpread(unittest.TestCase):
+    """Una sostituzione completa non cancella lo storico piu' vecchio di Stooq."""
+
+    def test_storico_stooq_piu_corto_non_sovrascrive(self):
+        import tempfile
+        from unittest.mock import patch
+        import fetch_daily_spread as fds
+        with tempfile.TemporaryDirectory() as tmp:
+            db = Path(tmp) / "test.db"
+            conn = sqlite3.connect(db)
+            create_database(conn)
+            conn.execute("INSERT INTO prices(ticker, date, close, adj_close) "
+                         "VALUES('BTP_BUND_SPREAD', '1991-11-01', 300, 300)")
+            conn.commit()
+            conn.close()
+            idx = pd.bdate_range("2015-01-01", periods=300)
+            df = pd.DataFrame({"it": 2.0, "de": 1.0, "spread": 100.0}, index=idx)
+            with patch.object(fds, "DB_PATH", db), \
+                 patch.object(fds, "load_api_key", return_value="x"), \
+                 patch.object(fds, "build_spread", return_value=df):
+                with self.assertRaises(SystemExit):
+                    fds.refresh_daily_spread()
+                conta = lambda: sqlite3.connect(db).execute(
+                    "SELECT COUNT(*) FROM prices").fetchone()[0]
+                self.assertEqual(conta(), 1)
+                fds.refresh_daily_spread(keep_monthly_before="2015-01-01")
+                self.assertEqual(conta(), 301)
+
+
 class CicloCompleto(unittest.TestCase):
     """Il giro vero (finestra -> download -> scrittura), con yfinance finto."""
 
@@ -180,7 +234,12 @@ class CicloCompleto(unittest.TestCase):
             conn = sqlite3.connect(db)
             create_database(conn)
             # ieri: barra presa a mercato aperto, prezzo provvisorio
-            ieri = (date.today() - timedelta(days=1)).isoformat()
+            # l'ultimo giorno feriale prima di oggi: una barra di sabato o
+            # domenica su un'azione non viene scritta (audit 2026-12-20)
+            ieri = date.today() - timedelta(days=1)
+            while ieri.weekday() >= 5:
+                ieri -= timedelta(days=1)
+            ieri = ieri.isoformat()
             store_prices(conn, "FINTO", barre([(ieri, 100.0, 100.0)]), oggi=ieri)
             conn.close()
 

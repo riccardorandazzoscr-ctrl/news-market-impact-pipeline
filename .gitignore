@@ -81,3 +81,6 @@ knowledge_base/_prompts/*
 # Ricevute CPI congelate: dati locali, mai aggiunti al repository.
 /experiments/cpi_lab/runs/*
 !/experiments/cpi_lab/runs/.gitkeep
+
+# Copia JSON di knowledge_base/_episodes.yaml per letture veloci (analogues._load): si rifà da sola
+knowledge_base/_episodes.cache.json

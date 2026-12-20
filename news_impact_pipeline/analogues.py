@@ -18,6 +18,7 @@ Sottocomandi:
 """
 
 import argparse
+import json
 import sys
 import os
 import re
@@ -705,9 +706,28 @@ def cmd_build():
 def _load() -> list[dict]:
     if not LIB_PATH.exists():
         raise SystemExit("Libreria assente: lancia prima `analogues.py build`.")
-    # Loader in C: con gli eventi il file è quasi raddoppiato, e `find` si lancia
-    # decine di volte a run (1,66 s → 0,28 s, misurato il 2026-09-23).
-    eps = yaml.load(LIB_PATH.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader)["episodes"]
+    # Copia JSON accanto allo YAML (audit 2026-12-20): con 6,8 MB anche il loader in
+    # C impiega 1,15 s, il JSON dello stesso contenuto 0,03 s, e `find` si lancia
+    # decine di volte a run. Lo YAML resta la fonte: la copia vale solo se porta
+    # la sua firma (mtime e dimensione), quindi un build o un git pull la scartano
+    # e la prima lettura dopo la rifà. Contiene solo testo, numeri e vero/falso:
+    # il JSON li rende identici.
+    st = LIB_PATH.stat()
+    firma = [st.st_mtime_ns, st.st_size]
+    cache = LIB_PATH.with_name(LIB_PATH.stem + ".cache.json")
+    try:
+        dati = json.loads(cache.read_text(encoding="utf-8"))
+        eps = dati["episodes"] if dati.get("firma") == firma else None
+    except (OSError, ValueError, KeyError, AttributeError):
+        eps = None
+    if eps is None:
+        eps = yaml.load(LIB_PATH.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader)["episodes"]
+        try:
+            tmp = cache.with_name(cache.name + ".tmp")
+            tmp.write_text(json.dumps({"firma": firma, "episodes": eps}), encoding="utf-8")
+            os.replace(tmp, cache)
+        except OSError:
+            pass   # cartella in sola lettura: si rilegge lo YAML la prossima volta
     # Una libreria di prima del Run 6 non ha eventi: il filtro date-locale non
     # troverebbe nulla e degraderebbe in silenzio al pool del tema.
     if eps and "events" not in eps[0]:
