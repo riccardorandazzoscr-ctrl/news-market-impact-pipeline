@@ -9,7 +9,7 @@
 set -u
 export PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 
-MODEL="claude-opus-5-5"
+MODEL="claude-opus-5-6"
 PROJECT="$HOME/Claude"
 NEWSDIR="$PROJECT/mercati_finanza"
 PIPE="$NEWSDIR/news_impact_pipeline"
@@ -18,6 +18,7 @@ WP="$PIPE/weekly_preview.py"
 LOGDIR="$PIPE/logs"
 CLAUDE="/opt/homebrew/bin/claude"
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
+export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
 mkdir -p "$LOGDIR"
 
 MONDAY=$("$PY" "$WP" target-week) || exit 1

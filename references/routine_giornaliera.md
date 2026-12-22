@@ -11,16 +11,16 @@ dell'abbonamento Claude, la stessa della CLI interattiva.
 
 | Fase | Orario Europe/Rome | Job launchd | Script | Modello |
 |---|---|---|---|---|
-| Morning briefing | 07:40 ogni giorno | `…newsimpact.brief` | `run_morning_brief.sh` | Opus 5.5, effort medium (ricerca web) |
+| Morning briefing | 07:40 ogni giorno | `…newsimpact.brief` | `run_morning_brief.sh` | Opus 5.6, effort medium (ricerca web) |
 | Prezzi | 08:00 ogni giorno | `…newsimpact.marketdata-update` | `update_market_data.py` | Nessuno: Python deterministico |
-| Analisi | 08:15, ritentativi 09:15 e 10:15 | `…newsimpact.daily` | `run_daily_analysis.sh` | Opus 5.5, effort high |
-| Indicizzazione KB | a ogni modifica di `knowledge_base/` | `…newsimpact.indexkb` | `index_studies.sh` | Opus 5.5 |
-| Rianalisi dopo una research | subito dopo l'indicizzazione di uno studio nuovo, se la giornata è già consegnata | `…newsimpact.indexkb` | `run_rianalisi_kb.sh` | Opus 5.5, effort high |
-| Rianalisi dopo una revisione dei versi | subito dopo `recupero.py promuovi`, se la giornata è già consegnata | nessuno: la lancia `recupero.py` | `run_rianalisi_kb.sh --versi` | Opus 5.5, effort high |
+| Analisi | 08:15, ritentativi 09:15 e 10:15 | `…newsimpact.daily` | `run_daily_analysis.sh` | Opus 5.6, effort high |
+| Indicizzazione KB | a ogni modifica di `knowledge_base/` | `…newsimpact.indexkb` | `index_studies.sh` | Opus 5.6 |
+| Rianalisi dopo una research | subito dopo l'indicizzazione di uno studio nuovo, se la giornata è già consegnata | `…newsimpact.indexkb` | `run_rianalisi_kb.sh` | Opus 5.6, effort high |
+| Rianalisi dopo una revisione dei versi | subito dopo `recupero.py promuovi`, se la giornata è già consegnata | nessuno: la lancia `recupero.py` | `run_rianalisi_kb.sh --versi` | Opus 5.6, effort high |
 | Scorecard | Lunedì 09:00 | `…newsimpact.scorecard` | `run_scorecard.sh` | Nessuno: Python deterministico |
-| Strategia mensile | Giorno 1, 09:30 | `…newsimpact.monthly` | `run_monthly_report.sh` | Opus 5.5 |
+| Strategia mensile | Giorno 1, 09:30 | `…newsimpact.monthly` | `run_monthly_report.sh` | Opus 5.6 |
 | Laboratorio CPI | ogni ora e all'accensione, dopo aver atteso la rete (agisce solo se manca un rilascio) | `…newsimpact.cpilab` | `cpi_lab_auto.py run` | Nessuno: Python deterministico |
-| Anteprima settimanale | domenica dalle 18:00 (ripresa lunedì e martedì a Mac spento); gira ogni ora e all'accensione, a vuoto fuori finestra | `…newsimpact.weeklypreview` | `run_weekly_preview.sh` | Opus 5.5, solo per commento e bozze LinkedIn |
+| Anteprima settimanale | domenica dalle 18:00 (ripresa lunedì e martedì a Mac spento); gira ogni ora e all'accensione, a vuoto fuori finestra | `…newsimpact.weeklypreview` | `run_weekly_preview.sh` | Opus 5.6, solo per commento e bozze LinkedIn |
 
 **La catena (dal 2026-10-15).** Appena il brief ha scritto `DONE`, `run_morning_brief.sh` prosegue
 da solo: `attendi_rete.sh` (aspetta che l'API risponda, tetto 900 s), poi `update_market_data.py`, poi

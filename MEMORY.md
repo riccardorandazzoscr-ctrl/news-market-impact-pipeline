@@ -9,7 +9,7 @@ Stato per filone, max 10 righe a filone, file sotto le 100 righe. Ciò che resta
 
 - **Stato** — tutte le fasi implementate: market data, knowledge base, classificazione dell'agente,
   event study "Opzione B", analisi giornaliera, report mensile, scorecard. Dal 15/09/2026 l'orchestrazione
-  è su Claude Code: job launchd (elenco in `CLAUDE.md`), quelli con modello lanciano `claude -p` su Opus 5.5.
+  è su Claude Code: job launchd (elenco in `CLAUDE.md`), quelli con modello lanciano `claude -p` su Opus 5.6.
   ⚠ Non descrivere fasi come "da fare". Niente API key Anthropic.
 - **Deciso (15/09)** — catena giornaliera a **sei fasi verificabili** (`stato_giornata.py`): il ritentativo
   riparte dalla prima incompleta e non richiama l'agente se mancano solo render o consegna. La verità è il
@@ -17,7 +17,7 @@ Stato per filone, max 10 righe a filone, file sotto le 100 righe. Ciò che resta
 - **Deciso (15/10)** — il Mac non ha la rete alle 08:15: a `DONE` il brief lancia `attendi_rete.sh` →
   `update_market_data.py` → `run_daily_analysis.sh`; i job di calendario restano rete di sicurezza.
 - **Deciso (16-17/10)** — briefing: prompt v3.2 solo web (Bigdata tolto: 196 crediti a run), fonti a livelli,
-  90-150 parole a notizia. Job su Opus 5.5, analisi su effort high dal 17/10.
+  90-150 parole a notizia. Job su Opus 5.6 (dal 22/12, prima 5.5), analisi su effort high dal 17/10.
 - **Da verificare** — catena in `logs/brief-*.log` (righe `CATENA:`); riuso schede su un ritentativo vero;
   costo su altri giorni (16/09: $3,10 per 20 notizie/2 schede). Vedi `references/routine_giornaliera.md`.
 

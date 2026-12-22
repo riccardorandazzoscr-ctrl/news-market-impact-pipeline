@@ -16,7 +16,7 @@ set -u
 export PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 
 # --- Configurazione --------------------------------------------------------
-MODEL="claude-opus-5-5"   # analisi giornaliera: qualità elevata su molte schede
+MODEL="claude-opus-5-6"   # analisi giornaliera: qualità elevata su molte schede
 # High dal 2026-10-16 (richiesta del maintainer; prima il default dei run headless, medium):
 # più ragionamento su classificazione e lettura delle schede. Costo e durata in logs/usage.csv.
 EFFORT="high"
@@ -55,6 +55,7 @@ LOGDIR="$PIPE/logs"
 # tests/ deve poter mettere al suo posto un finto `claude`. launchd non la imposta.
 CLAUDE=${CLAUDE:-/opt/homebrew/bin/claude}
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
+export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
 
 mkdir -p "$LOGDIR"
 # Data del run: di default oggi. Si può passare una data ISO come primo argomento

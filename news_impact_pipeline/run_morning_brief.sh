@@ -19,7 +19,7 @@ set -u
 export PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 
 # --- Configurazione --------------------------------------------------------
-MODEL="claude-opus-5-5"   # ricerca web + sintesi: stesso modello del run giornaliero
+MODEL="claude-opus-5-6"   # ricerca web + sintesi: stesso modello del run giornaliero
 # Esplicito dal 2026-10-16: era già il default dei run headless, ma un default
 # può cambiare senza avviso e il costo del brief cambierebbe con lui.
 EFFORT="medium"
@@ -43,6 +43,7 @@ PROMPT_FILE="$PIPE/news_research_prompt.md"
 # launchd non la imposta.
 CLAUDE=${CLAUDE:-/opt/homebrew/bin/claude}
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
+export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
 
 mkdir -p "$LOGDIR" "$BRIEF_DIR"
 # Come run_daily_analysis.sh: si può passare una data ISO per rigenerare a mano

@@ -18,7 +18,7 @@ set -u
 export PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 
 # --- Configurazione --------------------------------------------------------
-MODEL="claude-opus-5-5"   # stesso modello del run giornaliero
+MODEL="claude-opus-5-6"   # stesso modello del run giornaliero
 PROJECT="$HOME/Claude"
 NEWSDIR="$PROJECT/mercati_finanza"
 PIPE="$NEWSDIR/news_impact_pipeline"
@@ -27,6 +27,7 @@ KB="$NEWSDIR/knowledge_base"
 LOGDIR="$PIPE/logs"
 CLAUDE="/opt/homebrew/bin/claude"
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
+export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
 
 mkdir -p "$LOGDIR"
 LOG="$LOGDIR/index_studies.log"

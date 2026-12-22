@@ -1,4 +1,4 @@
-generated_at: '2026-12-20T07:52:53'
+generated_at: '2026-12-22T08:00:11'
 num_episodes: 2083
 episodes:
 - date: '1984-01-01'
@@ -3941,6 +3941,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -3993,7 +3994,7 @@ episodes:
   - shipping_chokepoint
   - supply_disruption
   - upstream_export_strike
-  n_sources: 71
+  n_sources: 72
   events:
   - event_id: 2019-05-13:commodity_energy:-
     geo: ''
@@ -4080,6 +4081,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -4518,6 +4520,15 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-21/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -4554,6 +4565,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
   direction_review_excluded:
     CRACK_321: 'Droni su due stazioni di pompaggio dell''oleodotto Est-Ovest, linea
       ferma: trasporto di greggio, nessuna raffinazione colpita. Colpo a impianti
@@ -4580,7 +4592,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2019-05-14:commodity_energy:-
     geo: ''
@@ -4602,6 +4614,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -4679,6 +4692,14 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-21/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
 - date: '2019-06-13'
   theme: commodity_energy
   direction: mixed
@@ -4742,6 +4763,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -4813,7 +4835,7 @@ episodes:
   - military_escalation
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 71
+  n_sources: 72
   events:
   - event_id: 2019-06-13:commodity_energy:-
     geo: ''
@@ -4897,6 +4919,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -5346,6 +5369,15 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-21/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
         effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
         e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto
@@ -5437,6 +5469,7 @@ episodes:
     - card:2026-12-04/news_01.md
     - card:2026-12-06/news_01.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5464,7 +5497,7 @@ episodes:
   - hormuz
   - iran
   - military_escalation
-  n_sources: 27
+  n_sources: 28
   events:
   - event_id: 2019-06-20:commodity_energy:-
     geo: ''
@@ -5502,6 +5535,7 @@ episodes:
     - card:2026-12-04/news_01.md
     - card:2026-12-06/news_01.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -5694,6 +5728,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-14/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-22/news_02.md
       subthemes_local:
       - iran
       - military_escalation
@@ -6300,6 +6341,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6328,7 +6370,7 @@ episodes:
   - iran
   - military_escalation
   - shipping_chokepoint
-  n_sources: 24
+  n_sources: 25
   events:
   - event_id: 2019-07-22:commodity_energy:-
     geo: ''
@@ -6364,6 +6406,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6556,6 +6599,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -7062,6 +7114,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -7176,7 +7229,7 @@ episodes:
   - refinery_products
   - supply_disruption
   - upstream_export_strike
-  n_sources: 52
+  n_sources: 53
   events:
   - event_id: 2019-09-16:commodity_energy:-
     geo: ''
@@ -7256,6 +7309,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -7518,6 +7572,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -8057,6 +8119,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -8117,7 +8180,7 @@ episodes:
   - iran
   - military_escalation
   - supply_disruption
-  n_sources: 54
+  n_sources: 55
   events:
   - event_id: 2020-01-03:commodity_energy:-
     geo: ''
@@ -8184,6 +8247,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -8462,6 +8526,13 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-12-14/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-22/news_02.md
       subthemes_local:
       - iran
       - military_escalation
@@ -9788,6 +9859,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -9831,7 +9903,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 11
+  n_sources: 12
   events:
   - event_id: 2021-03-08:commodity_energy:-
     geo: ''
@@ -9855,6 +9927,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -9931,6 +10004,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -10231,6 +10312,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -10277,7 +10359,7 @@ episodes:
   - infrastructure_attack
   - military_escalation
   - refinery_products
-  n_sources: 11
+  n_sources: 12
   events:
   - event_id: 2022-01-18:commodity_energy:-
     geo: ''
@@ -10303,6 +10385,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -10379,6 +10462,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -10837,6 +10928,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     CRACK_321:
     - card:2026-11-13/news_01.md
   directions_local:
@@ -10857,7 +10949,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - oil_supply_shock
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2022-03-21:commodity_energy:-
     geo: ''
@@ -10881,6 +10973,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -10963,6 +11056,14 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-21/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - oil_supply_shock
+      directions_by_reference:
+        BZ=F:
+        - pos
 - date: '2022-03-25'
   theme: commodity_energy
   direction: mixed
@@ -10990,6 +11091,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -11033,7 +11135,7 @@ episodes:
   - military_escalation
   - priced_conflict
   - refinery_products
-  n_sources: 11
+  n_sources: 12
   events:
   - event_id: 2022-03-25:commodity_energy:-
     geo: ''
@@ -11060,6 +11162,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -11136,6 +11239,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -15257,6 +15368,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
   directions_local:
   - pos
   declared: true
@@ -15273,7 +15385,7 @@ episodes:
   subthemes_local:
   - iran
   - military_escalation
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2024-04-01:commodity_energy:-
     geo: ''
@@ -15299,6 +15411,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     evidence:
     - source: card:2026-09-25/news_02.md
       subthemes_local:
@@ -15395,6 +15508,13 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-12-14/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-22/news_02.md
       subthemes_local:
       - iran
       - military_escalation
@@ -17288,6 +17408,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -17346,7 +17467,7 @@ episodes:
   subthemes_local:
   - iran
   - military_escalation
-  n_sources: 40
+  n_sources: 41
   events:
   - event_id: 2024-10-01:commodity_energy:-
     geo: ''
@@ -17396,6 +17517,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -17567,6 +17689,13 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-12-14/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-22/news_02.md
       subthemes_local:
       - iran
       - military_escalation
@@ -35187,6 +35316,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35218,7 +35348,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 27
+  n_sources: 28
   events:
   - event_id: 2026-06-29:commodity_energy:-
     geo: ''
@@ -35259,6 +35389,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35480,6 +35611,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -35813,6 +35954,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -35869,7 +36011,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 54
+  n_sources: 55
   events:
   - event_id: 2026-07-07:commodity_energy:-
     geo: ''
@@ -35940,6 +36082,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36372,6 +36515,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - gas_europe
+      - hormuz
+      - iran
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - gas_europe
       - hormuz
@@ -36828,6 +36981,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -36874,7 +37028,7 @@ episodes:
   - sanctions
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 52
+  n_sources: 53
   events:
   - event_id: 2026-07-13:commodity_energy:-
     geo: ''
@@ -36939,6 +37093,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -37345,6 +37500,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -38122,6 +38286,7 @@ episodes:
     - card:2026-12-07/news_01.md
     - card:2026-12-08/news_01.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -38151,7 +38316,7 @@ episodes:
   - iran
   - military_escalation
   - priced_conflict
-  n_sources: 19
+  n_sources: 20
   events:
   - event_id: 2026-08-31:commodity_energy:-
     geo: ''
@@ -38182,6 +38347,7 @@ episodes:
     - card:2026-12-07/news_01.md
     - card:2026-12-08/news_01.md
     - card:2026-12-14/news_01.md
+    - card:2026-12-22/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -38333,6 +38499,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-14/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      - priced_conflict
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-22/news_02.md
       subthemes_local:
       - iran
       - military_escalation
@@ -38664,6 +38838,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     CRACK_321:
     - card:2026-11-13/news_01.md
   directions_local:
@@ -38684,7 +38859,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2026-09-08:commodity_energy:-
     geo: ''
@@ -38708,6 +38883,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -38777,6 +38953,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -39636,6 +39819,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
   direction_review_excluded:
     CRACK_321: 'Missili diretti a Taif e all''area di Yanbu intercettati, nessun danno
       all''offerta: nessun canale sul margine di raffinazione. Criterio ex ante, nessun
@@ -39658,7 +39842,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2026-09-24:commodity_energy:-
     geo: ''
@@ -39680,6 +39864,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -39747,6 +39932,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -40055,6 +40247,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
   direction_review_excluded:
     CRACK_321: 'Raffineria di Riad (secondo AFP) e stazione di pompaggio di Khurais
       nello stesso weekend: il colpo alla raffinazione allarga il margine, quello
@@ -40079,7 +40272,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - oil_supply_shock
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2026-10-05:commodity_energy:-
     geo: ''
@@ -40101,6 +40294,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -40168,6 +40362,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -40438,6 +40639,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
   direction_review_excluded:
     CRACK_321: 'Aeroporto di Dammam e drone vicino al giacimento di Shaybah: nessuna
       raffineria colpita. Colpo a impianti di greggio (giacimenti, stabilizzazione,
@@ -40463,7 +40665,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2026-10-22:commodity_energy:-
     geo: ''
@@ -40485,6 +40687,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -40552,6 +40755,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -40852,6 +41062,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -40888,7 +41099,7 @@ episodes:
   - infrastructure_attack
   - priced_conflict
   - refinery_products
-  n_sources: 8
+  n_sources: 9
   events:
   - event_id: 2026-10-27:commodity_energy:-
     geo: ''
@@ -40911,6 +41122,7 @@ episodes:
     - card:2026-12-12/news_01.md
     - card:2026-12-13/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -40971,6 +41183,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - priced_conflict
+      - refinery_products
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -41110,6 +41331,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -41149,7 +41371,7 @@ episodes:
   - refinery_products
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 19
+  n_sources: 20
   events:
   - event_id: 2026-10-30:commodity_energy:-
     geo: ''
@@ -41187,6 +41409,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -41337,6 +41560,17 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - hormuz
+      - houthi
+      - infrastructure_attack
+      - priced_conflict
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - hormuz
       - houthi
@@ -41800,6 +42034,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -41832,7 +42067,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 29
+  n_sources: 30
   events:
   - event_id: 2026-11-05:commodity_energy:-
     geo: ''
@@ -41876,6 +42111,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -42140,6 +42376,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - priced_conflict
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -42205,6 +42451,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -42237,7 +42484,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 29
+  n_sources: 30
   events:
   - event_id: 2026-11-06:commodity_energy:-
     geo: ''
@@ -42281,6 +42528,7 @@ episodes:
     - card:2026-12-18/news_01.md
     - card:2026-12-19/news_01.md
     - card:2026-12-20/news_01.md
+    - card:2026-12-21/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -42544,6 +42792,16 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-20/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - priced_conflict
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-21/news_01.md
       subthemes_local:
       - hormuz
       - iran
@@ -106050,8 +106308,9 @@ episodes:
         - pos
 - date: '2017-04-17'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neutral
+  directions:
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -106090,11 +106349,13 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
-  directions_local: []
+  directions_local:
+  - neg
   declared: true
   subthemes:
   - consensus_nowcast
@@ -106103,6 +106364,7 @@ episodes:
   - equity_rate_sensitivity
   - fed_reaction_function
   - gold_real_yields
+  - inflation_print
   - inflation_surprise
   - tariff_passthrough
   - treasury_yields
@@ -106113,7 +106375,7 @@ episodes:
   - inflation_downside
   - inflation_print
   - us_cpi
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2017-04-17:macro_data:-
     geo: ''
@@ -106135,11 +106397,19 @@ episodes:
       ^TNX:
       - neg
     sources:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     evidence:
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -107183,9 +107453,10 @@ episodes:
         - pos
 - date: '2018-02-14'
   theme: macro_data
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -107233,6 +107504,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -107262,7 +107534,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 4
+  n_sources: 5
   events:
   - event_id: 2018-02-14:macro_data:-
     geo: ''
@@ -107288,6 +107560,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -107309,6 +107582,13 @@ episodes:
         ^TNX:
         - pos
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -113580,6 +113860,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -113637,7 +113918,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 20
+  n_sources: 21
   events:
   - event_id: 2021-11-10:macro_data:-
     geo: ''
@@ -113680,6 +113961,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -113752,6 +114034,13 @@ episodes:
         ^TNX:
         - pos
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -115071,9 +115360,10 @@ episodes:
       directions_by_reference: {}
 - date: '2022-02-10'
   theme: macro_data
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -115121,6 +115411,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -115155,7 +115446,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 6
+  n_sources: 7
   events:
   - event_id: 2022-02-10:macro_data:-
     geo: ''
@@ -115183,6 +115474,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -115212,6 +115504,13 @@ episodes:
         ^TNX:
         - pos
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -116114,6 +116413,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -116158,7 +116458,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 13
+  n_sources: 14
   events:
   - event_id: 2022-05-11:macro_data:-
     geo: ''
@@ -116192,6 +116492,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-10/news_02.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -116252,6 +116553,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -117231,6 +117539,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
   directions_local:
   - neg
   - pos
@@ -117281,7 +117590,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 29
+  n_sources: 30
   events:
   - event_id: 2022-06-10:macro_data:-
     geo: ''
@@ -117327,6 +117636,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-10/news_02.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     evidence:
     - source: card:2026-05-29/news_02.md
       subthemes_local:
@@ -117462,6 +117772,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -118358,6 +118675,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -118400,7 +118718,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 11
+  n_sources: 12
   events:
   - event_id: 2022-07-13:macro_data:-
     geo: ''
@@ -118434,6 +118752,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-10/news_02.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -118488,6 +118807,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -119762,6 +120088,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -119828,7 +120155,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 31
+  n_sources: 32
   events:
   - event_id: 2022-09-13:macro_data:-
     geo: ''
@@ -119886,6 +120213,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-10/news_02.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -120045,6 +120373,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -122212,6 +122547,7 @@ episodes:
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
     - card:2026-08-21/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -122267,7 +122603,7 @@ episodes:
   - inflation_print
   - us_cpi
   - us_inflation
-  n_sources: 24
+  n_sources: 25
   events:
   - event_id: 2022-11-10:macro_data:-
     geo: ''
@@ -122316,6 +122652,7 @@ episodes:
     - card:2026-10-01/news_01.md
     - card:2026-12-10/news_02.md
     - card:2026-12-11/news_03.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -122438,6 +122775,13 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -123356,6 +123700,7 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -123420,7 +123765,7 @@ episodes:
   - inflation_print
   - labour_market
   - us_cpi
-  n_sources: 27
+  n_sources: 28
   events:
   - event_id: 2022-12-13:macro_data:-
     geo: ''
@@ -123467,6 +123812,7 @@ episodes:
     - card:2026-10-01/news_01.md
     - card:2026-12-10/news_02.md
     - card:2026-12-11/news_03.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -123587,6 +123933,13 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -127264,6 +127617,7 @@ episodes:
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
     - card:2026-08-21/news_02.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -127342,7 +127696,7 @@ episodes:
   - inflation_downside
   - inflation_print
   - us_cpi
-  n_sources: 41
+  n_sources: 42
   events:
   - event_id: 2023-07-12:macro_data:-
     geo: ''
@@ -127406,6 +127760,7 @@ episodes:
     - card:2026-10-01/news_01.md
     - card:2026-12-10/news_02.md
     - card:2026-12-11/news_03.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -127579,6 +127934,13 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -129143,6 +129505,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -129183,7 +129546,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 9
+  n_sources: 10
   events:
   - event_id: 2023-09-13:macro_data:-
     geo: ''
@@ -129214,6 +129577,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-10/news_02.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -129262,6 +129626,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -130200,11 +130571,13 @@ episodes:
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
     - card:2026-08-26/news_02.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
   directions_local:
+  - neg
   - pos
   declared: true
   subthemes:
@@ -130270,7 +130643,7 @@ episodes:
   - inflation_downside
   - inflation_print
   - us_cpi
-  n_sources: 32
+  n_sources: 33
   events:
   - event_id: 2023-11-14:macro_data:-
     geo: ''
@@ -130323,6 +130696,7 @@ episodes:
     - card:2026-10-01/news_01.md
     - card:2026-12-10/news_02.md
     - card:2026-12-11/news_03.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -130457,6 +130831,13 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -132904,9 +133285,10 @@ episodes:
       directions_by_reference: {}
 - date: '2024-02-13'
   theme: macro_data
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -132953,6 +133335,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -132990,7 +133373,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 8
+  n_sources: 9
   events:
   - event_id: 2024-02-13:macro_data:-
     geo: ''
@@ -133019,6 +133402,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -133056,6 +133440,13 @@ episodes:
         ^TNX:
         - pos
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -133424,9 +133815,10 @@ episodes:
         - neg
 - date: '2024-03-12'
   theme: macro_data
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -133473,6 +133865,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -133502,7 +133895,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 4
+  n_sources: 5
   events:
   - event_id: 2024-03-12:macro_data:-
     geo: ''
@@ -133527,6 +133920,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -133548,6 +133942,13 @@ episodes:
         ^TNX:
         - pos
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -134912,6 +135313,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -134969,7 +135371,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 18
+  n_sources: 19
   events:
   - event_id: 2024-04-10:macro_data:-
     geo: ''
@@ -135009,6 +135411,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -135078,6 +135481,13 @@ episodes:
         ^TNX:
         - pos
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -135871,8 +136281,9 @@ episodes:
       directions_by_reference: {}
 - date: '2024-05-15'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neutral
+  directions:
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -135909,11 +136320,13 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
-  directions_local: []
+  directions_local:
+  - neg
   declared: true
   subthemes:
   - consensus_nowcast
@@ -135922,6 +136335,7 @@ episodes:
   - equity_rate_sensitivity
   - fed_reaction_function
   - gold_real_yields
+  - inflation_print
   - inflation_surprise
   - tariff_passthrough
   - treasury_yields
@@ -135932,7 +136346,7 @@ episodes:
   - inflation_downside
   - inflation_print
   - us_cpi
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2024-05-15:macro_data:-
     geo: ''
@@ -135952,11 +136366,19 @@ episodes:
       ^TNX:
       - neg
     sources:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     evidence:
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -136829,11 +137251,13 @@ episodes:
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
     - card:2026-08-21/news_02.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
   directions_local:
+  - neg
   - pos
   declared: true
   subthemes:
@@ -136902,7 +137326,7 @@ episodes:
   - inflation_downside
   - inflation_print
   - us_cpi
-  n_sources: 35
+  n_sources: 36
   events:
   - event_id: 2024-07-11:macro_data:-
     geo: ''
@@ -136961,6 +137385,7 @@ episodes:
     - card:2026-09-10/news_07.md
     - card:2026-09-12/news_03.md
     - card:2026-10-01/news_01.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -137104,6 +137529,13 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -144588,6 +145020,7 @@ episodes:
     - card:2026-09-26/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - 'kb:Sorprese macro e reaction function dei mercati: fase del ciclo di politica
       monetaria e ampiezza geografica — Stati Uniti, area euro, Regno Unito (2007–2026)/Sorprese
       macro e reaction function dei mercati: fase del ciclo di politica monetaria
@@ -144704,7 +145137,7 @@ episodes:
   - pboc
   - pmi
   - us_cpi
-  n_sources: 74
+  n_sources: 75
   events:
   - event_id: 2025-01-10:macro_data:-
     geo: ''
@@ -144808,6 +145241,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-04/news_05.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - 'kb:Sorprese macro e reaction function dei mercati: fase del ciclo di politica
       monetaria e ampiezza geografica — Stati Uniti, area euro, Regno Unito (2007–2026)/Sorprese
       macro e reaction function dei mercati: fase del ciclo di politica monetaria
@@ -145108,6 +145542,13 @@ episodes:
         ^FVX:
         - pos
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_upside
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_upside
       - labour_market
@@ -148201,8 +148642,9 @@ episodes:
         - neg
 - date: '2025-05-13'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neutral
+  directions:
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -148240,11 +148682,13 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
-  directions_local: []
+  directions_local:
+  - neg
   declared: true
   subthemes:
   - consensus_nowcast
@@ -148253,6 +148697,7 @@ episodes:
   - equity_rate_sensitivity
   - fed_reaction_function
   - gold_real_yields
+  - inflation_print
   - inflation_surprise
   - tariff_passthrough
   - treasury_yields
@@ -148264,7 +148709,7 @@ episodes:
   - inflation_print
   - tariff_escalation
   - us_cpi
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2025-05-13:macro_data:-
     geo: ''
@@ -148286,11 +148731,19 @@ episodes:
       ^TNX:
       - neg
     sources:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     evidence:
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -154901,8 +155354,9 @@ episodes:
         - pos
 - date: '2026-02-13'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neutral
+  directions:
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -154942,6 +155396,7 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -154951,7 +155406,8 @@ episodes:
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
-  directions_local: []
+  directions_local:
+  - neg
   declared: true
   subthemes:
   - consensus_nowcast
@@ -154960,6 +155416,7 @@ episodes:
   - equity_rate_sensitivity
   - fed_reaction_function
   - gold_real_yields
+  - inflation_print
   - inflation_surprise
   - tariff_passthrough
   - treasury_yields
@@ -154970,7 +155427,7 @@ episodes:
   - inflation_downside
   - inflation_print
   - us_cpi
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-02-13:macro_data:-
     geo: ''
@@ -154993,11 +155450,19 @@ episodes:
       ^TYX:
       - neg
     sources:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     evidence:
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -156149,9 +156614,10 @@ episodes:
         - neg
 - date: '2026-04-10'
   theme: macro_data
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -156208,6 +156674,7 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -156252,7 +156719,7 @@ episodes:
   - inflation_print
   - michigan_inflation_expectations
   - us_cpi
-  n_sources: 4
+  n_sources: 5
   events:
   - event_id: 2026-04-10:macro_data:-
     geo: ''
@@ -156282,6 +156749,7 @@ episodes:
     sources:
     - card:2026-10-02/news_03.md
     - card:2026-10-11/news_02.md
+    - card:2026-12-21/news_03.md
     - kb:Il consumatore statunitense; sentimento dichiarato, spesa realizzata e anticipo
       sul mercato del lavoro — regime ed episodi storici (2000–2026)/Il consumatore
       statunitense- sentimento dichiarato, spesa realizzata e anticipo sul mercato
@@ -156304,6 +156772,13 @@ episodes:
       - inflation_print
       directions_by_reference:
         IEF:
+        - neg
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
         - neg
     - source: kb:Il consumatore statunitense; sentimento dichiarato, spesa realizzata
         e anticipo sul mercato del lavoro — regime ed episodi storici (2000–2026)/Il
@@ -157314,6 +157789,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -157345,7 +157821,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 6
+  n_sources: 7
   events:
   - event_id: 2026-05-12:macro_data:-
     geo: ''
@@ -157373,6 +157849,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-10/news_02.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -157411,6 +157888,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -157739,8 +158223,9 @@ episodes:
         - pos
 - date: '2026-05-28'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neutral
+  directions:
+  - neutral
   directions_declared:
   - neg
   - pos
@@ -157777,11 +158262,13 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
-  directions_local: []
+  directions_local:
+  - neg
   declared: true
   subthemes:
   - consensus_nowcast
@@ -157790,6 +158277,7 @@ episodes:
   - equity_rate_sensitivity
   - fed_reaction_function
   - gold_real_yields
+  - inflation_print
   - inflation_surprise
   - tariff_passthrough
   - treasury_yields
@@ -157800,7 +158288,7 @@ episodes:
   - energy_passthrough
   - inflation_downside
   - inflation_print
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-05-28:macro_data:-
     geo: ''
@@ -157820,11 +158308,19 @@ episodes:
       ^TNX:
       - neg
     sources:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     evidence:
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -159244,11 +159740,13 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
   directions_local:
+  - neg
   - pos
   declared: true
   subthemes:
@@ -159270,7 +159768,7 @@ episodes:
   - inflation_downside
   - inflation_print
   - us_cpi
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2026-06-10:macro_data:-
     geo: ''
@@ -159293,6 +159791,7 @@ episodes:
     sources:
     - card:2026-12-10/news_02.md
     - card:2026-12-11/news_03.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -159314,6 +159813,13 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -159812,11 +160318,13 @@ episodes:
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
     ^TNX:
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
       oro e azionario — regime ed episodi storici (2017–presente).md
   directions_local:
+  - neg
   - pos
   declared: true
   subthemes:
@@ -159838,7 +160346,7 @@ episodes:
   - inflation_downside
   - inflation_print
   - us_cpi
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2026-07-14:macro_data:-
     geo: ''
@@ -159861,6 +160369,7 @@ episodes:
     sources:
     - card:2026-12-10/news_02.md
     - card:2026-12-11/news_03.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -159882,6 +160391,13 @@ episodes:
       directions_by_reference:
         IEF:
         - pos
+    - source: card:2026-12-21/news_03.md
+      subthemes_local:
+      - inflation_downside
+      - inflation_print
+      directions_by_reference:
+        ^TNX:
+        - neg
     - source: kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione
         a Treasury, dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
         d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -162537,6 +163053,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -162568,7 +163085,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 6
+  n_sources: 7
   events:
   - event_id: 2026-09-11:macro_data:-
     geo: ''
@@ -162596,6 +163113,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-10/news_02.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -162634,6 +163152,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -163643,6 +164168,7 @@ episodes:
     - card:2026-10-16/news_02.md
     - card:2026-11-26/news_03.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -163679,7 +164205,7 @@ episodes:
   - inflation_print
   - inflation_upside
   - us_cpi
-  n_sources: 6
+  n_sources: 7
   events:
   - event_id: 2026-10-14:macro_data:-
     geo: ''
@@ -163709,6 +164235,7 @@ episodes:
     - card:2026-11-26/news_03.md
     - card:2026-12-10/news_02.md
     - card:2026-12-18/news_04.md
+    - card:2026-12-21/news_03.md
     - kb:Sorprese d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury,
       dollaro, oro e azionario — regime ed episodi storici (2017–presente)/Sorprese
       d'inflazione negli Stati Uniti (CPI e PCE) e trasmissione a Treasury, dollaro,
@@ -163747,6 +164274,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-12-18/news_04.md
+      subthemes_local:
+      - inflation_print
+      - inflation_upside
+      directions_by_reference:
+        ^TNX:
+        - pos
+    - source: card:2026-12-21/news_03.md
       subthemes_local:
       - inflation_print
       - inflation_upside
@@ -209099,6 +209633,8 @@ episodes:
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
     - card:2026-12-18/news_05.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
       (2023–2026).md
   directions_local:
@@ -209129,7 +209665,7 @@ episodes:
   subthemes_local:
   - earnings_shock
   - export_controls
-  n_sources: 10
+  n_sources: 12
   events:
   - event_id: 2019-06-14:structural_themes:-
     geo: ''
@@ -209151,6 +209687,8 @@ episodes:
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
     - card:2026-12-18/news_05.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
       (2023–2026).md
     evidence:
@@ -209201,6 +209739,20 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-18/news_05.md
+      subthemes_local:
+      - earnings_shock
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-21/news_02.md
+      subthemes_local:
+      - earnings_shock
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-22/news_01.md
       subthemes_local:
       - earnings_shock
       - export_controls
@@ -211150,6 +211702,8 @@ episodes:
     - card:2026-11-17/news_02.md
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
       (2023–2026).md
   directions_local:
@@ -211222,7 +211776,7 @@ episodes:
   - labour_market
   - sanctions
   - valuation_derisking
-  n_sources: 41
+  n_sources: 43
   events:
   - event_id: 2022-10-07:structural_themes:-
     geo: ''
@@ -211280,6 +211834,8 @@ episodes:
     - card:2026-11-17/news_02.md
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026)/Ciclo
       della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026).md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
@@ -211440,6 +211996,20 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-16/news_02.md
+      subthemes_local:
+      - ai_semis
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-21/news_02.md
+      subthemes_local:
+      - ai_semis
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-22/news_01.md
       subthemes_local:
       - ai_semis
       - export_controls
@@ -212063,6 +212633,8 @@ episodes:
     - card:2026-11-17/news_02.md
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026)/Ciclo
       della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026).md
   direction_review_excluded:
@@ -212095,7 +212667,7 @@ episodes:
   - korea
   - kospi
   - memory_cycle
-  n_sources: 7
+  n_sources: 9
   events:
   - event_id: 2023-05-22:structural_themes:-
     geo: ''
@@ -212116,6 +212688,8 @@ episodes:
     - card:2026-11-17/news_02.md
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026)/Ciclo
       della memoria DRAM-NAND-HBM e mercato azionario coreano (2016–2026).md
     evidence:
@@ -212149,6 +212723,20 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-16/news_02.md
+      subthemes_local:
+      - export_controls
+      - memory_cycle
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-21/news_02.md
+      subthemes_local:
+      - export_controls
+      - memory_cycle
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-22/news_01.md
       subthemes_local:
       - export_controls
       - memory_cycle
@@ -213246,6 +213834,8 @@ episodes:
     - card:2026-11-17/news_02.md
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
       (2023–2026).md
   directions_local:
@@ -213271,7 +213861,7 @@ episodes:
   - valuation_derisking
   subthemes_local:
   - export_controls
-  n_sources: 5
+  n_sources: 7
   events:
   - event_id: 2023-10-17:structural_themes:-
     geo: ''
@@ -213285,6 +213875,8 @@ episodes:
     - card:2026-11-17/news_02.md
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
       (2023–2026).md
     evidence:
@@ -213307,6 +213899,18 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-16/news_02.md
+      subthemes_local:
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-21/news_02.md
+      subthemes_local:
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-22/news_01.md
       subthemes_local:
       - export_controls
       directions_by_reference:
@@ -215155,6 +215759,8 @@ episodes:
     - card:2026-11-17/news_02.md
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     ^GSPC:
     - card:2026-09-15/news_04.md
   directions_local:
@@ -215170,7 +215776,7 @@ episodes:
   subthemes_local:
   - ai_semis
   - export_controls
-  n_sources: 4
+  n_sources: 6
   events:
   - event_id: 2024-07-17:structural_themes:-
     geo: ''
@@ -215189,6 +215795,8 @@ episodes:
     - card:2026-11-17/news_02.md
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     evidence:
     - source: card:2026-09-15/news_04.md
       subthemes_local:
@@ -215216,6 +215824,20 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-16/news_02.md
+      subthemes_local:
+      - ai_semis
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-21/news_02.md
+      subthemes_local:
+      - ai_semis
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-22/news_01.md
       subthemes_local:
       - ai_semis
       - export_controls
@@ -220068,6 +220690,8 @@ episodes:
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
     - card:2026-12-18/news_05.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
       (2023–2026).md
     ^GSPC:
@@ -220103,7 +220727,7 @@ episodes:
   - earnings_shock
   - export_controls
   - tariff_escalation
-  n_sources: 10
+  n_sources: 12
   events:
   - event_id: 2025-04-16:structural_themes:-
     geo: ''
@@ -220128,6 +220752,8 @@ episodes:
     - card:2026-11-20/news_01.md
     - card:2026-12-16/news_02.md
     - card:2026-12-18/news_05.md
+    - card:2026-12-21/news_02.md
+    - card:2026-12-22/news_01.md
     - kb:Ciclo semiconduttori & AI capex (2023–2026)/Ciclo semiconduttori & AI capex
       (2023–2026).md
     - kb:Il vincolo elettrico del capex AI; potenza, reti e turbine come collo di
@@ -220181,6 +220807,20 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-12-18/news_05.md
+      subthemes_local:
+      - earnings_shock
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-21/news_02.md
+      subthemes_local:
+      - earnings_shock
+      - export_controls
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-22/news_01.md
       subthemes_local:
       - earnings_shock
       - export_controls

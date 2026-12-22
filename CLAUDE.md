@@ -58,7 +58,7 @@ study (`--reaction`: reazione del giorno, già prezzato, seguito a T+1…T+10) �
 
 Automazione: 8 job launchd `com.riccardo.newsimpact.*` (brief, marketdata-update, daily con
 ritentativi e WatchPaths, scorecard, monthly, indexkb, cpilab, weeklypreview); quelli con un modello lanciano `claude -p`
-headless su Opus 5.5. L'anteprima della domenica scrive in `weekly_preview/AAAA-Www/`. Orari e ripristino: [routine_giornaliera.md](references/routine_giornaliera.md).
+headless su Opus 5.6. L'anteprima della domenica scrive in `weekly_preview/AAAA-Www/`. Orari e ripristino: [routine_giornaliera.md](references/routine_giornaliera.md).
 
 ## Reference
 
