@@ -292,7 +292,8 @@ fi
 #
 # Non c'è nessun flag per scavalcare il controllo: se la fonte prezzi si rompe si
 # ripara il dato (`update_market_data.py` a mano), non si aggira la guardia.
-# Decisione esplicita di Riccardo nel piano del Run 4a.
+# Decisione esplicita di Riccardo nel piano del Run 4a. Unica eccezione, sua del
+# 2026-12-23: i titoli in `diagnosi_serie.POCO_SCAMBIATI` non bloccano, si escludono.
 if [[ "$FASE" == "dati_pronti" ]]; then
   if [[ "$(date +%H:%M)" < "$DATI_PRONTI_ENTRO" ]]; then
     log "ATTESA: prezzi non ancora aggiornati e sono le $(date +%H:%M) (soglia $DATI_PRONTI_ENTRO). Esco: ci pensa il run di calendario."
@@ -482,10 +483,24 @@ Queste schede sono già complete e VALIDE, non riscriverle: ${RIUSABILI}."
 "
 fi
 
+# Lo stato letto all'inizio puo' essere vecchio: durante l'attesa i prezzi cambiano.
+ESCLUSE=($("$PY" "$PIPE/stato_giornata.py" --date "$TODAY" --json 2>>"$LOG" | "$PY" -c '
+import json, sys
+print(" ".join(json.load(sys.stdin).get("serie_escluse", [])))' 2>>"$LOG"))
+ESCLUSE_NOTA=""
+if (( ${#ESCLUSE} )); then
+  log "AVVISO: prezzo fermo per titoli poco scambiati, esclusi dall'analisi di oggi: ${ESCLUSE}."
+  ESCLUSE_NOTA="
+⚠ PREZZI FERMI. Oggi NON usare questi titoli in nessuna scheda (né asset di riferimento
+né secondari), perché il loro ultimo prezzo è vecchio: ${ESCLUSE}. Se una notizia dipende
+solo da loro, scartala con questa motivazione. Segnalalo nella Sintesi di sessione.
+"
+fi
+
 read -r -d '' PROMPT <<EOF
 Processa il morning briefing di oggi ($TODAY) seguendo ESATTAMENTE il runbook
 $PIPE/PHASE5_RUNBOOK.md.
-$RIPRESA_NOTA
+$RIPRESA_NOTA$ESCLUSE_NOTA
 Passi:
 1) Genera il digest di triage: pipeline_tools.py digest --date $TODAY
 2) Tria tutte le $(conta_story) notizie del briefing con scope "subset triato": scheda completa SOLO per

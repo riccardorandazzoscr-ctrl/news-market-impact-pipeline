@@ -239,6 +239,10 @@ righe senza prezzo, barre rimaste `provisional` che la fonte non ripubblica. La 
 buchi è il ponte festivo più lungo che **quel** ticker fa di suo, dedotto dalla sua storia:
 Capodanno giapponese e Natale tedesco non sono buchi.
 
+Una serie scaricata ferma **blocca l'analisi**, tranne i titoli in `POCO_SCAMBIATI`
+(`diagnosi_serie.py`, oggi `CARB.L`): quelli vengono segnalati nel log ed esclusi dalle
+schede del giorno. Deciso il 2026-12-23, dopo che `CARB.L` da solo aveva fermato tutto.
+
 **Non corregge nulla da solo.** Cosa fare dopo:
 - serie ferma o riga senza prezzo recente → il normale `update_market_data.py` riscarica
   una finestra che torna indietro fino alla riga rotta (entro 400 giorni) e la riscrive;

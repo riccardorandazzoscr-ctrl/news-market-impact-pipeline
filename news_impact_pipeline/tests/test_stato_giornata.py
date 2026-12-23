@@ -283,6 +283,22 @@ def test_dati_pronti_blocca_solo_sulle_serie_scaricate():
         verifica(any("avviso:" in n for n in st["fasi"][1]["note"]),
                  "ma resta segnalata come avviso")
 
+    vecchia = OGGI - timedelta(days=30)
+    with Scenario() as s:
+        scrivi_briefing(s.brief_dir)
+        # poco scambiato e fermo: l'analisi esce, senza di lui (2026-12-23)
+        scrivi_db(s.db, ticker="CARB.L", ultima=vecchia)
+        st = fase_di()
+        verifica(st["fase"] == "triage_completato", "poco scambiato stantio → NON blocca")
+        verifica(st["serie_escluse"] == ["CARB.L"], "ma è escluso dalla giornata")
+        verifica(any("CARB.L" in n and "escluso" in n for n in st["fasi"][1]["note"]),
+                 "e l'esclusione è scritta nelle note")
+
+    with Scenario() as s:
+        scrivi_briefing(s.brief_dir)
+        scrivi_db(s.db, ticker="CARB.L")
+        verifica(fase_di()["serie_escluse"] == [], "poco scambiato ma fresco → si usa")
+
 
 # --- parsing della tabella: le trappole vere --------------------------------
 

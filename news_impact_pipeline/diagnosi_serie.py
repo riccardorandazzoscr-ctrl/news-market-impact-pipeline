@@ -46,6 +46,12 @@ LOOKBACK_DEFAULT = 10
 # calendario si deduca dalla sua storia.
 PONTE_MASSIMO = 9
 
+# Titoli cosi' poco scambiati che la fonte puo' restare giorni senza una barra senza
+# che nulla sia rotto. Se sono fermi `stato_giornata.py` avvisa e li esclude dalla
+# giornata, invece di bloccare l'analisi (2026-12-23: CARB.L da solo l'ha fermata per
+# tutta la mattina). Lista scritta a mano di proposito: ogni voce e' una decisione.
+POCO_SCAMBIATI = frozenset({"CARB.L"})
+
 
 
 def salto_normale(giorni, minimo=5):

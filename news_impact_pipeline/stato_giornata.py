@@ -223,10 +223,17 @@ def _fase_dati(ctx) -> Esito:
     finally:
         conn.close()
 
-    bloccanti = [p for p in problemi
-                 if p.categoria == "freschezza" and p.ticker not in calcolate]
+    fermi = [p for p in problemi
+             if p.categoria == "freschezza" and p.ticker not in calcolate]
+    bloccanti = [p for p in fermi if p.ticker not in ds.POCO_SCAMBIATI]
+    # Fermi ma poco scambiati: non bloccano, pero' oggi non si usano. Il wrapper legge
+    # la lista da qui e la passa all'agente.
+    ctx["serie_escluse"] = sorted(p.ticker for p in fermi if p not in bloccanti)
     avvisi = [p for p in problemi if p not in bloccanti]
-    note = [f"avviso: {p.testo.strip()}" for p in avvisi]
+    note = [f"avviso: {p.testo.strip()}"
+            + (" — poco scambiato: escluso dall'analisi di oggi"
+               if p.categoria == "freschezza" and p.ticker in ctx["serie_escluse"] else "")
+            for p in avvisi]
     if bloccanti:
         return Esito(False, [p.testo.strip() for p in bloccanti] + note)
     return Esito(True, [f"aggiornamento di {oggi} presente, serie scaricate fresche"] + note)
@@ -413,6 +420,7 @@ def stato_giornata(giorno: str, oggi: date | None = None) -> dict:
         "consegnato": ric.get("esito") == "ok" and not ric.get("parziale"),
         "schede_riusabili": schede_riusabili(ctx),
         "schede_attese": sorted(ctx["schede_attese"]),
+        "serie_escluse": ctx.get("serie_escluse", []),
     }
 
 
