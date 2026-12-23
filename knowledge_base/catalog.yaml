@@ -1,5 +1,5 @@
-generated_at: '2026-12-06T11:44:52'
-num_entries: 69
+generated_at: '2026-12-23T11:37:57'
+num_entries: 71
 entries:
 - source_file: 'ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
     (2010–2026)/ASEAN : Sud-Est asiatico- shock geopolitici — regime ed episodi storici
@@ -1637,6 +1637,65 @@ entries:
   - stimolo fiscale
   - fiscal expansion
   - fiscal consolidation
+- source_file: Gas europeo - domanda, meteo e scorte/Gas europeo - domanda, meteo
+    e scorte.md
+  title: 'Gas europeo dal lato della domanda: ondate di freddo, inverni miti e livello
+    delle scorte — regime ed episodi storici (2017–presente)'
+  date_compiled: 2026-12-23
+  primary_theme: commodity_energy
+  sub_themes:
+  - gas_europe
+  - weather_demand
+  - storage_level
+  relevant_assets:
+  - TTF=F
+  external_assets_mentioned:
+  - AGSI+ (GIE) — livello giornaliero degli stoccaggi europei
+  - Previsioni di gradi-giorno (LSEG, ECMWF) — misura diretta della sorpresa meteo
+  - TTF per consegna il giorno dopo — reagisce al freddo più del contratto mensile
+  time_window:
+    start: 2017-10-23
+    end: present
+  regime_phases:
+  - pipeline_dominated_pre_crisis: 2017-10-23 to 2021-09-30
+  - russian_supply_crisis: 2021-10-01 to 2023-03-31
+  - storage_cushion_then_erosion: 2023-04-01 to 2026-02-27
+  - hormuz_lng_scarcity: 2026-02-28 to present
+  keywords:
+  - gas europeo
+  - TTF
+  - mild
+  - cold
+  - Christmas
+  - gas naturale
+  - European gas
+  - natural gas
+  - meteo
+  - weather
+  - clima mite
+  - mild weather
+  - milder
+  - previsioni meteo
+  - weather forecast
+  - freddo
+  - ondata di freddo
+  - cold snap
+  - colder
+  - temperature
+  - riscaldamento
+  - heating demand
+  - domanda di gas
+  - scorte
+  - stoccaggi
+  - storage
+  - gas storage
+  - prelievi
+  - withdrawals
+  - GIE
+  - AGSI
+  - inverno
+  - winter
+  - Natale
 - source_file: Gas europeo e shock di offerta di GNL/Gas europeo e shock di offerta
     di GNL- Qatar e Hormuz, Stati Uniti, Australia, Norvegia, Mediterraneo orientale
     e rotte marittime — regime ed episodi storici (2017–presente).md
@@ -2487,6 +2546,72 @@ entries:
   - geopolitical risk premium
   - defense industry
   - aerospace
+- source_file: Interruzioni nelle miniere di rame/Interruzioni nelle miniere di rame.md
+  title: 'Interruzioni nelle miniere di rame: scioperi, incidenti, blocchi e riaperture
+    — regime ed episodi storici (2011–presente)'
+  date_compiled: 2026-12-23
+  primary_theme: commodity_energy
+  sub_themes:
+  - mine_disruption
+  - supply_disruption
+  - mine_strike
+  - mine_accident
+  - mine_politics
+  - mine_restart
+  relevant_assets:
+  - HG=F
+  external_assets_mentioned:
+  - Rame LME a tre mesi — riferimento mondiale, non distorto dai dazi americani
+  - Azioni Freeport-McMoRan, BHP, Antofagasta, Anglo American, First Quantum, Ivanhoe
+    — esposizione diretta alla miniera colpita
+  - Peso cileno e sol peruviano — valute dei maggiori produttori
+  time_window:
+    start: 2011-01-03
+    end: present
+  regime_phases:
+  - supply_growth_absorbs_outages: 2011-01-03 to 2015-12-31
+  - scheduled_labour_risk: 2016-01-01 to 2019-12-31
+  - pandemic_and_political_risk: 2020-01-01 to 2023-12-31
+  - concentrate_scarcity: 2024-01-01 to present
+  keywords:
+  - rame
+  - copper
+  - miniera
+  - miniere
+  - mine
+  - mining
+  - sciopero
+  - strike
+  - forza maggiore
+  - force majeure
+  - sospensione
+  - suspension
+  - incidente in miniera
+  - frana
+  - valanga
+  - Cile
+  - Chile
+  - Perù
+  - Panama
+  - Indonesia
+  - Escondida
+  - Grasberg
+  - Los Bronces
+  - El Teniente
+  - Chuquicamata
+  - Centinela
+  - Las Bambas
+  - Cobre Panamá
+  - Kakula
+  - Codelco
+  - BHP
+  - Freeport
+  - Anglo American
+  - Antofagasta
+  - First Quantum
+  - concentrato di rame
+  - LME
+  - Comex
 - source_file: La gestione del cambio da parte della People's Bank of China fixing,
     strumenti, regimi ed episodi datati (2005–2026)/La gestione del cambio da parte
     della People's Bank of China- fixing, strumenti, regimi ed episodi datati (2005–2026).md
