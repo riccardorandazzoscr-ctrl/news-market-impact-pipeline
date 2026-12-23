@@ -15,6 +15,7 @@ PIPE="$HOME/Claude/mercati_finanza/news_impact_pipeline"
 PY="$PIPE/venv/bin/python"
 LOGDIR="$PIPE/logs"
 mkdir -p "$LOGDIR"
+source "$PIPE/comune.sh"
 LOG="$LOGDIR/scorecard.log"
 
 log() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" >> "$LOG"; }
@@ -42,7 +43,13 @@ RC=$?
 if [[ $RC -eq 0 ]]; then
   /bin/zsh "$PIPE/send_telegram.sh" --scorecard >> "$LOG" 2>&1 \
     || log "WARN: invio Telegram della scorecard fallito."
+else
+  guasto "Scorecard" "non prodotta (exit $RC). Dettaglio: logs/scorecard.log"
 fi
+
+# La copia su Drive la fa l'app Claude la domenica: qui il lunedì si controlla che ci sia stata.
+FERMA="$("$PY" copia_archivio.py avviso 2>> "$LOG")"
+[[ -n "$FERMA" ]] && guasto "Copia di sicurezza" "$FERMA"
 
 log "DONE run_scorecard (rc=$RC)."
 exit "$RC"

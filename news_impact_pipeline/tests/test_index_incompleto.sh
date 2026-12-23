@@ -122,6 +122,7 @@ case "$*" in
 esac
 exit 0
 PYSTUB
+  cp "$PIPE/comune.sh" "$FPIPE/"
   cat > "$FPIPE/index_studies.sh" <<'IDX'
 #!/bin/zsh
 exit 0

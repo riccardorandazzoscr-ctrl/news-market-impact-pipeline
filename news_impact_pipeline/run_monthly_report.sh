@@ -17,6 +17,8 @@ LOGDIR="$PIPE/logs"
 CLAUDE="/opt/homebrew/bin/claude"
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
 export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
+source "$PIPE/comune.sh"   # Mac sveglio, avvisi sul telefono, chiave lunga
+usa_chiave_lunga
 
 mkdir -p "$LOGDIR" "$MONTHLY"
 MONTH=$(date -v-1m +%Y-%m)          # mese appena concluso (BSD date, macOS)
@@ -54,7 +56,7 @@ log "START report mensile $MONTH."
 
 # 1) Bozza aggregata (input per l'agente).
 "$PY" "$PIPE/monthly_digest.py" --month "$MONTH" --force >> "$LOG" 2>&1 || {
-  log "ERROR: bozza aggregata non prodotta."
+  guasto "Report mensile" "$MONTH: bozza aggregata non prodotta. Dettaglio: logs/monthly-$MONTH.log"
   exit 1
 }
 
@@ -75,8 +77,10 @@ falsificabili.
 EOF
 
 cd "$NEWSDIR"
+# Un solo tentativo al mese: il 2026-11-01 è morto con ENOTFOUND.
+/bin/zsh "$PIPE/attendi_rete.sh" >/dev/null || log "WARN: API non raggiungibile, lancio comunque."
 RAW="$LOGDIR/.raw_monthly_${MONTH}.json"
-"$CLAUDE" -p "$PROMPT" --model "$MODEL" --permission-mode bypassPermissions \
+"$CLAUDE" -p "$PROMPT" --model "$MODEL" --permission-mode bypassPermissions --strict-mcp-config \
   --output-format json </dev/null > "$RAW" 2>>"$LOG"
 RC=$?
 log "Claude exit code $RC."
@@ -87,18 +91,18 @@ log "Claude exit code $RC."
 rm -f "$RAW"
 
 if (( RC != 0 )); then
-  log "ERROR: report mensile non compilato."
+  guasto "Report mensile" "$MONTH non compilato (exit $RC). Rilancia: run_monthly_report.sh. Dettaglio: logs/monthly-$MONTH.log"
   exit "$RC"
 fi
 
 "$PY" "$PIPE/validate_monthly_report.py" "$MONTHLY/$MONTH.md" >> "$LOG" 2>&1 || {
-  log "ERROR: report mensile ancora incompleto; sentinella .done non creata."
+  guasto "Report mensile" "$MONTH ancora incompleto. Rilancia: run_monthly_report.sh. Dettaglio: logs/monthly-$MONTH.log"
   exit 1
 }
 
 # 3) Render HTML del report compilato.
 "$PY" "$PIPE/monthly_digest.py" --month "$MONTH" --render-only >> "$LOG" 2>&1 || {
-  log "ERROR: render-only fallito."
+  guasto "Report mensile" "$MONTH: HTML non prodotto. Dettaglio: logs/monthly-$MONTH.log"
   exit 1
 }
 log "HTML report mensile generato: $MONTHLY/$MONTH.html"

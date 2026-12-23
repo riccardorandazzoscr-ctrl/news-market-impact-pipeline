@@ -545,7 +545,7 @@ def _write_scorecard_html(md_text: str, md_path: Path, label: str) -> Path:
   <header class="report-head">
     <div class="date-label">News-to-Market Impact · Feedback loop</div>
     <h1>Scorecard previsioni — {label}</h1>
-    <p class="subtitle">Verifica a posteriori delle previsioni delle schede contro il realizzato di mercato. Faro = copertura distribuzionale [p25,p75] (ideale ~50%). Statistiche descrittive, non segnali operativi.</p>
+    <p class="subtitle">Verifica a posteriori delle schede contro il mercato. Faro = quante volte la reazione del giorno cade nella fascia centrale degli analoghi. Statistiche descrittive, non segnali operativi.</p>
   </header>
   <section class="doc">
 {body}
@@ -622,6 +622,93 @@ def cmd_audit(day=None, require_declared=False, bad=None):
     return failed
 
 
+# --- Reazione del giorno (dal 2026-12-23) -------------------------------------
+# Le schede non prevedono piu' il seguito (Run 11): dicono quanto si muove di solito un
+# asset il giorno di una notizia cosi' e quanto si e' mosso stavolta. Qui si controlla
+# quello. Si rilegge dalle schede: sono loro il dato congelato al mattino.
+
+_REAZIONE_RE = re.compile(r"^### Reazione degli analoghi — `([^`]+)` \(N=(\d+)", re.M)
+_FASCIA_RE = re.compile(r"^\| ([+-][\d.]+)(?:%| bp) \| ([+-][\d.]+)(?:%| bp) \| ([+-][\d.]+)(?:%| bp) \|", re.M)
+_OGGI_RE = re.compile(r"^### Reazione di oggi — `[^`]+`, seduta (\d{4}-\d{2}-\d{2}): ([+-][\d.]+)(?:%| bp) "
+                      r".*→ (più forte|in linea|più debole)", re.M)
+
+
+def reazioni_del_giorno() -> dict:
+    """{"righe": reazioni misurate, "mancanti": seduta dichiarata ma senza numero}.
+    Per ogni scheda e asset conta solo il primo blocco: gli altri sono scenari."""
+    righe, mancanti, visti = [], 0, set()
+    for card in discover_cards():
+        testo = card.read_text(encoding="utf-8")
+        m = re.search(r"\|\s*`direction_reference`\s*\|\s*`?([^`|\s]+)", testo)
+        rif, nella_scheda = m.group(1) if m else "", set()
+        teste = list(_REAZIONE_RE.finditer(testo))
+        for i, t in enumerate(teste):
+            asset = t.group(1)
+            if asset in nella_scheda:
+                continue
+            nella_scheda.add(asset)
+            blocco = testo[t.start():teste[i + 1].start() if i + 1 < len(teste) else len(testo)]
+            fascia, oggi = _FASCIA_RE.search(blocco), _OGGI_RE.search(blocco)
+            if not oggi or not fascia:
+                mancanti += "### Reazione di oggi" in blocco
+                continue
+            med, p25, p75 = map(float, fascia.groups())
+            r0 = float(oggi.group(2))
+            chiave = (oggi.group(1), asset, med, p25, p75)
+            if chiave in visti:         # stesso pool in due schede: una misura sola
+                continue
+            visti.add(chiave)
+            righe.append({"giorno": oggi.group(1), "asset": asset, "n": int(t.group(2)),
+                          "riferimento": asset == rif, "mediana": med, "r0": r0,
+                          "dentro": p25 <= r0 <= p75, "giudizio": oggi.group(3)})
+    return {"righe": righe, "mancanti": mancanti}
+
+
+def copertura_attesa(n: int) -> float:
+    """Quota attesa dentro p25–p75 se oggi fosse un episodio come gli altri N. Non e' 50%:
+    con quartili interpolati su N valori la fascia copre 0,5·(N−1)/(N+1)."""
+    return 0.5 * (n - 1) / (n + 1)
+
+
+def sezione_reazione() -> list[str]:
+    dati = reazioni_del_giorno()
+    righe = dati["righe"]
+    out = ["## Reazione del giorno\n",
+           "È la misura che conta: la mossa dell'asset nel giorno della notizia contro la fascia "
+           "centrale (p25–p75) degli episodi simili. Se gli analoghi sono scelti bene, «Dentro la "
+           "fascia» sta vicino ad «Attesa»; se sta sotto, la fascia è troppo stretta e i numeri "
+           "della scheda sembrano più precisi di quanto sono. L'attesa non è 50% perché con pochi "
+           "analoghi la fascia copre meno. Fra parentesi l'intervallo al 95%, calcolato sui giorni.\n"]
+    if not righe:
+        return out + ["Nessuna reazione misurata nelle schede.\n"]
+    out += ["| Gruppo | Reazioni | Giorni | Dentro la fascia | Attesa | Segno giusto | Sempre su "
+            "| Più forte | In linea | Più debole |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    inizio = (date.today() - pd.Timedelta(days=28)).isoformat()
+    gruppi = [("Tutte", lambda r: True), ("Ultime 4 settimane", lambda r: r["giorno"] >= inizio),
+              ("Asset di riferimento", lambda r: r["riferimento"]),
+              ("Altri asset", lambda r: not r["riferimento"]),
+              ("N ≥ 10", lambda r: r["n"] >= 10), ("N < 10", lambda r: r["n"] < 10)]
+    for nome, filtro in gruppi:
+        g = [r for r in righe if filtro(r)]
+        if not g:
+            continue
+        quota = lambda xs: sum(xs) / len(xs) if xs else None
+        mossi = [r for r in g if r["mediana"] != 0 and r["r0"] != 0]
+        giorni = len({r["giorno"] for r in g})
+        out.append(f"| {nome} | {len(g)} | {giorni} | {_pct_ci(quota([r['dentro'] for r in g]), giorni)} | "
+                   f"{_pct(quota([copertura_attesa(r['n']) for r in g]))} | "
+                   f"{_pct(quota([(r['mediana'] > 0) == (r['r0'] > 0) for r in mossi]))} | "
+                   f"{_pct(quota([r['r0'] > 0 for r in mossi]))} | "
+                   + " | ".join(_pct(quota([r["giudizio"] == v for r in g]))
+                                for v in ("più forte", "in linea", "più debole")) + " |")
+    out.append(f"\nReazioni senza numero (prezzo non ancora disponibile o mancante): {dati['mancanti']}. "
+               "Più asset dello stesso giorno si muovono insieme: contano i giorni, non le righe. "
+               "Le notizie scelte sono quelle che hanno mosso i mercati, e questo da solo può "
+               "portare qualche reazione in più fuori dalla fascia.\n")
+    return out
+
+
 def cmd_scorecard(open_browser: bool = False) -> None:
     all_rows = load_ledger()
     matured = [r for r in all_rows if r.get("realized_return")
@@ -633,6 +720,9 @@ def cmd_scorecard(open_browser: bool = False) -> None:
     L = [f"# Scorecard previsioni — {date.today().isocalendar().year}-W{date.today().isocalendar().week:02d}",
          f"\n_Generata: {datetime.now().isoformat(timespec='seconds')}_\n",
          "## In sintesi\n",
+         "Le schede dicono quanto si muove di solito un asset il giorno di una notizia: si "
+         "controlla in «Reazione del giorno». Le sezioni numerate sotto riguardano le vecchie "
+         "previsioni sui giorni successivi, ferme da novembre 2026, e la tabella descrittiva. "
          "Il riepilogo distingue previsioni attive, descrizioni e recupero storico. "
          "Nessun asset è promosso automaticamente a affidabile. Sempre-su/sempre-giù "
          "sono controlli sullo stesso campione, non strategie validate. "
@@ -649,6 +739,7 @@ def cmd_scorecard(open_browser: bool = False) -> None:
              "Dettaglio: `forecast_tracking.py audit`.\n")
     L.append("Campioni piccoli, righe correlate e selezione dei casi impediscono di "
              "interpretare differenze di pochi punti come un vantaggio dimostrato.\n")
+    L.extend(sezione_reazione())
     L.append("## 0-bis. Uso e provenienza\n")
     L.append("| Uso / provenienza | Righe mature | Giorni | Hit-rate | N hit | Sempre su | Sempre giù | Copertura | N bande |")
     L.append("|---|---:|---:|---:|---:|---:|---:|---:|---:|")

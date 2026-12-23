@@ -56,8 +56,8 @@ study (`--reaction`: reazione del giorno, già prezzato, seguito a T+1…T+10) �
 → `forecast_tracking.py register` (una scheda ambigua resta fuori, l'invio parte comunque)
 → `render_report.py` → `send_telegram.sh`. Una research indicizzata o versi promossi dopo la consegna rifanno solo le schede di oggi che toccano, sui dati congelati al brief (`run_rianalisi_kb.sh`, vedi routine_giornaliera.md).
 
-Automazione: 8 job launchd `com.riccardo.newsimpact.*` (brief, marketdata-update, daily con
-ritentativi e WatchPaths, scorecard, monthly, indexkb, cpilab, weeklypreview); quelli con un modello lanciano `claude -p`
+Automazione: 8 job launchd `com.riccardo.newsimpact.*` (brief e daily con
+ritentativi, marketdata-update, scorecard, monthly, indexkb, cpilab, weeklypreview); quelli con un modello lanciano `claude -p`
 headless su Opus 5.6. L'anteprima della domenica scrive in `weekly_preview/AAAA-Www/`. Orari e ripristino: [routine_giornaliera.md](references/routine_giornaliera.md).
 
 ## Reference
@@ -77,8 +77,8 @@ headless su Opus 5.6. L'anteprima della domenica scrive in `weekly_preview/AAAA-
 - [quando_si_rompe.md](references/quando_si_rompe.md) — report non uscito, DB vuoto, guasti muti.
 - [routine_giornaliera.md](references/routine_giornaliera.md) — orari, modelli, verifica e
   ricarica dei job.
-- [laboratorio_cpi.md](references/laboratorio_cpi.md) — il laboratorio CPI; mandato in
-  [implementazione_pilota_cpi.md](references/implementazione_pilota_cpi.md).
+- [laboratorio_cpi.md](references/laboratorio_cpi.md), con [mandato](references/implementazione_pilota_cpi.md).
+- [copia_drive.md](references/copia_drive.md) — copia settimanale su Google Drive e ripristino.
 
 ## Vincoli non negoziabili
 

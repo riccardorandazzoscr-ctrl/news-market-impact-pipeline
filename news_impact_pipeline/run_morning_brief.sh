@@ -44,6 +44,12 @@ PROMPT_FILE="$PIPE/news_research_prompt.md"
 CLAUDE=${CLAUDE:-/opt/homebrew/bin/claude}
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
 export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
+source "$PIPE/comune.sh"   # Mac sveglio, avvisi sul telefono, chiave lunga
+# Il brief legge pagine web qualsiasi e gira con bypassPermissions: dei connettori di
+# claude.ai (Gmail, Drive, Notion, Calendar…) può usare solo la ricerca e la lettura di
+# Gmail, per le newsletter FT. È un elenco dei permessi, non dei divieti: un connettore
+# aggiunto domani resta fuori da solo. Agli altri job basta --strict-mcp-config.
+SOLO_GMAIL='{"hooks":{"PreToolUse":[{"matcher":"^mcp__(?!claude_ai_Gmail__(search_threads|get_thread)$).*","hooks":[{"type":"command","command":"echo Connettore non consentito nel briefing. >&2; exit 2"}]}]}}'
 
 mkdir -p "$LOGDIR" "$BRIEF_DIR"
 # Come run_daily_analysis.sh: si può passare una data ISO per rigenerare a mano
@@ -72,6 +78,15 @@ if brief_completo; then
   exit 0
 fi
 
+# Senza rete `claude -p` muore in 3 minuti: si aspetta PRIMA, e fuori dal lock, che
+# altrimenti invecchierebbe oltre i 45 minuti qui sotto. Se non torna si lancia lo stesso:
+# l'errore finisce nel log con la sua causa e il job riprova all'orario dopo.
+if RETE_S=$(/bin/zsh "$PIPE/attendi_rete.sh"); then
+  (( ${RETE_S:-0} > 0 )) && log "RETE: API raggiungibile dopo ${RETE_S}s di attesa."
+else
+  log "WARN: API non raggiungibile dopo ${ATTESA_RETE_MAX:-900}s: lancio comunque."
+fi
+
 LOCK="$LOGDIR/.lock_brief"
 # Un run vero sta sotto RUN_MAX + grazia (~31 min): un lock di oltre 45 minuti è rimasto
 # da un kill -9 o da un Mac spento, e senza questa pulizia il brief uscirebbe in SKIP
@@ -98,6 +113,11 @@ trap '[[ -n "$PID_GUARDIANO" ]] && kill "$PID_GUARDIANO" 2>/dev/null
       fi
       rmdir "$LOCK" 2>/dev/null' EXIT INT TERM
 
+# Durante l'attesa della rete un altro run può averlo già fatto.
+if brief_completo; then
+  log "SKIP: briefing $TODAY già presente e completo."
+  exit 0
+fi
 log "START briefing $TODAY."
 
 if [[ ! -f "$PROMPT_FILE" ]]; then
@@ -120,18 +140,20 @@ title and for the output filename.
 $PROMPT"
 
 # Causa di un guasto: solo le righe di questo tentativo (stesso motivo del run giornaliero).
-LOG_INIZIO=$(( $(wc -l < "$LOG" 2>/dev/null || echo 0) + 1 ))
 nel_tentativo() { tail -n +$LOG_INIZIO "$LOG" 2>/dev/null | grep "$@"; }
-log "Lancio Claude Code headless (model=$MODEL, effort=$EFFORT, tetto ${RUN_MAX}s)."
 cd "$NEWSDIR"
 RAW="$LOGDIR/.raw_brief_${TODAY}.json"
 SCADUTO="$LOGDIR/.timeout_brief_${TODAY}"
-/bin/rm -f "$SCADUTO"
 
+lancia() {
+LOG_INIZIO=$(( $(wc -l < "$LOG" 2>/dev/null || echo 0) + 1 ))
+log "Lancio Claude Code headless (model=$MODEL, effort=$EFFORT, tetto ${RUN_MAX}s)."
+/bin/rm -f "$SCADUTO"
 # Stesso watchdog del run giornaliero (guasto del 2026-08-05): controlla ogni
 # secondo e si spegne da sé appena il figlio finisce, invece di dormire in un
 # colpo solo e restare appeso per mezz'ora dopo ogni run riuscito.
 "$CLAUDE" -p "$PROMPT" --model "$MODEL" --effort "$EFFORT" --permission-mode bypassPermissions \
+  --settings "$SOLO_GMAIL" \
   --output-format json </dev/null > "$RAW" 2>>"$LOG" &
 PID_HEADLESS=$!
 ( trascorso=0
@@ -157,6 +179,18 @@ log "Claude exit code $RC."
 "$PY" "$PIPE/record_claude_usage.py" "$RAW" "$LOG" "$LOGDIR/usage_brief.csv" "$TODAY" brief "$MODEL" \
   || log "WARN: parsing usage fallito."
 rm -f "$RAW"
+}
+lancia
+
+# Login scaduto (23/10, 21/11, 22/11 e 21/12/2026: il 21/11 la giornata è andata persa).
+# La chiave lunga non vede Gmail, quindi non è la prima scelta: il brief esce senza le
+# newsletter FT, che il prompt tratta già come facoltative.
+if ! brief_completo && nel_tentativo -qiE "$ERR_LOGIN" && usa_chiave_lunga; then
+  log "WARN: login Claude rifiutato, riprovo con la chiave lunga (senza le newsletter FT)."
+  touch "$LOCK"   # l'età del lock riparte dal secondo tentativo
+  lancia
+  brief_completo && avvisa "Morning Briefing" "$(unset CLAUDE_CODE_OAUTH_TOKEN; rimedio_login). Il briefing $TODAY è uscito lo stesso, senza le newsletter FT."
+fi
 
 # --- Esito -----------------------------------------------------------------
 # Il segnale di successo NON è l'exit code ma il file pubblicato: il prompt
@@ -167,15 +201,20 @@ if ! brief_completo; then
   MSG="briefing $TODAY NON prodotto (exit $RC)."
   if nel_tentativo -q "TIMEOUT:"; then
     MSG="Claude appeso oltre ${RUN_MAX}s e ucciso dal watchdog: briefing $TODAY non prodotto. Rilancia: run_morning_brief.sh $TODAY"
-  elif nel_tentativo -qi "Invalid authentication\|401\|Not logged in\|Please run /login"; then
-    MSG="login Claude scaduto: esegui 'claude /login'. Briefing $TODAY non prodotto."
+  elif nel_tentativo -qiE "$ERR_LOGIN"; then
+    MSG="$(rimedio_login). Briefing $TODAY non prodotto."
   elif nel_tentativo -qi "session limit\|usage limit"; then
     MSG="limite di sessione Claude: briefing $TODAY non prodotto. Rilancia dopo il reset: run_morning_brief.sh $TODAY"
   elif nel_tentativo -qi "529\|Overloaded\|rate.limit\|500 Internal\|503"; then
     MSG="API sovraccarica (529/5xx): briefing $TODAY non prodotto. Rilancia: run_morning_brief.sh $TODAY"
   fi
+  # Il job riparte agli orari del plist: dirlo evita un rilancio a mano inutile. All'ultimo
+  # il testo cambia, quindi arriva un secondo avviso: quello definitivo.
+  if [[ "$TODAY" == "$(date +%Y-%m-%d)" ]] && (( $(date +%H%M) < ${ULTIMO_TENTATIVO:-1200} )); then
+    MSG="${MSG%% Rilancia*} Riprova da solo fino alle 12:00."
+  fi
   log "ERROR: $MSG"
-  /usr/bin/osascript -e "display notification \"$MSG\" with title \"Morning Briefing\" sound name \"Basso\"" 2>/dev/null
+  avvisa "Morning Briefing" "$MSG"
   exit 1
 fi
 

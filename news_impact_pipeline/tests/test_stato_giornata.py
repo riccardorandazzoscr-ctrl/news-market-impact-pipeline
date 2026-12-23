@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import bootstrap_market_data as bmd
 import diagnosi_serie as ds
 import parse_briefing as pb
+import render_report as rr
 import stato_giornata as sg
 
 GIORNO = "2026-09-16"
@@ -318,6 +319,30 @@ def test_tabella_di_triage_letta_bene():
     verifica({r["chiave"] for r in righe} == {"intl/01", "fin/01"},
              "sezione+numero: 01 intl e 01 fin sono notizie diverse")
     verifica(righe[0]["scheda"] == "news_01.md", "il link alla scheda viene estratto")
+
+
+def test_barre_verticali_nel_testo_non_perdono_la_riga():
+    """|z| (valore assoluto) in una cella: la riga spariva, la giornata risultava
+    INCOMPLETA e il report partiva due volte (25/11, 9/12 e 13/12/2026)."""
+    testa = ("## Triage\n\n"
+             "| # | Sez. | Notizia | Decisione | Tema / Motivazione | Scheda |\n"
+             "|---|------|---------|-----------|--------------------|--------|\n")
+    for cella in ("forza (|z| 0,99) sopra il normale", "|z| 1,2 oggi", "forza |z|", "A|B e |z0|"):
+        righe = sg.righe_triage(testa + f"| 01 | intl | Titolo | ✅ | {cella} | [news_01](news_01.md) |\n")
+        verifica([(r["chiave"], r["decisione"], r["scheda"]) for r in righe]
+                 == [("intl/01", "✅", "news_01.md")], f"riga letta con «{cella}»")
+
+
+def test_il_report_mostra_intera_la_riga_con_le_barre():
+    with tempfile.TemporaryDirectory() as d:
+        g = Path(d)
+        (g / "_index.md").write_text(
+            "# X\n\n## Triage\n\n| # | Sez. | Notizia | Decisione | Tema / Motivazione | Scheda |\n"
+            "|---|---|---|---|---|---|\n"
+            "| 01 | intl | Titolo | ✅ | forza (|z| 0,99) alta | [news_01](news_01.md) |\n", encoding="utf-8")
+        html = rr.render(g, GIORNO).read_text(encoding="utf-8")
+    verifica("forza (|z| 0,99) alta</td>" in html, "la cella resta intera")
+    verifica('href="#doc-news_01"' in html, "il link alla scheda non si perde")
 
 
 if __name__ == "__main__":

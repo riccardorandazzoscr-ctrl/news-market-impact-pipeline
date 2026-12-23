@@ -56,6 +56,8 @@ LOGDIR="$PIPE/logs"
 CLAUDE=${CLAUDE:-/opt/homebrew/bin/claude}
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
 export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
+source "$PIPE/comune.sh"   # Mac sveglio, avvisi sul telefono, chiave lunga
+usa_chiave_lunga   # se c'è: qui i connettori non servono
 
 mkdir -p "$LOGDIR"
 # Data del run: di default oggi. Si può passare una data ISO come primo argomento
@@ -210,8 +212,12 @@ pulisci() {
     /bin/rm -f "$RAW"
   fi
   [[ -n "${SCADUTO:-}" ]]      && /bin/rm -f "$SCADUTO"
-  /bin/rm -f "$LOCK/pid" 2>/dev/null
-  rmdir "$LOCK" 2>/dev/null
+  # Solo il proprio lock: `interrotto` pulisce, avvisa (qualche secondo di rete) ed esce,
+  # e l'uscita ripassa di qui quando il lock può già essere di un altro run.
+  if [[ "$(cat "$LOCK/pid" 2>/dev/null)" == "$$" ]]; then
+    /bin/rm -f "$LOCK/pid"
+    rmdir "$LOCK" 2>/dev/null
+  fi
   return 0
 }
 
@@ -221,7 +227,8 @@ pulisci() {
 # partito. L'unico modo di accorgersene era notare il `.raw_<data>.json` rimasto.
 interrotto() {
   log "ERROR: run $TODAY INTERROTTO dal segnale $1 (analisi non completata). Rilancia: run_daily_analysis.sh $TODAY"
-  /usr/bin/osascript -e "display notification \"run $TODAY interrotto ($1): analisi non completata.\" with title \"News-Impact Pipeline\" sound name \"Basso\"" 2>/dev/null
+  pulisci   # prima il lock: allo spegnimento launchd concede pochi secondi
+  avvisa "News-Impact Pipeline" "run $TODAY interrotto ($1): analisi non completata."
   exit 1
 }
 
@@ -278,7 +285,7 @@ fi
 if [[ "$FASE" == "input_validato" ]]; then
   MSG="briefing $TODAY incompleto dopo ${WAIT_MAX}s ($(conta_story)/$MIN_STORIES notizie): analisi NON eseguita. Controlla il generatore del brief, poi rilancia: run_daily_analysis.sh $TODAY"
   log "ERROR: $MSG"
-  /usr/bin/osascript -e "display notification \"$MSG\" with title \"News-Impact Pipeline\" sound name \"Basso\"" 2>/dev/null
+  avvisa "News-Impact Pipeline" "$MSG"
   exit 1
 fi
 
@@ -312,7 +319,7 @@ if [[ "$FASE" == "dati_pronti" ]]; then
   MSG="prezzi di $TODAY non aggiornati: analisi NON eseguita. Dettaglio: stato_giornata.py --date $TODAY. Ripara i dati (update_market_data.py), poi rilancia: run_daily_analysis.sh $TODAY"
   log "ERROR: $MSG"
   "$PY" "$PIPE/stato_giornata.py" --date "$TODAY" >> "$LOG" 2>&1
-  /usr/bin/osascript -e "display notification \"$MSG\" with title \"News-Impact Pipeline\" sound name \"Basso\"" 2>/dev/null
+  avvisa "News-Impact Pipeline" "$MSG"
   exit 1
 fi
 
@@ -578,7 +585,7 @@ SCADUTO="$LOGDIR/.timeout_${TODAY}"
 # processo addormentato per un'ora dopo OGNI run riuscito.
 # ⚠ Uccide il processo figlio, non tutto il suo albero: in uno script i job non hanno
 # un process group proprio, quindi un kill di gruppo porterebbe via anche noi.
-"$CLAUDE" -p "$PROMPT" --model "$MODEL" --effort "$EFFORT" --permission-mode bypassPermissions \
+"$CLAUDE" -p "$PROMPT" --model "$MODEL" --effort "$EFFORT" --permission-mode bypassPermissions --strict-mcp-config \
   --output-format json </dev/null > "$RAW" 2>>"$LOG" &
 PID_HEADLESS=$!
 ( trascorso=0
@@ -619,15 +626,15 @@ if [[ ! -f "$INDEX" ]]; then
   MSG="run $TODAY FALLITO (exit $RC, _index.md assente)."
   if nel_tentativo -q "TIMEOUT:"; then
     MSG="Claude appeso oltre ${RUN_MAX}s e ucciso dal watchdog senza aver scritto nulla: run $TODAY non prodotto. Rilancia: run_daily_analysis.sh $TODAY"
-  elif nel_tentativo -qi "Invalid authentication\|401\|Not logged in\|Please run /login"; then
-    MSG="login Claude scaduto: esegui 'claude /login'. Run $TODAY non prodotto."
+  elif nel_tentativo -qiE "$ERR_LOGIN"; then
+    MSG="$(rimedio_login). Run $TODAY non prodotto."
   elif nel_tentativo -qi "session limit\|usage limit"; then
     MSG="limite di sessione Claude: run $TODAY non prodotto. Rilancia dopo il reset: run_daily_analysis.sh $TODAY"
   elif nel_tentativo -qi "529\|Overloaded\|rate.limit\|500 Internal\|503"; then
     MSG="API sovraccarica (529/5xx): run $TODAY non prodotto. Rilancia: run_daily_analysis.sh $TODAY"
   fi
   log "ERROR: $MSG"
-  /usr/bin/osascript -e "display notification \"$MSG\" with title \"News-Impact Pipeline\" sound name \"Basso\"" 2>/dev/null
+  avvisa "News-Impact Pipeline" "$MSG"
   # Anche senza analisi, il briefing grezzo va spedito: il 2026-08-24 un 529 ha
   # fatto uscire lo script qui, e il risultato è stato silenzio totale su Telegram
   # (nessun brief, nessuna analisi) — indistinguibile da "il job non è partito".
@@ -659,7 +666,7 @@ print(next(("; ".join(f["note"]) for f in s["fasi"] if f["fase"] == s["fase"]), 
   fi
   log "ERROR: $MSG"
   "$PY" "$PIPE/stato_giornata.py" --date "$TODAY" >> "$LOG" 2>&1
-  /usr/bin/osascript -e "display notification \"$MSG\" with title \"News-Impact Pipeline\" sound name \"Basso\"" 2>/dev/null
+  avvisa "News-Impact Pipeline" "$MSG"
 elif [[ $RC -ne 0 ]]; then
   log "WARN: Claude exit $RC ma triage e schede sono chiusi → procedo comunque con render + invio."
 fi

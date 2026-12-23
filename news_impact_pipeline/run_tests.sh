@@ -9,6 +9,7 @@
 #   ./run_tests.sh watchdog     # solo il tetto di durata e il lock
 #   ./run_tests.sh rianalisi    # solo la rianalisi dopo una research (dati congelati al brief)
 #   ./run_tests.sh analogues    # solo il filtro sotto-tema di analogues.py
+#   ./run_tests.sh copia        # solo la copia settimanale su Google Drive
 #   ./run_tests.sh forecast     # solo ledger delle previsioni (R09)
 #   ./run_tests.sh usage        # solo il parser dei consumi del run headless
 #   ./run_tests.sh prezzi       # solo finestra, stato della barra e diagnosi serie
@@ -78,6 +79,10 @@ run() {   # run <etichetta> <file> [args...] — .py col venv, .sh con zsh
 [ "$FILTRO" = "tutto" ] || [ "$FILTRO" = "forecast" ] && \
   run "forecast — uso dichiarato, scenario, correzioni e valutazione congelata (R09)" \
       tests/test_forecast_tracking.py
+
+[ "$FILTRO" = "tutto" ] || [ "$FILTRO" = "copia" ] && \
+  run "copia — zip settimanale per Google Drive: cosa entra, chiavi, pezzi, ricevuta" \
+      tests/test_copia_archivio.py
 
 [ "$FILTRO" = "tutto" ] || [ "$FILTRO" = "precisione" ] && \
   run "precisione — ingestione, benchmark, cutoff e filtri" tests/test_precisione.py

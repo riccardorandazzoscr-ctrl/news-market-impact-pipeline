@@ -39,12 +39,13 @@ LOGDIR="$PIPE/logs"
 CLAUDE=${CLAUDE:-/opt/homebrew/bin/claude}
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
 export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
+source "$PIPE/comune.sh"   # Mac sveglio, avvisi sul telefono, chiave lunga
+usa_chiave_lunga
 TODAY=$(date +%Y-%m-%d)
 DAY="$DAILY/$TODAY"
 LOG="$LOGDIR/rianalisi-${TODAY}.log"
 
 log() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" >> "$LOG"; }
-avvisa() { /usr/bin/osascript -e "display notification \"$1\" with title \"News-Impact Pipeline\" sound name \"Basso\"" 2>/dev/null; }
 
 MODO=kb
 [[ "${1:-}" == --versi ]] && { MODO=versi; shift; }
@@ -222,11 +223,11 @@ log "Schede: ${(j:, :)CAMBIATE}."
 FASE=$("$PY" "$PIPE/stato_giornata.py" --date "$TODAY" --fase 2>>"$LOG")
 if [[ "$FASE" == "triage_completato" || "$FASE" == "schede_validate" ]]; then
   MSG="rianalisi $TODAY: le schede rifatte non passano la validazione ($FASE). Niente registrazione né invio: stato_giornata.py --date $TODAY"
-  log "ERROR: $MSG"; avvisa "$MSG"; exit 1
+  guasto "News-Impact Pipeline" "$MSG"; exit 1
 fi
 
 "$PY" "$PIPE/forecast_tracking.py" register --date "$TODAY" --revisione "$TAG" >> "$LOG" 2>&1 \
-  || { log "WARN: registrazione $TAG parziale o fallita."; avvisa "rianalisi $TODAY: registrazione previsioni parziale, vedi log"; }
+  || { log "WARN: registrazione $TAG parziale o fallita."; avvisa "News-Impact Pipeline" "rianalisi $TODAY: registrazione previsioni parziale, vedi log"; }
 "$PY" "$PIPE/render_report.py" --date "$TODAY" >> "$LOG" 2>&1 || log "WARN: render_report.py fallito."
 
 # --- Aggiornamento breve su Telegram -----------------------------------------

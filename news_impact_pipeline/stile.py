@@ -113,3 +113,29 @@ if __name__ == "__main__":
     if len(sys.argv) != 3 or sys.argv[1] != "brief":
         sys.exit("uso: stile.py brief FILE")
     print("ristilizzato" if restyle_brief(Path(sys.argv[2])) else "invariato")
+
+
+# --- Barre verticali nel testo delle tabelle --------------------------------
+
+_BARRA = re.compile(r"(?<!\\)\|")
+_BARRA_NEL_TESTO = re.compile(r"(?<=\S)(?<!\\)\||(?<!\\)\|(?=\S)")
+
+
+def ripara_barre(testo: str) -> str:
+    """Le barre di `|z|` (valore assoluto) scritte dentro una cella spezzano la riga: la
+    tabella ha piu' celle dell'intestazione, il triage la perdeva e il report la tagliava.
+    Solo in quelle righe si sfuggono le barre senza spazio da un lato (i separatori veri
+    l'hanno da entrambi), e solo se cosi' il conto delle celle torna."""
+    righe, attese = testo.splitlines(keepends=True), 0
+    for i, riga in enumerate(righe):
+        r = riga.strip()
+        if not r.startswith("|"):
+            attese = 0
+            continue
+        n = len(_BARRA.findall(r))
+        attese = attese or n              # la prima riga della tabella e' l'intestazione
+        if n > attese and r.endswith("|"):
+            nuova = "|" + _BARRA_NEL_TESTO.sub(r"\\|", r[1:-1]) + "|"
+            if len(_BARRA.findall(nuova)) == attese:
+                righe[i] = nuova + riga[len(riga.rstrip()):]
+    return "".join(righe)

@@ -18,6 +18,8 @@ Stato per filone, max 10 righe a filone, file sotto le 100 righe. Ciò che resta
   `update_market_data.py` → `run_daily_analysis.sh`; i job di calendario restano rete di sicurezza.
 - **Deciso (16-17/10)** — briefing: prompt v3.2 solo web (Bigdata tolto: 196 crediti a run), fonti a livelli,
   90-150 parole a notizia. Job su Opus 5.6 (dal 22/12, prima 5.5), analisi su effort high dal 17/10.
+- **Fatto (23/12)** — tutte le 7 proposte dell'audit: ritentativi, avvisi, connettori, sedute mancanti, `|z|`, copia su
+  Drive (`references/copia_drive.md`), reazione nella scorecard, punti base. Chiave annuale attiva: scade a dicembre 2027.
 - **Da verificare** — catena in `logs/brief-*.log` (righe `CATENA:`); riuso schede su un ritentativo vero;
   costo su altri giorni (16/09: $3,10 per 20 notizie/2 schede). Vedi `references/routine_giornaliera.md`.
 

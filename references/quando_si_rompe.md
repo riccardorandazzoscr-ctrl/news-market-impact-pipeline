@@ -11,26 +11,28 @@ giorni, e nessuno se n'è accorto.**
 La pipeline girava benissimo — database, analoghi, indice tutti a posto. A fallire era
 solo la chiamata `claude -p` headless, con `401 Invalid authentication credentials`.
 
-**Causa:** il token OAuth nel Keychain di macOS (voce `Claude Code-credentials`, account
-`riccardo`) era scaduto il 24 giugno, e **nei run launchd headless non si
+**Causa:** il token OAuth nel Keychain di macOS (voce `Claude Code-credentials`) era scaduto il 24 giugno, e **nei run launchd headless non si
 rinnova da solo.**
 
-**Come si risolve:** Riccardo rifà `claude /login` **dal proprio terminale**.
+**Come si risolve:** Riccardo rifà `claude auth login` **dal proprio terminale**. Se il messaggio dice
+invece «chiave lunga rifiutata», è scaduta la chiave annuale: va rifatta come spiegato in
+[routine_giornaliera.md](routine_giornaliera.md#accesso-e-chiave-lunga).
 
 ⚠ **Da dentro una sessione Claude Code il login non si verifica in modo affidabile**:
 la sessione ha `ANTHROPIC_BASE_URL` impostato, quindi usa un percorso di autenticazione
 diverso da quello di launchd. Può sembrare tutto a posto mentre il job automatico è
 fermo.
 
-**Protezioni già applicate a `run_daily_analysis.sh`:**
-1. Se l'uscita è diversa da zero o manca `_index.md` → riga `ERROR` nel log **e notifica
-   sul desktop** (riconosce il 401 e dice di rifare il login). Basta col guasto muto che
-   dura giorni.
+**Protezioni già applicate:**
+1. Se l'uscita è diversa da zero o manca `_index.md` → riga `ERROR` nel log **e avviso sul
+   Mac e su Telegram**, che riconosce l'accesso scaduto e dice cosa rifare. ⚠ I messaggi sono
+   più d'uno: fino al 2026-12-23 «OAuth session expired» non era riconosciuto. L'elenco sta
+   in `ERR_LOGIN` (`comune.sh`), in un posto solo.
 2. Accetta una **data come primo argomento** (`TODAY=${1:-$(date +%Y-%m-%d)}`) per
    recuperare a mano i giorni saltati.
 
-**Se ricapita spesso**, l'opzione strutturale è una API key dedicata passata via
-variabile d'ambiente nel plist: più stabile di OAuth per l'automazione.
+3. Dal 2026-12-23 la **chiave lunga** (un anno, senza API key): il brief ci ripiega da solo,
+   gli altri job la usano sempre.
 
 ## ⚠ Il guasto silenzioso 2: briefing letto a metà (2026-09-07)
 
@@ -235,7 +237,7 @@ news_impact_pipeline/venv/bin/python news_impact_pipeline/update_market_data.py 
 ```
 
 Segnala per ogni ticker: serie ferma (freschezza), interruzioni di più giorni (copertura),
-righe senza prezzo, barre rimaste `provisional` che la fonte non ripubblica. La soglia dei
+singole sedute mancanti negli ultimi dieci giorni (seduta), righe senza prezzo, barre rimaste `provisional` che la fonte non ripubblica. La soglia dei
 buchi è il ponte festivo più lungo che **quel** ticker fa di suo, dedotto dalla sua storia:
 Capodanno giapponese e Natale tedesco non sono buchi.
 
@@ -243,7 +245,23 @@ Una serie scaricata ferma **blocca l'analisi**, tranne i titoli in `POCO_SCAMBIA
 (`diagnosi_serie.py`, oggi `CARB.L`): quelli vengono segnalati nel log ed esclusi dalle
 schede del giorno. Deciso il 2026-12-23, dopo che `CARB.L` da solo aveva fermato tutto.
 
-**Non corregge nulla da solo.** Cosa fare dopo:
+### Una seduta sola che manca (dal 2026-12-23)
+
+Certe mattine Yahoo pubblica la seduta di ieri **senza prezzo**: il 23/09, il 16/12 e il 23/12/2026
+per tutta Wall Street, S&P 500 compreso. Il controllo di allora guardava solo i buchi di più giorni e
+diceva «nessun problema». Ora succedono tre cose, in ordine:
+
+1. `update_market_data.py` prende la chiusura dalla **quotazione** di Yahoo, che di solito ce l'ha già
+   (riga con `source = yfinance-quote`). La barra ufficiale la sostituisce appena esce. ⚠ Funziona solo
+   **prima che quella borsa riapra**: dopo, la quotazione è il prezzo di oggi e non si usa.
+2. Se il prezzo manca ancora, `--check` lo segnala confrontando la serie con il calendario della sua
+   borsa (`CALENDARIO` in `diagnosi_serie.py`). È un avviso, non blocca l'analisi.
+3. Se il buco cade subito prima della seduta di una notizia, la scheda scrive **«non calcolabile»**
+   invece della reazione. Il 21/12 `IEAG.AS` dava −0,14%, ma era il movimento di due sedute.
+
+⚠ Non si controllano Londra e Milano (nessun riferimento affidabile), future, cambi e cripto.
+
+**La diagnosi non corregge nulla da sola.** Cosa fare dopo:
 - serie ferma o riga senza prezzo recente → il normale `update_market_data.py` riscarica
   una finestra che torna indietro fino alla riga rotta (entro 400 giorni) e la riscrive;
 - buco vecchio, o `adj_close` che sembra non riflettere un dividendo → passata profonda

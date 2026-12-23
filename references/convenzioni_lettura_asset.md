@@ -15,6 +15,12 @@ Un selloff obbligazionario globale sincronizzato stampa quindi `^TYX` **positivo
 gli altri **negativi**: è **accordo, non divergenza**. Ogni scheda che ne tocca due
 deve dirlo esplicitamente.
 
+**Unità (dal 2026-12-23).** La reazione di rendimenti e spread si misura in **punti base**, cioè
+in differenza (`PUNTI_BASE` in `event_study.py`). In percentuale lo stesso movimento si gonfia quando
+i tassi partono bassi: la scheda del 21/12 dava ~+14 bp su `^FVX`, la mediana vera è +9,1. La tabella
+«Seguito» resta in % perché la leggono il ledger e il test in corso sulle bande. z, percentili e
+giudizio «più forte / più debole» usano i log-rendimenti e non cambiano.
+
 ## ⚠ Tre asset da leggere come SPREAD, non come livello
 
 Dal 2026-08-29.

@@ -47,7 +47,9 @@ setup() {
   # qui si usa quello VERO, perche' il punto di questa suite e' proprio validarlo
   # sui 145 briefing reali in archivio.
   cp "$PIPE/parse_briefing.py" "$PIPE/stato_giornata.py" "$PIPE/pipeline_tools.py" \
-     "$PIPE/diagnosi_serie.py" "$FPIPE/"
+     "$PIPE/diagnosi_serie.py" "$PIPE/stile.py" "$PIPE/comune.sh" "$FPIPE/"
+  TELEGRAM="$SANDBOX/telegram.txt"; : > "$TELEGRAM"
+  { print -r -- '#!/bin/zsh'; print -r -- "print -r -- \"\$*\" >> '$TELEGRAM'" } > "$FPIPE/send_telegram.sh"
   { print -r -- '#!/bin/zsh'; print -r -- "exec \"$PIPE/venv/bin/python\" \"\$@\"" } > "$FPIPE/venv/bin/python"
   chmod +x "$FPIPE/venv/bin/python"
   # Il wrapper non avvia l'analisi finche' i prezzi del giorno non sono aggiornati
@@ -147,8 +149,19 @@ check "[[ $RC -eq 1 ]]" "esce con codice 1" "rc=$RC"
 check "grep -q 'ERROR' '$LOG'" "logga ERROR"
 check "grep -q 'analisi NON eseguita' '$LOG'" "dice chiaramente cosa non è stato fatto"
 check "grep -q 'run_daily_analysis.sh $GIORNO' '$LOG'" "suggerisce come rilanciare"
+check "grep -q -- '--messaggio.*incompleto' '$TELEGRAM'" "lo dice anche sul telefono" "$(cat $TELEGRAM)"
 check "! grep -q 'PRONTO' '$LOG'" "NON avvia l'analisi sul vuoto"
 check "[[ ! -d '$FPIPE/logs/.lock' ]]" "rilascia il lock anche fallendo"
+teardown
+
+# ---------------------------------------------------------------- 4b. prezzi fermi
+print -- "\n4b. Prezzi non aggiornati oltre l'orario → niente analisi, avviso sul telefono (23/12/2026)"
+setup
+scrivi_brief 20
+/usr/bin/sqlite3 "$FAKE_HOME/Claude/mercati_finanza/market_data/market_data.db" "DELETE FROM prices"
+RC=$(DATI_PRONTI_ENTRO=00:00 run_sut 1 1)
+check "[[ $RC -eq 1 ]]" "esce con codice 1" "rc=$RC"
+check "grep -q -- '--messaggio.*prezzi' '$TELEGRAM'" "avvisa sul telefono" "$(cat $TELEGRAM)"
 teardown
 
 # ------------------------------------------------- 5. forme di incompletezza

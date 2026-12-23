@@ -55,6 +55,7 @@ import numpy as np
 import pandas as pd
 
 from bootstrap_market_data import DB_PATH
+from diagnosi_serie import sedute_mancanti
 
 
 DEFAULT_WINDOWS = [1, 3, 5, 10]
@@ -63,6 +64,11 @@ SAMPLE_SIZE_WARNING_THRESHOLD = 10
 SIGMA_WINDOW = 60          # sedute per la σ dei log-rendimenti giornalieri
 BASELINE_WINDOW = 250      # finestre per il comportamento normale dell'asset
 ANY_DAY_ABS_Z = 0.674      # mediana di |N(0,1)|: la mossa di «un giorno qualsiasi»
+# Rendimenti e spread si leggono in punti base (differenza), non in %: +2% di un tasso
+# all'1% sono 2 punti base, dello stesso tasso al 5% sono 10. Valore = punti base per
+# unita' della serie: i Treasury sono in %, gli spread sono gia' in punti base.
+PUNTI_BASE = {"^TNX": 100, "^FVX": 100, "^TYX": 100,
+              "BTP_BUND_SPREAD": 1, "OAT_BUND_SPREAD": 1, "BONO_BUND_SPREAD": 1}
 
 
 # --- DB lookup -------------------------------------------------------------
@@ -302,9 +308,13 @@ def run_event_study(tickers: list[str], event_dates: list[date],
                 prices = load_price_series(conn, t, use_adj=use_adj).dropna()
                 if as_of is not None:
                     prices = prices[prices.index < pd.Timestamp(as_of)]
+                mancanti = set() if prices.empty else {
+                    date.fromisoformat(d) for d in sedute_mancanti(
+                        conn, t, *(f"{prices.index[i]:%Y-%m-%d}" for i in (0, -1)))}
                 computed["reaction"] = None if computed["is_monthly"] or prices.empty else \
                     reaction_blocks(prices, [pe["anchor_date"] for pe in computed["per_event"]],
-                                    windows, session=session,
+                                    windows, session=session, mancanti=mancanti,
+                                    punti_base=PUNTI_BASE.get(t),
                                     direction=direction if t == direction_reference else None)
             out[t] = computed
     finally:
@@ -344,14 +354,28 @@ def baseline(p: np.ndarray, a: int, h: int, window: int) -> np.ndarray | None:
 
 
 def reaction_blocks(prices: pd.Series, anchors: list[date], windows: list[int],
-                    session: date | None = None, direction: str | None = None) -> dict:
+                    session: date | None = None, direction: str | None = None,
+                    mancanti: set[date] = frozenset(), punti_base: float | None = None) -> dict:
     """Le tre misure del Run 11 per un asset. `prices`: sedute con prezzo valido, già
     tagliate alla data di analisi (nessun prezzo successivo può entrare). `anchors`: le
-    sedute-ancora degli analoghi. `direction` (pos/neg) solo sull'asset di riferimento."""
+    sedute-ancora degli analoghi. `direction` (pos/neg) solo sull'asset di riferimento.
+    `mancanti`: sedute di borsa che la fonte non ha per questo asset. La variazione che ne
+    scavalca una copre due sedute: non e' una reazione, ne' oggi ne' fra gli analoghi.
+    `punti_base` (vedi PUNTI_BASE): R0 esce in punti base invece che in %; z, percentili e
+    giudizio restano sui log-rendimenti."""
     p, idx = prices.to_numpy(), prices.index
+
+    def scavalcate(a: int) -> list[date]:
+        return sorted(d for d in mancanti if a and idx[a - 1].date() < d < idx[a].date())
+
     pos = sorted(a for a in (int(idx.searchsorted(pd.Timestamp(d))) for d in anchors)
                  if a < len(p))
-    rz = [r for r in (reaction(p, a, SIGMA_WINDOW) for a in pos) if r]
+
+    def mossa(a: int) -> tuple[float, float] | None:
+        r = reaction(p, a, SIGMA_WINDOW)
+        return ((p[a] - p[a - 1]) * punti_base, r[1]) if r and punti_base else r
+
+    rz = [r for r in (mossa(a) for a in pos if not scavalcate(a)) if r]
     r0 = pd.Series([r for r, _ in rz], dtype=float)
     z0 = np.array([z for _, z in rz])
 
@@ -363,8 +387,11 @@ def reaction_blocks(prices: pd.Series, anchors: list[date], windows: list[int],
     today = None
     if session is not None:
         a = int(idx.searchsorted(pd.Timestamp(session)))
-        r = reaction(p, a, SIGMA_WINDOW) if a < len(p) and idx[a].date() == session else None
-        if r is None or not len(z0):
+        chiusa = a < len(p) and idx[a].date() == session
+        r = mossa(a) if chiusa else None
+        if chiusa and scavalcate(a):
+            today = {"session": session, "gap": scavalcate(a)}
+        elif r is None or not len(z0):
             today = {"session": session, "missing": True}
         else:
             quota = float((np.abs(z0) <= abs(r[1])).mean())
@@ -388,24 +415,31 @@ def reaction_blocks(prices: pd.Series, anchors: list[date], windows: list[int],
             "r0_p25": float(r0.quantile(0.25)) if len(r0) else None,
             "r0_p75": float(r0.quantile(0.75)) if len(r0) else None,
             "abs_z_median": float(np.median(np.abs(z0))) if len(z0) else None,
-            "coherent": coherent, "today": today,
+            "unita": "bp" if punti_base else "%", "coherent": coherent, "today": today,
             "normal_median": normal, "n_eff": n_eff}
 
 
 def _format_reaction(ticker: str, data: dict, windows: list[int]) -> list[str]:
     """I tre blocchi del Run 11, con le righe di conclusione già pronte da copiare."""
     rx, stats = data["reaction"], data["stats"]
+    # .get: le schede di prova costruite a mano non portano l'unita'
+    in_bp = rx.get("unita") == "bp"
+    mossa = (lambda v: f"{_fmt(v, 1)} bp") if in_bp else (lambda v: f"{_fmt(v)}%")
     coer = f"{rx['coherent'][0]} su {rx['coherent'][1]}" if rx["coherent"] else "—"
     block = [f"### Reazione degli analoghi — `{ticker}` (N={rx['n']}, |z| mediano "
              f"{_fmt(rx['abs_z_median']).lstrip('+')} contro {ANY_DAY_ABS_Z:.2f} di un giorno qualsiasi)\n",
              "| R0 mediana | p25 | p75 | verso coerente |", "|---|---|---|---|",
-             f"| {_fmt(rx['r0_median'])}% | {_fmt(rx['r0_p25'])}% | {_fmt(rx['r0_p75'])}% | {coer} |", ""]
+             f"| {mossa(rx['r0_median'])} | {mossa(rx['r0_p25'])} | {mossa(rx['r0_p75'])} | {coer} |", ""]
     t = rx["today"]
     if t and t.get("missing"):
         block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: non ancora disponibile "
                      f"(nessun prezzo chiuso prima della data di analisi)\n")
+    elif t and t.get("gap"):
+        block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: non calcolabile "
+                     f"(manca il prezzo del {', '.join(map(str, t['gap']))}: la variazione "
+                     f"coprirebbe più di una seduta)\n")
     elif t:
-        block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: {_fmt(t['r0'])}% "
+        block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: {mossa(t['r0'])} "
                      f"(z {_fmt(t['z0'], 1)}), {t['pct_abs']}° percentile in valore assoluto → {t['label']}\n")
         block.append(f"Con il segno: {t['pct_signed']}° percentile fra le reazioni degli analoghi.\n")
 
@@ -422,6 +456,11 @@ def _format_reaction(ticker: str, data: dict, windows: list[int]) -> list[str]:
     block.append("| **N** | " + " | ".join(f"**{stats[w]['N']}**" for w in windows) + " |")
     block.append("| N eff | " + " | ".join(str(rx["n_eff"][w]) for w in windows) + " |")
     block.append("")
+    if in_bp:   # la tabella resta in %: la leggono cosi' il ledger e i test sulle bande
+        bp = {w: [(pe["targets"][w]["target_price"] - pe["anchor_price"]) * PUNTI_BASE[ticker]
+                  for pe in data["per_event"] if w in pe["targets"]] for w in windows}
+        block.append("Mediana in punti base (bp): " + " · ".join(
+            f"T+{w} {_fmt(median(bp[w]) if bp[w] else None, 1)}" for w in windows) + ".\n")
     if 0 < min_N < SAMPLE_SIZE_WARNING_THRESHOLD:
         block.append(f"> ⚠ **INDICATIVE ONLY** — campione N={min_N} < "
                      f"{SAMPLE_SIZE_WARNING_THRESHOLD}. Non trattare come evidenza robusta.")

@@ -109,6 +109,34 @@ class ReazioneDiOggi(unittest.TestCase):
         self.assertIsNone(es.reaction_blocks(s, [giorno(s, 300)], W)["today"])
 
 
+class SedutaMancante(unittest.TestCase):
+    """La seduta prima non c'e' nella fonte: la variazione ne copre due e non e' una reazione.
+    Il caso vero: IEAG.AS senza il 18/12/2026, reazione del 21 calcolata sul 17."""
+
+    def setUp(self):
+        self.s = con_mosse({300: 2.0, 350: -1.0, 400: 4.0, 480: 3.0})
+        self.ancore = [giorno(self.s, i) for i in (300, 350, 400)]
+
+    def senza(self, pos):
+        return self.s.drop(self.s.index[pos]), {giorno(self.s, pos)}
+
+    def test_la_reazione_di_oggi_non_si_calcola(self):
+        s, buco = self.senza(479)
+        b = es.reaction_blocks(s, self.ancore, W, session=giorno(self.s, 480), mancanti=buco)
+        self.assertEqual(b["today"], {"session": giorno(self.s, 480), "gap": [giorno(self.s, 479)]})
+
+    def test_un_buco_altrove_non_la_tocca(self):
+        s, buco = self.senza(470)
+        b = es.reaction_blocks(s, self.ancore, W, session=giorno(self.s, 480), mancanti=buco)
+        self.assertAlmostEqual(b["today"]["r0"], 3.0)
+
+    def test_un_analogo_dopo_un_buco_resta_fuori_dal_campione(self):
+        s, buco = self.senza(399)
+        b = es.reaction_blocks(s, self.ancore, W, mancanti=buco)
+        self.assertEqual(b["n"], 2)
+        self.assertAlmostEqual(b["r0_median"], 0.5)     # +2% e -1%, senza il +4%
+
+
 class SeguitoControIlNormale(unittest.TestCase):
     def test_mediana_normale_sulle_250_finestre_che_finiscono_all_ultima_seduta(self):
         s = series()
@@ -180,10 +208,72 @@ class DaRigaDiComando(unittest.TestCase):
         self.assertEqual(self.studio(self.s, **kw)["AAA"]["reaction"],
                          self.studio(futuro, **kw)["AAA"]["reaction"])
 
+    def test_buco_letto_dal_database_e_detto_nel_blocco(self):
+        # la serie si chiama AAA: borsa americana, calendario di ^GSPC
+        s = self.s.drop(self.s.index[448])
+        db = db_con(s)
+        with sqlite3.connect(db) as conn:
+            conn.executemany("INSERT INTO prices VALUES ('^GSPC', ?, 1, 1)",
+                             [(d.date().isoformat(),) for d in self.s.index])
+        with patch.object(es, "DB_PATH", db):
+            studio = es.run_event_study(["AAA"], self.eventi, W, as_of=self.as_of,
+                                        reaction=True, session=giorno(self.s, 449))
+        md = es.format_markdown(studio, W, detail=False)
+        self.assertIn(f"### Reazione di oggi — `AAA`, seduta {giorno(self.s, 449)}: non calcolabile "
+                      f"(manca il prezzo del {giorno(self.s, 448)}", md)
+        self.assertNotIn("+3.00% (z", md)
+
     def test_seduta_di_reazione_non_ancora_chiusa(self):
         studio = self.studio(self.s, reaction=True, session=self.as_of)
         self.assertTrue(studio["AAA"]["reaction"]["today"]["missing"])
         self.assertIn("non ancora disponibile", es.format_markdown(studio, W, detail=False))
+
+
+class PuntiBase(unittest.TestCase):
+    """Sui rendimenti la variazione percentuale si gonfia quando i tassi partono bassi
+    (scheda del 21/12/2026: circa +14 punti base invece di 9). Si misura la differenza."""
+
+    def setUp(self):
+        # Stessa mossa, +0,10 punti = 10 punti base, da livelli diversi: 1% e 5%.
+        v = np.full(500, 1.0) + np.tile([0.0, 0.001], 250)
+        v[320:] += 4.0
+        for pos in (300, 350, 400):
+            v[pos:] += 0.10 - (v[pos] - v[pos - 1])
+        v[449:] += 0.20 - (v[449] - v[448])
+        self.s = pd.Series(v, index=pd.bdate_range("2020-01-01", periods=500))
+        self.eventi = [giorno(self.s, i) for i in (300, 350, 400)]
+
+    def md(self, ticker, scala=1.0):
+        path = tempfile.NamedTemporaryFile(suffix=".db", delete=False).name
+        with sqlite3.connect(path) as conn:
+            conn.execute("CREATE TABLE prices (ticker TEXT, date TEXT, close REAL, adj_close REAL)")
+            conn.executemany("INSERT INTO prices VALUES (?, ?, ?, ?)",
+                             [(ticker, d.date().isoformat(), v * scala, v * scala) for d, v in self.s.items()])
+        with patch.object(es, "DB_PATH", path):
+            studio = es.run_event_study([ticker], self.eventi, W, as_of=giorno(self.s, 450),
+                                        reaction=True, session=giorno(self.s, 449),
+                                        direction="pos", direction_reference=ticker)
+        return es.format_markdown(studio, W, detail=False)
+
+    def test_la_reazione_di_un_rendimento_e_in_punti_base(self):
+        md = self.md("^TNX")
+        self.assertIn("| +10.0 bp | +10.0 bp | +10.0 bp | 3 su 3 |", md)
+        self.assertIn(f"### Reazione di oggi — `^TNX`, seduta {giorno(self.s, 449)}: +20.0 bp (z ", md)
+
+    def test_uno_spread_e_gia_in_punti_base(self):
+        self.assertIn("| +10.0 bp | +10.0 bp | +10.0 bp | 3 su 3 |", self.md("BTP_BUND_SPREAD", scala=100))
+
+    def test_il_seguito_resta_in_percentuale_con_i_punti_base_sotto(self):
+        # Il ledger e il test pre-registrato delle bande leggono la tabella in percentuale.
+        md = self.md("^TNX")
+        seguito = md.split("### Seguito")[1]
+        self.assertRegex(seguito, r"\| mediana \| [+-][\d.]+% \|")
+        self.assertRegex(seguito, r"Mediana in punti base \(bp\): T\+1 [+-][\d.]+ · T\+3 ")
+
+    def test_gli_altri_asset_non_cambiano(self):
+        md = self.md("AAA")
+        self.assertNotIn(" bp", md)
+        self.assertNotIn("punti base", md)
 
 
 if __name__ == "__main__":

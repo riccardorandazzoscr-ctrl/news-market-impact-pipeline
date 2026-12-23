@@ -57,6 +57,7 @@ import diagnosi_serie as ds
 from parse_briefing import (parse_briefing, briefing_path, impronte,
                             chiave_item, SEZIONE_BREVE)
 from pipeline_tools import DAILY_ANALYSIS_DIR
+from stile import ripara_barre
 
 FASI = ("input_validato", "dati_pronti", "triage_completato",
         "schede_validate", "html_prodotto", "consegna_confermata")
@@ -145,7 +146,7 @@ def righe_triage(testo: str) -> list[dict]:
     Chiave di una notizia = sezione/numero ("intl/01"): il numero da solo si
     ripete fra le due sezioni del briefing e non identifica niente."""
     out = []
-    for riga in _sezione_triage(testo):
+    for riga in _sezione_triage(ripara_barre(testo)):
         if not riga.lstrip().startswith("|"):
             continue
         c = _celle(riga)

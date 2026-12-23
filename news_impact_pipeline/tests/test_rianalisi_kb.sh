@@ -41,6 +41,7 @@ print -r -- "\${1:t} \${*:2}" >> "$CALLS"
 [[ "\${1:t}" == recupero.py && "\$2" == schede ]] && print -r -- "\${FAKE_SCHEDE:-}"
 exit 0
 EOF
+  cp "${SCRIPT:h}/comune.sh" "$FPIPE/"
   print '#!/bin/zsh\nexit 0' > "$FPIPE/attendi_rete.sh"
   print "#!/bin/zsh\nprint -r -- \"\$2\" > $SANDBOX/telegram.txt" > "$FPIPE/send_telegram.sh"
   cat > "$SANDBOX/claude" <<EOF

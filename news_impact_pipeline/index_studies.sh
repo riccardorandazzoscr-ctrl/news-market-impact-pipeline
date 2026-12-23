@@ -28,6 +28,8 @@ LOGDIR="$PIPE/logs"
 CLAUDE="/opt/homebrew/bin/claude"
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
 export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
+source "$PIPE/comune.sh"   # Mac sveglio, avvisi sul telefono, chiave lunga
+usa_chiave_lunga
 
 mkdir -p "$LOGDIR"
 LOG="$LOGDIR/index_studies.log"
@@ -72,7 +74,7 @@ rianalizza() {
 # → al ri-trigger del WatchPath nulla risulta stale → no-op → nessun loop.
 setopt NULL_GLOB
 SCAN_OUT="$( cd "$PIPE" && "$PY" build_catalog.py --scan )" || {
-  log "ERROR: build_catalog --scan fallito."
+  guasto "Indice studi" "build_catalog --scan fallito. Dettaglio: logs/index_studies.log"
   exit 1
 }
 stale=0
@@ -89,7 +91,7 @@ if (( ${#UNINDEXED[@]} == 0 )); then
   if (( stale )); then
     log "Nessuno studio da generare, ma catalog stale → rebuild build_catalog.py."
     ( cd "$PIPE" && "$PY" build_catalog.py ) >> "$LOG" 2>&1 || {
-      log "ERROR: build_catalog fallito."
+      guasto "Indice studi" "catalogo non aggiornato: uno studio ha errori di schema. Dettaglio: logs/index_studies.log"
       exit 1
     }
     log "build_catalog rieseguito. DONE."
@@ -173,7 +175,7 @@ INDEX_MAX=${INDEX_MAX:-3600}
 # 2026-11-25: era l'unico job col modello senza registro dei consumi). Il testo
 # finale lo riporta nel log record_claude_usage.py, come prima.
 RAW="$LOGDIR/.raw_index_$(date +%Y%m%d%H%M%S).json"
-"$CLAUDE" -p "$PROMPT" --model "$MODEL" --permission-mode bypassPermissions \
+"$CLAUDE" -p "$PROMPT" --model "$MODEL" --permission-mode bypassPermissions --strict-mcp-config \
   --output-format json </dev/null > "$RAW" 2>>"$LOG" &
 PID_HEADLESS=$!
 ( t=0; while (( t < INDEX_MAX )); do sleep 1; t=$((t+1)); kill -0 $PID_HEADLESS 2>/dev/null || exit 0; done
@@ -189,7 +191,7 @@ log "Claude exit code $RC."
   "$(date +%Y-%m-%d)" indexkb "$MODEL" || log "WARN: parsing usage fallito."
 /bin/rm -f "$RAW"
 if (( RC != 0 )); then
-  log "ERROR: indicizzazione incompleta."
+  guasto "Indice studi" "indicizzazione incompleta (exit $RC). Dettaglio: logs/index_studies.log"
   exit "$RC"
 fi
 log "DONE."

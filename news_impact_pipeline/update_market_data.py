@@ -17,10 +17,11 @@ Come si esegue a mano (dal Terminale, nella cartella del progetto):
 """
 
 import argparse
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 import sqlite3
 import sys
 import time
+from zoneinfo import ZoneInfo
 
 import yfinance as yf  # il download vero e' download_one; i test fingono yf.download da qui
 
@@ -29,7 +30,7 @@ import yfinance as yf  # il download vero e' download_one; i test fingono yf.dow
 from diagnosi_serie import (LOOKBACK_DEFAULT, PONTE_MASSIMO, Problema,  # noqa: F401
                             salto_normale,
                             diagnostica, stampa_diagnosi)
-from bootstrap_market_data import (ASSETS, DB_PATH, START_DATE,
+from bootstrap_market_data import (ASSETS, DB_PATH, PRICE_INSERT, START_DATE,
                                    create_database, download_one,
                                    populate_assets, store_prices)
 
@@ -100,6 +101,46 @@ def finestra_download(conn, asset, oggi, deep=False):
     return start.isoformat(), motivo
 
 
+def quotazione(ticker):
+    """La quotazione corrente di Yahoo: ultimo prezzo, ora e fuso della borsa."""
+    return yf.Ticker(ticker).get_history_metadata()
+
+
+def chiusura_da_quotazione(conn, ticker, oggi):
+    """Riempie la seduta di ieri quando la fonte la pubblica senza prezzo.
+
+    Il 23/09, il 16/12 e il 23/12/2026 Yahoo dava la barra vuota per tutta Wall Street
+    (e agli ETF europei succede ogni mattina), ma la chiusura era gia' nella quotazione:
+    7318.07 per ^GSPC, identica a quella ufficiale. Si usa SOLO se l'ora della quotazione
+    cade in una seduta chiusa che in archivio non c'e'. A mercato riaperto e' il prezzo di
+    oggi, in un festivo e' una seduta gia' salvata: in entrambi i casi non si scrive nulla.
+    La barra ufficiale la sostituisce appena la fonte la pubblica (finestra sovrapposta).
+
+    Restituisce la data scritta, o None.
+    """
+    def in_archivio(giorno):
+        return conn.execute(
+            "SELECT 1 FROM prices WHERE ticker = ? AND date = ? AND close IS NOT NULL",
+            (ticker, giorno.isoformat())).fetchone()
+
+    ieri = oggi - timedelta(days={0: 3, 6: 2}.get(oggi.weekday(), 1))   # lunedi' e domenica: venerdi'
+    if in_archivio(ieri):
+        return None
+    meta = quotazione(ticker)
+    prezzo, ora, fuso = (meta.get(k) for k in (
+        "regularMarketPrice", "regularMarketTime", "exchangeTimezoneName"))
+    if not (prezzo and ora and fuso):
+        return None
+    seduta = datetime.fromtimestamp(ora, ZoneInfo(fuso)).date()
+    if seduta >= oggi or seduta.weekday() >= 5 or in_archivio(seduta):
+        return None
+    conn.execute(PRICE_INSERT, (ticker, seduta.isoformat(), None, None, None, float(prezzo), float(prezzo),
+                                None, "yfinance-quote", "final",
+                                datetime.now().isoformat(timespec="seconds")))
+    conn.commit()
+    return seduta.isoformat()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--check", action="store_true",
@@ -161,6 +202,15 @@ def main():
                 ultimo_nuovo = df.index.max().strftime("%Y-%m-%d")
                 print(f"  [+] {ticker:<12} {n} righe riscritte da {start} "
                       f"al {ultimo_nuovo} ({motivo})")
+                if a["asset_class"] != "crypto":
+                    # Un extra: se la quotazione cade, i prezzi scaricati restano buoni e
+                    # non e' un errore del ticker (la seduta mancante la segnala la diagnosi).
+                    try:
+                        seduta = chiusura_da_quotazione(conn, ticker, oggi)
+                        if seduta:
+                            print(f"      ({ticker}: chiusura del {seduta} presa dalla quotazione)")
+                    except Exception as e:
+                        print(f"      ({ticker}: quotazione non disponibile: {e})")
             except Exception as e:
                 errori += 1
                 print(f"  [!] {ticker:<12} errore: {e}")

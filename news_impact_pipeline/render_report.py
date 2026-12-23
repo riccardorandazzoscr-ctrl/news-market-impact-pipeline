@@ -27,7 +27,7 @@ from pathlib import Path
 
 import markdown
 
-from stile import REPORT
+from stile import REPORT, ripara_barre
 
 
 DAILY_ANALYSIS_DIR = Path.home() / "Claude" / "mercati_finanza" / "daily_analysis"
@@ -43,7 +43,7 @@ _NEWS_LINK_RE = re.compile(r"\]\((news_\d+)\.md\)")
 def _internal_links(text: str) -> str:
     """Riscrive i link `news_NN.md` del triage in ancore interne alla pagina
     renderizzata: `doc-{stem}` e' l'id di sezione assegnato piu' sotto in `render()`."""
-    return _NEWS_LINK_RE.sub(r"](#doc-\1)", text)
+    return _NEWS_LINK_RE.sub(r"](#doc-\1)", ripara_barre(text))
 
 
 def _first_h1(md_text: str, fallback: str) -> str:

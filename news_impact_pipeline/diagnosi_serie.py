@@ -52,6 +52,33 @@ PONTE_MASSIMO = 9
 # tutta la mattina). Lista scritta a mano di proposito: ogni voce e' una decisione.
 POCO_SCAMBIATI = frozenset({"CARB.L"})
 
+# Il calendario di una borsa, preso da una serie che non salta sedute. Serve a vedere la
+# singola seduta mancante (2026-12-23): il controllo sui ponti lunghi, qui sotto, non puo'.
+# Per l'America due serie, perche' puo' mancare anche l'indice: quel giorno Yahoo non dava
+# ^GSPC ne' gli ETF, e a tradirli era ^TNX. In due anni zero falsi allarmi (misurato).
+# Fuori di proposito: Londra (non abbiamo un suo indice, e i festivi britannici darebbero
+# falsi allarmi), ^MOVE (festivi del mercato obbligazionario), future, cambi e cripto.
+CALENDARIO = {"": ("^GSPC", "^TNX"), "DE": ("^GDAXI",), "AS": ("^STOXX50E",),
+              "T": ("^N225",), "AX": ("^AXJO",)}
+INDICI_USA = frozenset({"^GSPC", "^NDX", "^TNX", "^TYX", "^FVX", "^VIX"})
+
+
+def sedute_mancanti(conn, ticker, da, a):
+    """Le sedute di `ticker` fra `da` (compreso) e `a` (escluso), in AAAA-MM-GG, in cui la
+    sua borsa ha un prezzo e lui no. Lista vuota se la borsa non e' in CALENDARIO."""
+    if any(c in ticker for c in "=-_") or (ticker[0] == "^" and ticker not in INDICI_USA):
+        return []
+    borsa = CALENDARIO.get(ticker.rpartition(".")[2] if "." in ticker else "", ())
+    segni = ",".join("?" * len(borsa))
+    con_prezzo = "(close IS NOT NULL OR adj_close IS NOT NULL)"
+    return [g for (g,) in conn.execute(
+        f"SELECT DISTINCT date FROM prices WHERE ticker IN ({segni}) AND {con_prezzo} "
+        f"AND date >= ? AND date < ? "
+        f"AND date > (SELECT MIN(date) FROM prices WHERE ticker = ?) "
+        f"AND date NOT IN (SELECT date FROM prices WHERE ticker = ? AND {con_prezzo}) "
+        f"ORDER BY date", (*borsa, da, a, ticker, ticker))
+        if date.fromisoformat(g).weekday() < 5]
+
 
 
 def salto_normale(giorni, minimo=5):
@@ -66,8 +93,7 @@ def salto_normale(giorni, minimo=5):
     nasconderebbe da solo.
 
     ⚠ Cosi' tarata, la soglia trova le interruzioni di piu' giorni, non la singola
-    seduta mancante: per quella servirebbe un calendario di borsa vero, che qui
-    non c'e'.
+    seduta mancante: per quella c'e' `sedute_mancanti`.
     """
     salti = [(b - a).days for a, b in zip(giorni, giorni[1:])]
     return max(minimo, max(salti, default=minimo))
@@ -120,6 +146,15 @@ def diagnostica(conn, oggi, anni=2):
             problemi.append(Problema("freschezza", ticker,
                             f"[freschezza] {ticker:<14} fermo al {giorni[-1]} "
                             f"({ritardo}g fa, normale ≤{normale}g)"))
+
+    # Solo gli ultimi giorni: un buco che la fonte non riempie piu' non deve suonare per
+    # sempre. Se tocca una reazione lo dice event_study.py nella scheda.
+    recente = (oggi - timedelta(days=LOOKBACK_DEFAULT)).isoformat()
+    for ticker in tickers:
+        mancano = sedute_mancanti(conn, ticker, recente, oggi.isoformat())
+        if mancano:
+            problemi.append(Problema("seduta", ticker,
+                            f"[seduta]     {ticker:<14} manca {', '.join(mancano)}"))
 
     # Il giro sopra parte da `prices`: un ticker del registro senza nemmeno una riga
     # (simbolo Yahoo sbagliato, download mai riuscito) non lo vedeva nessuno, e il

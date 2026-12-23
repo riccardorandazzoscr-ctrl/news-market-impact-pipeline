@@ -16,6 +16,10 @@
 #   6. catena — dopo DONE: prezzi, poi analisi, in quest'ordine; mai su brief fallito
 #      o su una data passata
 #   7. attendi_rete.sh — esce 0 se l'host risponde, 1 se non risponde entro il tetto
+#   8. login scaduto — con la chiave lunga in .env riprova, senza lo dice
+#   9. avviso sul telefono — un guasto arriva su Telegram, una volta al giorno
+#  10. connettori — il brief può usare solo la ricerca e la lettura di Gmail
+#  11. orari — il job riprova da solo durante la mattina
 #
 # Non distruttivo: tutto dentro una HOME finta in una cartella temporanea.
 
@@ -56,6 +60,9 @@ setup() {
   cp "$PIPE/news_research_prompt.md" "$FPIPE/news_research_prompt.md"
   cp "$PIPE/record_claude_usage.py" "$FPIPE/record_claude_usage.py"
   cp "$PIPE/parse_briefing.py" "$FPIPE/parse_briefing.py"
+  cp "$PIPE/comune.sh" "$PIPE/attendi_rete.sh" "$FPIPE/"
+  TELEGRAM="$SANDBOX/telegram.txt"; : > "$TELEGRAM"
+  { print -r -- '#!/bin/zsh'; print -r -- "print -r -- \"\$*\" >> '$TELEGRAM'" } > "$FPIPE/send_telegram.sh"
   # Il venv finto passa al python del venv vero: il parser del brief vuole bs4.
   { print -r -- '#!/bin/zsh'; print -r -- "exec '$PIPE/venv/bin/python' \"\$@\"" } > "$FPIPE/venv/bin/python"
   chmod +x "$FPIPE/venv/bin/python"
@@ -66,6 +73,12 @@ setup() {
 #!/bin/zsh
 # l'ultimo argomento non-flag dopo -p è il prompt
 print -r -- "$2" > "$FAKE_VISTO"
+print -r -- "chiave=${CLAUDE_CODE_OAUTH_TOKEN:-nessuna}" >> "$FAKE_VISTO.lanci"
+print -r -- "$*" > "$FAKE_VISTO.args"
+if [[ -n "${FAKE_SCADUTO:-}" && -z "${CLAUDE_CODE_OAUTH_TOKEN:-}" ]]; then
+  print -r -- '{"result":"Failed to authenticate: OAuth session expired and could not be refreshed","is_error":true,"num_turns":1,"total_cost_usd":0,"duration_ms":10,"usage":{}}'
+  exit 1
+fi
 if [[ -n "${FAKE_PUBBLICA:-}" ]]; then
   { print -r -- "<html><body>"
     for i in 1 2 3; do
@@ -82,7 +95,9 @@ FAKE
 teardown() { [[ -n "${SANDBOX:-}" ]] && rm -rf "$SANDBOX"; }
 
 esegui() {
-  ( HOME="$FAKE_HOME" CLAUDE="$SANDBOX/claude_finto" \
+  ( unset CLAUDE_CODE_OAUTH_TOKEN
+    HOME="$FAKE_HOME" CLAUDE="$SANDBOX/claude_finto" \
+    RETE_URL="${RETE_URL:-file:///etc/hosts}" FAKE_SCADUTO="${FAKE_SCADUTO:-}" \
     FAKE_VISTO="$VISTO" FAKE_BRIEF="$BRIEF" \
     FAKE_PUBBLICA="${1:-}" FAKE_RC="${2:-0}" CATENA="${CATENA:-0}" \
     /bin/zsh "$FPIPE/run.sh" "${3:-$GIORNO}" >/dev/null 2>&1 )
@@ -173,7 +188,6 @@ OGGI=$(date +%Y-%m-%d)
 setup_catena() {
   setup
   ORDINE="$SANDBOX/ordine.txt"; : > "$ORDINE"
-  cp "$PIPE/attendi_rete.sh" "$FPIPE/attendi_rete.sh"
   print -r -- "open('$ORDINE','a').write('prezzi\n')" > "$FPIPE/update_market_data.py"
   print -r -- "$1" >> "$FPIPE/update_market_data.py"
   { print -r -- '#!/bin/zsh'; print -r -- "print -r -- \"analisi \$1\" >> '$ORDINE'" } > "$FPIPE/run_daily_analysis.sh"
@@ -220,6 +234,70 @@ INIZIO=$SECONDS
 RETE_URL=http://127.0.0.1:9 ATTESA_RETE_MAX=2 ATTESA_RETE_STEP=1 /bin/zsh "$R" >/dev/null; RC=$?
 check "[[ $RC -eq 1 ]]" "host irraggiungibile: exit 1 allo scadere del tetto" "rc=$RC"
 check "(( SECONDS - INIZIO >= 2 && SECONDS - INIZIO < 10 ))" "ha davvero aspettato, ma non oltre il tetto" "$((SECONDS-INIZIO))s"
+
+print -- "\n8. Login scaduto: la chiave lunga di .env salva la mattina"
+setup
+RC=$(FAKE_SCADUTO=1 esegui pubblica)
+check "[[ $RC -ne 0 ]]" "senza chiave: fallisce" "rc=$RC"
+check "[[ \$(wc -l < '$VISTO.lanci') -eq 1 ]]" "e non riprova a vuoto" "$(cat $VISTO.lanci)"
+check "grep -q 'ERROR: login Claude scaduto' '$LOG'" "dice che è il login, non un guasto generico" "$(grep ERROR $LOG)"
+teardown
+setup
+print -r -- "CLAUDE_CODE_OAUTH_TOKEN=vecchia" > "$FAKE_HOME/Claude/.env"
+print -r -- "CLAUDE_CODE_OAUTH_TOKEN=prova-123" >> "$FAKE_HOME/Claude/.env"
+RC=$(FAKE_SCADUTO=1 esegui pubblica)
+check "[[ $RC -eq 0 && -f '$BRIEF' ]]" "con la chiave: il briefing esce lo stesso" "rc=$RC"
+check "[[ \$(tr '\n' ' ' < '$VISTO.lanci') == 'chiave=nessuna chiave=prova-123 ' ]]" \
+      "prima il login normale (serve per Gmail), poi l'ultima chiave scritta" "$(cat $VISTO.lanci)"
+check "! grep -q 'prova-123' '$LOG'" "la chiave non finisce nel log"
+teardown
+setup
+print -r -- "CLAUDE_CODE_OAUTH_TOKEN=prova-123" > "$FAKE_HOME/Claude/.env"
+RC=$(esegui "" 0)
+check "[[ \$(wc -l < '$VISTO.lanci') -eq 1 ]]" "un fallimento che non è il login non si ripaga due volte" "$(cat $VISTO.lanci)"
+teardown
+
+print -- "\n9. Il guasto arriva sul telefono, una volta sola"
+setup
+esegui "" 0 >/dev/null; esegui "" 0 >/dev/null
+check "[[ \$(grep -c -- '--messaggio' '$TELEGRAM') -eq 1 ]]" "due tentativi falliti uguali → un messaggio" "$(cat $TELEGRAM)"
+check "grep -q 'NON prodotto' '$TELEGRAM'" "il messaggio dice cosa manca" "$(cat $TELEGRAM)"
+teardown
+setup
+GIORNO=$(date +%Y-%m-%d); LOG="$FPIPE/logs/brief-${GIORNO}.log"   # solo oggi il job riprova
+ULTIMO_TENTATIVO=2400 esegui "" 0 >/dev/null
+check "grep -q 'Riprova da solo' '$TELEGRAM'" "prima dell'ultimo orario: dice che riprova da solo" "$(cat $TELEGRAM)"
+: > "$TELEGRAM"; ULTIMO_TENTATIVO=0 esegui "" 0 >/dev/null
+check "grep -q 'NON prodotto' '$TELEGRAM' && ! grep -q 'Riprova da solo' '$TELEGRAM'" \
+      "dopo l'ultimo: arriva l'avviso definitivo" "$(cat $TELEGRAM)"
+teardown
+setup
+RC=$(esegui pubblica)
+check "[[ ! -s '$TELEGRAM' ]]" "a briefing riuscito nessun avviso" "$(cat $TELEGRAM)"
+teardown
+
+print -- "\n10. Rete e connettori prima del lancio"
+setup
+RC=$(ATTESA_RETE_MAX=1 ATTESA_RETE_STEP=1 RETE_URL=http://127.0.0.1:9 esegui pubblica)
+check "awk '/API non raggiungibile/{a=NR} /Lancio Claude/{b=NR} END{exit !(a && b && a<b)}' '$LOG'" \
+      "aspetta la rete PRIMA di lanciare il modello" "$(cat $LOG)"
+MATCHER=$(grep -o '"matcher":"[^"]*"' "$VISTO.args" | cut -d'"' -f4)
+passa() { "$PIPE/venv/bin/python" -c 'import re,sys; sys.exit(0 if re.search(sys.argv[1], sys.argv[2]) else 1)' "$MATCHER" "$1" }
+check "[[ -n '$MATCHER' ]]" "il lancio porta con sé il blocco dei connettori" "$(cat $VISTO.args | tail -c 400)"
+for T in mcp__claude_ai_Gmail__send_message mcp__claude_ai_Gmail__trash_thread mcp__claude_ai_Gmail__get_thread_x \
+         mcp__claude_ai_Google_Drive__share_file mcp__claude_ai_Notion__notion-delete-pages mcp__nuovo__qualsiasi; do
+  check "passa $T" "bloccato: $T"
+done
+for T in mcp__claude_ai_Gmail__search_threads mcp__claude_ai_Gmail__get_thread Bash WebSearch Agent Write; do
+  check "! passa $T" "permesso: $T"
+done
+teardown
+
+print -- "\n11. Orari del job"
+ORE=$(/usr/bin/plutil -extract StartCalendarInterval json -o - "$PIPE/launchd/com.riccardo.newsimpact.brief.plist" \
+      | "$PIPE/venv/bin/python" -c 'import json,sys; d=json.load(sys.stdin); d=d if isinstance(d,list) else [d]; print(" ".join("%02d:%02d"%(x["Hour"],x["Minute"]) for x in d))')
+check "[[ '$ORE' == 07:40* ]]" "il primo tentativo resta alle 07:40" "$ORE"
+check "(( $(print -r -- $ORE | wc -w) >= 4 ))" "almeno altri tre tentativi in mattinata" "$ORE"
 
 print -- "\n$(printf '=%.0s' {1..60})"
 print -r -- "morning brief: $PASS passati, $FAIL falliti"

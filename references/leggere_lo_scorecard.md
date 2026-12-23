@@ -12,6 +12,12 @@ Controllo di completezza: `news_impact_pipeline/venv/bin/python
 news_impact_pipeline/forecast_tracking.py audit` dalla root del progetto.
 Non usare le conclusioni e le liste storiche sotto come regole attuali.
 
+**Dal 23 dicembre 2026 la sezione che conta è «Reazione del giorno»**: quante volte la mossa del giorno
+della notizia cade nella fascia centrale p25–p75 degli analoghi. Va confrontata con la colonna
+**Attesa**, non con il 50%: fra N episodi la fascia copre in media 0,5·(N−1)/(N+1), cioè 40% con N=9.
+Prima lettura (164 reazioni, 28 giorni): 34% contro 38% attesi, intervallo 19–52. Quindi **non c'è prova**
+che le fasce siano troppo strette: sono larghe quanto pochi analoghi permettono.
+
 Dal 12 novembre 2026 (Run 11d) le schede non leggono più la scorecard: la tabella del
 seguito è sempre `[descrittiva]` e la 5-bis non riceve righe nuove. Le percentuali della
 5-bis portano l'intervallo di Wilson sui giorni unici. Il perché: `PIANO_REVISIONE_PIPELINE.md`,

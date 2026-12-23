@@ -13,15 +13,18 @@
 
     <!-- Ogni giorno alle 07:40 (ora locale del Mac): 35 minuti prima
          dell'analisi delle 08:15 (spostato da 07:30 il 2026-09-16 per
-         ridurre la distanza fra brief e analisi).
+         ridurre la distanza fra brief e analisi). Gli altri orari sono
+         ritentativi (2026-12-23): con una prova sola, un blip di rete o di
+         accesso costava la giornata finché qualcuno non rilanciava a mano.
          Idempotente: se il briefing di oggi c'è già ed è completo, esce. -->
     <key>StartCalendarInterval</key>
-    <dict>
-        <key>Hour</key>
-        <integer>7</integer>
-        <key>Minute</key>
-        <integer>40</integer>
-    </dict>
+    <array>
+        <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>40</integer></dict>
+        <dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>20</integer></dict>
+        <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+        <dict><key>Hour</key><integer>10</integer><key>Minute</key><integer>0</integer></dict>
+        <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>0</integer></dict>
+    </array>
 
     <!-- Non eseguire al caricamento del plist (evita run a sorpresa) -->
     <key>RunAtLoad</key>

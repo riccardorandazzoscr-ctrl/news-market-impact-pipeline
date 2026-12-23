@@ -19,6 +19,8 @@ LOGDIR="$PIPE/logs"
 CLAUDE="/opt/homebrew/bin/claude"
 export CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1   # mai l'advisor nei job (2026-11-25): stesso modello del run, ~$1-1,5 a chiamata
 export EFFORT_AUTO=0   # l'effort lo decide lo script, non il mod effort-optimizer (2026-12-22)
+source "$PIPE/comune.sh"   # Mac sveglio, avvisi sul telefono, chiave lunga
+usa_chiave_lunga
 mkdir -p "$LOGDIR"
 
 MONDAY=$("$PY" "$WP" target-week) || exit 1
@@ -65,7 +67,7 @@ fi
 
 cd "$NEWSDIR"
 "$PY" "$WP" build --week-of "$(date -j -v-1d -f %Y-%m-%d "$MONDAY" +%Y-%m-%d)" \
-  --as-of "$(date +%Y-%m-%d)" >> "$LOG" 2>&1 || { log "ERROR: build fallita."; exit 1; }
+  --as-of "$(date +%Y-%m-%d)" >> "$LOG" 2>&1 || { guasto "Anteprima settimanale" "$WEEK: tabelle non prodotte. Dettaglio: logs/weeklypreview-$WEEK.log"; exit 1; }
 
 N_OK=$("$PY" -c "import json; print(sum(e['status']=='ok' for e in json.load(open('$WEEKDIR/tabelle.json'))['events']))")
 N_ALL=$("$PY" -c "import json; print(len(json.load(open('$WEEKDIR/tabelle.json'))['events']))")
@@ -75,7 +77,7 @@ if (( N_OK > 0 )); then
     "$PIPE/weekly_preview_prompt.md" | sed "s|{{WEEK_DIR}}|$WEEKDIR|g")
   RAW="$LOGDIR/.raw_weeklypreview_${WEEK}.json"
   rm -f "$WEEKDIR/testo.md"
-  "$CLAUDE" -p "$PROMPT" --model "$MODEL" --permission-mode bypassPermissions \
+  "$CLAUDE" -p "$PROMPT" --model "$MODEL" --permission-mode bypassPermissions --strict-mcp-config \
     --output-format json </dev/null > "$RAW" 2>>"$LOG"
   log "Claude exit code $?."
   "$PY" "$PIPE/record_claude_usage.py" "$RAW" "$LOG" "$LOGDIR/usage_weeklypreview.csv" \
@@ -89,7 +91,7 @@ fi
 
 # Grafici deterministici (nessun modello): prima del render, che li incorpora nell'HTML.
 "$PY" "$WP" charts "$WEEKDIR" >> "$LOG" 2>&1 || log "WARN: grafici non prodotti, il report esce senza."
-"$PY" "$WP" render "$WEEKDIR" >> "$LOG" 2>&1 || { log "ERROR: render fallito."; exit 1; }
+"$PY" "$WP" render "$WEEKDIR" >> "$LOG" 2>&1 || { guasto "Anteprima settimanale" "$WEEK: HTML non prodotto. Dettaglio: logs/weeklypreview-$WEEK.log"; exit 1; }
 CAPTION="Anteprima $WEEK: $N_ALL eventi, $N_OK con analoghi$NOTA"
 if tg_ok "$("${CURL[@]}" -F chat_id="${TELEGRAM_CHAT_ID:-}" -F "document=@$WEEKDIR/anteprima.html;filename=anteprima-$WEEK.html" \
      -F caption="$CAPTION" "$API/sendDocument")"; then

@@ -193,7 +193,9 @@ venv/bin/python event_study.py --ticker 'T1' --events <date CSV> --as-of AAAA-MM
    «Reazione degli analoghi» è la distribuzione attesa della reazione (con due pool,
    `--direction pos` e `neg`, i due rami «se sopra le attese / se sotto»). Se il
    blocco «Reazione di oggi» dice «non ancora disponibile», quell'asset non aveva
-   una chiusura in quella seduta: non sostituirla con un'altra data.
+   una chiusura in quella seduta: non sostituirla con un'altra data. Se dice «non
+   calcolabile», alla fonte manca la seduta prima: riporta la frase com'è e non
+   calcolare il numero a mano, coprirebbe due sedute.
 
    Se devi potare il pool o capire un outlier, usa il comando 5b. Poi scrivi la
    scheda **completa in un passaggio** — blocchi e sezioni qualitative insieme
@@ -241,6 +243,11 @@ venv/bin/python event_study.py --ticker 'T1' --events <date CSV> --as-of AAAA-MM
    selloff); `IGLT.L`, `1482.T`, `VGB.AX`, `EXX6.DE`, `IEF` sono **prezzi** (scendono
    nel selloff). In un selloff globale la tabella mostra i primi positivi e i secondi
    negativi: è coerenza, non divergenza — va detto esplicitamente nella scheda.
+
+   ⚠ **Rendimenti e spread in punti base.** Su `^TNX`, `^FVX`, `^TYX` e sugli spread
+   sovrani il tool stampa la reazione già in punti base (`bp`), e sotto il «Seguito» la
+   mediana in bp. Nella prosa usa quei numeri: non convertire a mano le percentuali della
+   tabella «Seguito», si gonfiano per gli episodi partiti da tassi bassi.
 
 4. **Sintesi di sessione.** In coda a `_index.md`, compila la sezione "Sintesi di
    sessione": temi dominanti del giorno, letture trasversali, lacune KB emerse.

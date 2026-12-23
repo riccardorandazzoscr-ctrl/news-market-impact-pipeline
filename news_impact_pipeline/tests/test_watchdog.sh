@@ -118,6 +118,7 @@ case "$*" in
 esac
 exit 0
 PYSTUB
+  cp "$PIPE/comune.sh" "$FPIPE/"
   cat > "$FPIPE/index_studies.sh" <<'IDX'
 #!/bin/zsh
 exit 0
@@ -253,6 +254,25 @@ check "grep -q 'ERROR' '$LOG'" "la segna come ERROR"
 check "! vivo" "si porta dietro il processo claude invece di lasciarlo orfano"
 check "[[ ! -d '$LOCK' ]]" "rilascia comunque il lock"
 check "[[ ! -e '$RAW' ]]" "non lascia il .raw indietro (era l'impronta dell'11/09)"
+teardown
+
+# --------------------- 4b. l'avviso di un run interrotto dura qualche secondo
+print -- "\n4b. Un altro run parte mentre quello interrotto sta avvisando → il suo lock resta"
+setup
+# Il finto Telegram fa da "altro run": prende il lock appena l'interrotto lo lascia.
+{ print -r -- '#!/bin/zsh'
+  print -r -- "mkdir '$LOCK' && print -r -- $$ > '$LOCK/pid'"; } > "$FPIPE/send_telegram.sh"
+scrivi_index scheletro
+( HOME="$FAKE_HOME" CLAUDE="$SANDBOX/claude_finto" \
+  RUN_MAX=60 RUN_KILL_GRACE=2 WAIT_MAX=1 WAIT_STEP=1 \
+  FAKE_PIDFILE="$PIDFILE" FAKE_DAILY="$DAILY" FAKE_GIORNO="$GIORNO" \
+  FAKE_SLEEP=60 FAKE_INDEX="$SANDBOX/scheletro.md" FAKE_SCHEDE=2 \
+  /bin/zsh "$SCRIPT" "$GIORNO" >/dev/null 2>&1 ) &
+SUT=$!
+for _ in {1..40}; do vivo && break; sleep 0.25; done   # aspetta che claude sia partito
+kill -TERM "$SUT" 2>/dev/null
+wait "$SUT" 2>/dev/null
+check "[[ \$(cat '$LOCK/pid' 2>/dev/null) == $$ ]]" "l'uscita dell'interrotto non toglie il lock dell'altro" "$(ls -la $LOCK 2>&1)"
 teardown
 
 # ------------------------------------------------------------ 5. lock di un morto

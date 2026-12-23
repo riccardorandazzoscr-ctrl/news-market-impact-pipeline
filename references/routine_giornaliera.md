@@ -5,13 +5,13 @@ basta che il Mac sia sveglio. Se era spento all'ora prevista, `launchd` coalizza
 l'evento e lo esegue al risveglio — gli script sono idempotenti, quindi un run
 in ritardo non produce doppioni.
 
-I tre job che usano un modello lanciano `claude -p` **headless** con
+I job che usano un modello lanciano `claude -p` **headless** con
 `--permission-mode bypassPermissions`. Nessuna API key: l'autenticazione è quella
-dell'abbonamento Claude, la stessa della CLI interattiva.
+dell'abbonamento Claude (vedi [Accesso](#accesso-e-chiave-lunga)).
 
 | Fase | Orario Europe/Rome | Job launchd | Script | Modello |
 |---|---|---|---|---|
-| Morning briefing | 07:40 ogni giorno | `…newsimpact.brief` | `run_morning_brief.sh` | Opus 5.6, effort medium (ricerca web) |
+| Morning briefing | 07:40, ritentativi 08:20, 09:00, 10:00 e 12:00 | `…newsimpact.brief` | `run_morning_brief.sh` | Opus 5.6, effort medium (ricerca web) |
 | Prezzi | 08:00 ogni giorno | `…newsimpact.marketdata-update` | `update_market_data.py` | Nessuno: Python deterministico |
 | Analisi | 08:15, ritentativi 09:15 e 10:15 | `…newsimpact.daily` | `run_daily_analysis.sh` | Opus 5.6, effort high |
 | Indicizzazione KB | a ogni modifica di `knowledge_base/` | `…newsimpact.indexkb` | `index_studies.sh` | Opus 5.6 |
@@ -29,6 +29,10 @@ da solo: `attendi_rete.sh` (aspetta che l'API risponda, tetto 900 s), poi `updat
 10:15) restano come rete di sicurezza e sono idempotenti. La catena si salta se il brief non è stato prodotto
 o se si rilancia una data passata; `CATENA=0` la spegne. Anche `run_daily_analysis.sh` chiama
 `attendi_rete.sh` prima di lanciare Claude. Nel log del brief: righe `CATENA:`.
+
+**Il brief riprova da solo (dal 2026-12-23).** Prima di lanciare il modello aspetta la rete
+(`attendi_rete.sh`, tetto 900 s) e, se fallisce, riparte all'orario dopo: con il briefing già pubblicato
+esce subito. Quando riesce, anche a mezzogiorno, lancia la catena come sempre.
 
 Il job `daily` non ha più `WatchPaths` (tolto il 2026-11-12): scattava al primo salvataggio del
 file, mentre il modello del brief lo ritoccava ancora, e l'analisi lavorava su un testo poi cambiato.
@@ -64,6 +68,46 @@ mostrava "disabilitato". Finiva in ~2 minuti, quindi dal 1/10 pubblicava sempre 
 scartava la propria bozza ("another run wrote…" nel log del brief). Spenta il 16/10. Se quella
 frase ricompare nel log, cercare un altro produttore fra le routine claude.ai
 (`RemoteTrigger list`) prima di toccare lo script.
+
+## Accesso e chiave lunga
+
+Il login normale (`claude auth login`) scade e nei job headless a volte non si rinnova: fra ottobre e
+dicembre 2026 è successo quattro volte. Il rimedio è una chiave che dura **un anno**, legata
+all'abbonamento e non a una API key. La genera Riccardo dal suo Terminale e sta in `~/Claude/.env`, alla
+riga `CLAUDE_CODE_OAUTH_TOKEN=`: mai in un plist né nel repo, che è pubblico.
+
+```bash
+claude setup-token
+```
+
+```bash
+read -rs "T?Incolla la chiave e premi Invio: "; echo; if [[ -n "$T" ]]; then print -r -- "CLAUDE_CODE_OAUTH_TOKEN=$T" >> ~/Claude/.env && chmod 600 ~/Claude/.env && echo "chiave salvata"; else echo "niente da salvare"; fi; unset T
+```
+
+```bash
+K=$(grep '^CLAUDE_CODE_OAUTH_TOKEN=' ~/Claude/.env | tail -1 | cut -d= -f2-); if [[ -n "$K" ]]; then CLAUDE_CODE_OAUTH_TOKEN="$K" claude -p "Rispondi solo: la chiave funziona" --model haiku; else echo "chiave assente"; fi; unset K
+```
+
+Se la prova fallisce, di solito la chiave è stata copiata a metà perché nel Terminale andava a capo: allargare
+la finestra e rifare i tre passi. Vale l'ultima riga scritta, quindi il rinnovo è lo stesso comando. Con la chiave i connettori di claude.ai
+non si vedono. Per questo **tutti i job la usano sempre, tranne il brief**, che prova prima il login
+normale (gli serve Gmail per le newsletter FT) e passa alla chiave solo se il login è rifiutato: quel
+giorno il briefing esce senza FT e arriva un avviso. Senza chiave tutto funziona come prima.
+
+## Cosa possono toccare i job
+
+`bypassPermissions` significa che nessuno chiede conferma, quindi si toglie a monte ciò che non serve
+(dal 2026-12-23). Analisi, rianalisi, indice, mensile e settimanale girano con `--strict-mcp-config`:
+zero connettori. Il brief legge pagine web qualsiasi e può usare solo la **ricerca e la lettura di Gmail**
+(`SOLO_GMAIL` in `run_morning_brief.sh`): è un elenco dei permessi, quindi un connettore aggiunto domani
+resta fuori da solo. Lo tengono fermo `tests/test_no_advisor.py` e `tests/test_morning_brief.sh`.
+
+## Mac sveglio e avvisi
+
+`comune.sh`, caricato da tutti i job in shell, tiene sveglio il Mac finché il job lavora (`caffeinate`).
+Non basta a **coperchio chiuso**, e non sveglia un Mac che dorme già. La sua funzione `avvisa` manda ogni
+blocco sul Mac **e su Telegram**, lo stesso testo una volta al giorno (registro: `logs/avvisi_inviati.txt`).
+Quello del brief dice se il job riprova da solo; se fallisce anche alle 12:00 ne arriva uno definitivo.
 
 ## Rianalisi dopo una research (dal 2026-11-01)
 
