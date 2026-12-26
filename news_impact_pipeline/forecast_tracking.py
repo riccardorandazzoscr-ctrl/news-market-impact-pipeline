@@ -77,6 +77,7 @@ import markdown
 
 from bootstrap_market_data import DB_PATH
 from event_study import compute_returns, load_price_series
+import revisione_caso
 from render_report import CSS, MD_EXTENSIONS
 
 
@@ -740,6 +741,7 @@ def cmd_scorecard(open_browser: bool = False) -> None:
     L.append("Campioni piccoli, righe correlate e selezione dei casi impediscono di "
              "interpretare differenze di pochi punti come un vantaggio dimostrato.\n")
     L.extend(sezione_reazione())
+    L.extend(revisione_caso.sezione(discover_cards()))
     L.append("## 0-bis. Uso e provenienza\n")
     L.append("| Uso / provenienza | Righe mature | Giorni | Hit-rate | N hit | Sempre su | Sempre giù | Copertura | N bande |")
     L.append("|---|---:|---:|---:|---:|---:|---:|---:|---:|")

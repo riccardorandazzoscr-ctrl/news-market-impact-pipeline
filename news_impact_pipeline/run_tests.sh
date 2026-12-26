@@ -15,6 +15,7 @@
 #   ./run_tests.sh prezzi       # solo finestra, stato della barra e diagnosi serie
 #   ./run_tests.sh brief        # solo il job che produce il briefing (07:40)
 #   ./run_tests.sh quant        # solo il Run 11: definizioni del protocollo e replay esplorativo
+#   ./run_tests.sh caso         # solo il confronto degli analoghi con date a caso
 #   ./run_tests.sh anteprima    # solo l'anteprima settimanale dal calendario
 #
 # I test sono NON distruttivi: leggono il DB e lanciano i tool in sola lettura.
@@ -42,6 +43,9 @@ run() {   # run <etichetta> <file> [args...] — .py col venv, .sh con zsh
     FALLITE=$((FALLITE + 1))
   fi
 }
+
+[ "$FILTRO" = "tutto" ] || [ "$FILTRO" = "caso" ] && \
+  run "date a caso — riga nelle schede e revisione nello scorecard" tests/test_date_a_caso.py
 
 [ "$FILTRO" = "tutto" ] || [ "$FILTRO" = "analogues" ] && \
   run "analogues.py — filtro sotto-tema (unione vs --match-all)" \

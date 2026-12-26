@@ -18,6 +18,17 @@ della notizia cade nella fascia centrale p25–p75 degli analoghi. Va confrontat
 Prima lettura (164 reazioni, 28 giorni): 34% contro 38% attesi, intervallo 19–52. Quindi **non c'è prova**
 che le fasce siano troppo strette: sono larghe quanto pochi analoghi permettono.
 
+**Dal 24 dicembre 2026 c'è «Analoghi contro date a caso»** (`revisione_caso.py`, simulazione Monte
+Carlo): al posto degli episodi scelti si pescano altrettante sedute a caso, stesso asset, entro 125
+sedute da ognuno. Due letture. *Insoliti*: quota di gruppi con p < 5%, contro il 5% del puro caso; è
+ottimista, perché molti episodi sono negli studi proprio perché quel giorno il mercato si mosse.
+*Vantaggio*: di quanto la fascia p25–p75 degli analoghi sbaglia meno di una fascia a caso sulla
+reazione del giorno (interval score in unità z, intervallo ricampionando i giorni). **Conta il
+secondo**, ma è ottimista anche lui: notizia, verso ed episodi si scelgono la mattina dopo, a mossa già
+nota, quindi «meglio del caso» è un indizio e non una prova. Prima lettura, su giorni già visti e quindi esplorativa: insoliti 32%, vantaggio +5%
+[−11; +18] su 28 giorni, cioè **non dimostrato**. Non cambiare il metodo finché l'intervallo comprende
+lo zero, e non usare la riga delle schede per scegliere le date.
+
 Dal 12 novembre 2026 (Run 11d) le schede non leggono più la scorecard: la tabella del
 seguito è sempre `[descrittiva]` e la 5-bis non riceve righe nuove. Le percentuali della
 5-bis portano l'intervallo di Wilson sui giorni unici. Il perché: `PIANO_REVISIONE_PIPELINE.md`,

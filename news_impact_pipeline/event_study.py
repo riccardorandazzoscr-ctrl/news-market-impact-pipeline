@@ -64,6 +64,12 @@ SAMPLE_SIZE_WARNING_THRESHOLD = 10
 SIGMA_WINDOW = 60          # sedute per la σ dei log-rendimenti giornalieri
 BASELINE_WINDOW = 250      # finestre per il comportamento normale dell'asset
 ANY_DAY_ABS_Z = 0.674      # mediana di |N(0,1)|: la mossa di «un giorno qualsiasi»
+# Confronto con date a caso (Monte Carlo): quante volte sedute pescate a caso, vicine alle
+# ancore, si muovono in mediana quanto gli analoghi.
+CASO_ESTRAZIONI = 5000
+CASO_FINESTRA = 125        # sedute prima e dopo ogni ancora: stesso periodo di mercato
+CASO_N_MIN = 5             # sotto, la mediana di pochi episodi non dice nulla
+CASO_SEME = 20261224       # fisso: rilanciare la stessa scheda da' la stessa riga
 # Rendimenti e spread si leggono in punti base (differenza), non in %: +2% di un tasso
 # all'1% sono 2 punti base, dello stesso tasso al 5% sono 10. Valore = punti base per
 # unita' della serie: i Treasury sono in %, gli spread sono gia' in punti base.
@@ -343,6 +349,58 @@ def reaction(p: np.ndarray, a: int, window: int) -> tuple[float, float] | None:
     return (p[a] / p[a - 1] - 1) * 100, math.log(p[a] / p[a - 1]) / s
 
 
+def z_all_sessions(s: pd.Series, window: int) -> pd.Series:
+    """z0 di ogni seduta della serie, con la stessa σ di `sigma`; NaN dove non è calcolabile."""
+    lr = np.log(s.where(s > 0)).diff()
+    return (lr / lr.rolling(window).std().shift(1)).replace([np.inf, -np.inf], np.nan)
+
+
+def z_valide(prices: pd.Series, mancanti: set[date] = frozenset()) -> np.ndarray:
+    """z0 di ogni seduta; NaN anche dove la variazione scavalca una seduta mancante."""
+    z = z_all_sessions(prices, SIGMA_WINDOW).to_numpy(copy=True)
+    for d in mancanti:
+        a = int(prices.index.searchsorted(pd.Timestamp(d)))
+        if a < len(z):
+            z[a] = np.nan
+    return z
+
+
+def pool_a_caso(z: np.ndarray, ancore: list[int], estrazioni: int, escluse: set[int] = frozenset(),
+                seme: int = CASO_SEME) -> np.ndarray:
+    """Matrice estrazioni × N: al posto di ogni ancora, lo z di una seduta a caso entro
+    CASO_FINESTRA sedute da lei. `escluse`: posizioni da non pescare (la seduta di oggi)."""
+    rng = np.random.default_rng(seme)
+    ok = np.isfinite(z)
+    ok[list(escluse)] = False
+    colonne = []
+    for a in ancore:
+        inizio = max(a - CASO_FINESTRA, 0)
+        vicine = inizio + np.flatnonzero(ok[inizio:a + CASO_FINESTRA + 1])
+        colonne.append(z[rng.choice(vicine, estrazioni)])
+    return np.column_stack(colonne)
+
+
+def prob_caso(z: np.ndarray, ancore: list[int], escluse: set[int] = frozenset()) -> float | None:
+    """Quota di estrazioni a caso con |z| mediano almeno pari a quello delle ancore."""
+    ancore = [a for a in ancore if np.isfinite(z[a])]
+    if len(ancore) < CASO_N_MIN:
+        return None
+    caso = np.median(np.abs(pool_a_caso(z, ancore, CASO_ESTRAZIONI, escluse)), axis=1)
+    return float((1 + (caso >= np.median(np.abs(z[ancore])) - 1e-12).sum()) / (CASO_ESTRAZIONI + 1))
+
+
+def riga_caso(p: float | None, n: int) -> str:
+    """La frase per la scheda. Testo semplice: titoli e tabelle li leggono altri programmi."""
+    if p is None:
+        return f"Confronto con date a caso: troppo pochi episodi (N={n}, ne servono {CASO_N_MIN})."
+    volte = round(100 * p)
+    quante = "meno di 1 volta" if volte < 1 else "1 volta" if volte == 1 else f"{volte} volte"
+    esito = ("episodi insoliti" if volte < 5 else "indizio debole" if volte <= 20 else
+             "non distinguibile dal caso")
+    return (f"Con date a caso (stesso asset, stesso periodo) una mossa mediana così forte esce "
+            f"{quante} su 100 → {esito}.")
+
+
 def baseline(p: np.ndarray, a: int, h: int, window: int) -> np.ndarray | None:
     """Rendimenti a h sedute (%) delle `window` finestre che terminano in a−window … a−1."""
     if a - window - h < 0:
@@ -375,7 +433,8 @@ def reaction_blocks(prices: pd.Series, anchors: list[date], windows: list[int],
         r = reaction(p, a, SIGMA_WINDOW)
         return ((p[a] - p[a - 1]) * punti_base, r[1]) if r and punti_base else r
 
-    rz = [r for r in (mossa(a) for a in pos if not scavalcate(a)) if r]
+    valide = [a for a in pos if not scavalcate(a) and mossa(a)]
+    rz = [mossa(a) for a in valide]
     r0 = pd.Series([r for r, _ in rz], dtype=float)
     z0 = np.array([z for _, z in rz])
 
@@ -402,6 +461,9 @@ def reaction_blocks(prices: pd.Series, anchors: list[date], windows: list[int],
                                "più debole degli analoghi" if quota < 1 / 3 else
                                "in linea con gli analoghi")}
 
+    oggi = {int(idx.searchsorted(pd.Timestamp(session)))} if session is not None else set()
+    p_caso = prob_caso(z_valide(prices, mancanti), valide, {a for a in oggi if a < len(p)})
+
     normal, n_eff = {}, {}
     for h in windows:
         base = baseline(p, len(p), h, BASELINE_WINDOW)
@@ -415,7 +477,7 @@ def reaction_blocks(prices: pd.Series, anchors: list[date], windows: list[int],
             "r0_p25": float(r0.quantile(0.25)) if len(r0) else None,
             "r0_p75": float(r0.quantile(0.75)) if len(r0) else None,
             "abs_z_median": float(np.median(np.abs(z0))) if len(z0) else None,
-            "unita": "bp" if punti_base else "%", "coherent": coherent, "today": today,
+            "p_caso": p_caso, "unita": "bp" if punti_base else "%", "coherent": coherent, "today": today,
             "normal_median": normal, "n_eff": n_eff}
 
 
@@ -430,6 +492,8 @@ def _format_reaction(ticker: str, data: dict, windows: list[int]) -> list[str]:
              f"{_fmt(rx['abs_z_median']).lstrip('+')} contro {ANY_DAY_ABS_Z:.2f} di un giorno qualsiasi)\n",
              "| R0 mediana | p25 | p75 | verso coerente |", "|---|---|---|---|",
              f"| {mossa(rx['r0_median'])} | {mossa(rx['r0_p25'])} | {mossa(rx['r0_p75'])} | {coer} |", ""]
+    if "p_caso" in rx:
+        block += [riga_caso(rx["p_caso"], rx["n"]), ""]
     t = rx["today"]
     if t and t.get("missing"):
         block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: non ancora disponibile "
@@ -657,7 +721,7 @@ def main():
 
     p.add_argument("--reaction", action="store_true",
                    help="Run 11: tre blocchi markdown al posto della tabella classica — reazione "
-                        "degli analoghi (seduta-ancora), reazione di oggi e seguito [descrittiva] "
+                        "degli analoghi (seduta-ancora) col confronto con date a caso, reazione di oggi e seguito [descrittiva] "
                         "accanto al comportamento normale dell'asset. Implica --markdown.")
     p.add_argument("--reaction-session", type=date.fromisoformat, default=None,
                    help="Con --reaction: la seduta in cui i mercati hanno reagito alla notizia di "

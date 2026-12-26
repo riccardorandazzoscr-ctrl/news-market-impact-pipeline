@@ -197,6 +197,16 @@ venv/bin/python event_study.py --ticker 'T1' --events <date CSV> --as-of AAAA-MM
    calcolabile», alla fonte manca la seduta prima: riporta la frase com'è e non
    calcolare il numero a mano, coprirebbe due sedute.
 
+   **Riga «Con date a caso».** Sotto la tabella degli analoghi il tool stampa quante volte
+   su 100 altrettante sedute pescate a caso, stesso asset e stesso periodo, si muovono
+   altrettanto. Incollala com'è e tienine conto nel testo: con «non distinguibile dal caso»
+   non scrivere che la notizia muove quell'asset, scrivi che gli episodi non lo mostrano
+   (con pochi episodi può essere solo il campione piccolo). Con «episodi insoliti» parli
+   degli episodi passati, non della forza attesa oggi (e molti sono negli studi proprio
+   perché quel giorno il mercato si mosse). ⚠ **Non serve a scegliere, potare o
+   rifare il pool, né a scartare una scheda**: cambiare le date finché il numero scende
+   lo rende falso. Il pool si decide prima, sul contenuto degli episodi.
+
    Se devi potare il pool o capire un outlier, usa il comando 5b. Poi scrivi la
    scheda **completa in un passaggio** — blocchi e sezioni qualitative insieme
    (motivazione classificazione, asset, regime, episodi+motivazione, lettura

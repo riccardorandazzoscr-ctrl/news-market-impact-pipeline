@@ -26,7 +26,7 @@ import yaml
 
 from analogues import LIB_PATH
 from bootstrap_market_data import DB_PATH
-from event_study import baseline, detect_monthly_data, load_price_series, reaction, sigma
+from event_study import baseline, detect_monthly_data, load_price_series, reaction, sigma, z_all_sessions
 from forecast_tracking import FLAT_THRESHOLD, LEDGER_PATH
 
 PROTOCOL_PATH = Path(__file__).resolve().parents[1] / "experiments/quant_reazione/protocol-1.0.0.json"
@@ -44,8 +44,7 @@ def load_protocol() -> dict:
 
 def abs_z_all_sessions(s: pd.Series, window: int) -> pd.Series:
     """|z0| di ogni seduta della serie, con la stessa σ di `sigma` (controllo «giorno qualsiasi»)."""
-    lr = np.log(s.where(s > 0)).diff()
-    return (lr / lr.rolling(window).std().shift(1)).abs().dropna()
+    return z_all_sessions(s, window).abs().dropna()
 
 
 def deviation_z(med: float, p25: float, p75: float, n: int, normal_median: float) -> float | None:

@@ -135,6 +135,8 @@ Per ogni ticker il tool stampa tre blocchi (formato dal 2026-11-12, Run 11):
 - `### Reazione degli analoghi — `TICKER`` — quanto si è mosso l'asset nella seduta
   della notizia negli episodi del pool, e in quanti casi nel verso dichiarato
   (solo sul `direction_reference`). Rendimenti e spread escono in punti base (`bp`).
+  Sotto la tabella, la riga «Con date a caso»: quante volte su 100 sedute pescate a caso
+  fanno altrettanto. Non usarla per cambiare le date del pool.
 - `### Reazione di oggi — `TICKER`` — solo con `--reaction-session`: la mossa di quella
   seduta e se è più forte, in linea o più debole degli analoghi. È il «già prezzato».
 - `### Seguito — `TICKER` [descrittiva]` — T+1…T+10 accanto alla mediana normale
