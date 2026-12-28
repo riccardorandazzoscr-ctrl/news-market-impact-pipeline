@@ -39,6 +39,7 @@ Stato per filone, max 10 righe a filone, file sotto le 100 righe. Ciò che resta
 - **Deciso** — serve un audit quando la stessa classe di scarto si ripete in triage, non per il singolo caso.
   Prima di aggiungere un ETF si misura la correlazione: sopra ~0,85 è un duplicato.
 - **Aperto** — rame LME (serve fonte non Comex) ed equipaggiamento di rete/turbine (`GRID` scartato, 0,80 con `SOXX`).
+- **Cambi corretti (27/12)** — la chiusura era sfasata di un giorno; storico riscritto, schede e ledger vecchi no → `references/convenzioni_lettura_asset.md`
 - Criteri e cronologia: `references/copertura_asset.md`
 
 ## Qualità delle previsioni
@@ -51,7 +52,7 @@ Stato per filone, max 10 righe a filone, file sotto le 100 righe. Ciò che resta
   (`references/esperimenti_scartati.md`). Con N≈8 domina il rumore. Numeri in `experiments/bande_larghezza/`.
 - **In corso** — test in avanti `experiments/bande_larghezza/protocol-2.0.0.json` (righe dal 03/12/2026,
   una sola lettura con ≥40 giorni maturi); valutazione automatica con il task `verifica-test-bande-seguito`
-  il **27/01/2027 09:30**. Le schede non cambiano finché il maintainer non decide.
+  il **27/01/2027 09:30** (⚠ righe `=X` prima del 27/12: attese dalla serie sfasata, leggerle a parte). Le schede non cambiano finché il maintainer non decide.
 - **Aperto** — coorti live mature; regimi strutturati e identità univoca delle release. Metodo:
   `references/leggere_lo_scorecard.md`
 

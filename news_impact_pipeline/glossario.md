@@ -12,7 +12,7 @@ già pronto.
 
 ## Metodo statistico
 
-- **Barra giornaliera delle valute (chiusura in base dati)** — per i cambi (`JPY=X`, `EURUSD=X`…) la «chiusura» scaricata da Yahoo è in pratica una fotografia presa all'inizio della giornata europea, non a fine seduta. Un evento che avviene durante la giornata di Tokyo o di New York compare quindi nella barra del giorno DOPO: per gli interventi sullo yen la mossa vera sta a T+1, non nella seduta della notizia (R0).
+- **Barra giornaliera delle valute (chiusura in base dati)** — per i cambi (`JPY=X`, `EURUSD=X`…) la giornata va da mezzanotte a mezzanotte, ora di Londra, e la chiusura è l'ultimo prezzo di quella giornata. La reazione a una notizia sta quindi nella seduta della notizia (R0), come per le azioni. Fino al 27/12/2026 la chiusura era sfasata di un giorno e la mossa compariva a T+1: le schede precedenti sui cambi vanno lette così, quelle nuove no.
 - **Deviazione standard / dispersione** — quanto i singoli episodi si allontanano dalla mediana. Quando è molto più grande della mediana stessa, il segno storico è debole anche se "torna" nella direzione giusta.
 - **Event study** — misura sistematica di come si muove un asset nei giorni attorno a episodi storici comparabili a quello di oggi.
 - **Giorno-ancora (T=0)** — il primo giorno di borsa con dati alla data dell'evento o dopo: da lì partono i rendimenti T+N. Per un evento di sabato o domenica è il lunedì, quindi la reazione del primo giorno di contrattazione non entra nelle tabelle: l'event study misura il *seguito*, non lo scatto iniziale. Due eventi con lo stesso giorno-ancora contano una volta sola.
@@ -245,6 +245,7 @@ già pronto.
 - **GCC (Gulf Cooperation Council, Consiglio di cooperazione del Golfo)** — blocco di sei monarchie del Golfo (Arabia Saudita, Emirati, Kuwait, Qatar, Bahrein, Oman) con un patto di difesa comune: un attacco a un membro è considerato un attacco a tutti.
 - **Graham Act (Sanctioning Russia Act)** — legge sulle sanzioni alla Russia promossa dal senatore Lindsey Graham, approvata dal Congresso USA nel settembre 2026: dazi sulle merci russe, penalità per chi compra petrolio e gas russo e dazi secondari fino al 100% sui maggiori importatori. Sospesa per 60 giorni da Trump il 2026-10-17.
 - **Guerra ibrida** — azioni ostili sotto la soglia del conflitto aperto (sabotaggi, droni, attacchi informatici), tipicamente non rivendicate.
+- **Hezbollah** — partito e milizia sciita libanese sostenuti dall'Iran, in conflitto ricorrente con Israele; da non confondere con Kataib Hezbollah, che è un gruppo iracheno.
 - **Houthi** — movimento armato sciita yemenita (Ansar Allah), sostenuto dall'Iran; colpisce con missili e droni il naviglio nel Mar Rosso e le infrastrutture saudite.
 - **IEA (International Energy Agency)** — agenzia dell'OCSE per la sicurezza energetica; coordina i rilasci d'emergenza delle scorte strategiche dei Paesi membri.
 - **Investitura (Spagna)** — il voto con cui il Congreso dei deputati dà la fiducia al candidato presidente del governo proposto dal re dopo le consultazioni: serve la maggioranza assoluta (176 su 350) alla prima votazione, o la maggioranza semplice (più sì che no) 48 ore dopo. Finché non passa, il governo uscente resta in carica per gli affari correnti; dopo due mesi senza investitura si torna a votare.
@@ -320,7 +321,8 @@ già pronto.
 
 ## Ticker e asset
 
-- **1482.T** — ETF quotato a Tokyo su titoli di Stato giapponesi (JGB). È un **prezzo**: scende quando i rendimenti salgono.
+- **1482.T** — ETF quotato a Tokyo su titoli di Stato **americani** a 7-10 anni, con cambio coperto in yen. Fino al 27/12/2026 schede e studi lo chiamavano per errore «JGB»: per i titoli giapponesi si usa `2561.T`.
+- **2561.T** — ETF quotato a Tokyo su titoli di Stato giapponesi (JGB), dal 2020. È un **prezzo**: scende quando i rendimenti salgono.
 - **^AXJO** — indice azionario ASX 200 (Australia).
 - **AUD=X** — cambio USD/AUD. ⚠ Sale quando il **dollaro australiano si indebolisce**.
 - **BRL=X** — cambio dollaro/real brasiliano. Sale quando il real si indebolisce.
@@ -334,6 +336,7 @@ già pronto.
 - **CHF=X** — cambio USD/CHF. Sale quando il franco svizzero si indebolisce. Il franco è un safe haven monetario.
 - **CNY=X** — cambio USD/CNY (yuan onshore). ⚠ Sale quando lo **yuan si indebolisce**; compresso dal fixing giornaliero della PBOC.
 - **CQQQ** — ETF Invesco China Technology; storia dal 2011.
+- **DFNS.L** — ETF sull'industria della difesa globale (USA, Europa, Asia), dal 2023.
 - **DX-Y.NYB** — dollar index: il dollaro USA contro un paniere di valute principali.
 - **EEM** — ETF iShares MSCI Emerging Markets.
 - **EIDO** — ETF azionario Indonesia.
@@ -363,10 +366,10 @@ già pronto.
 - **ILS=X** — cambio dollaro/shekel israeliano. Sale quando lo shekel si indebolisce; canale più diretto del conflitto mediorientale.
 - **INDA** — ETF azionario India.
 - **INR=X** — cambio dollaro/rupia indiana.
-- **ITA** — ETF sulla difesa e aerospazio USA (separa l'impulso americano da quello europeo di SHLD.L).
+- **ITA** — ETF sulla difesa e aerospazio USA (separa l'impulso americano da quello globale di DFNS.L).
 - **IWM** — ETF sull'indice Russell 2000 delle small cap USA; reagisce al tratto breve della curva più dell'indice per il maggior debito a tasso variabile. Il segnale è nello spread IWM/^GSPC, non nel livello.
 - **IYT** — ETF sui trasporti USA (ferrovie, camion, corrieri, aeree): il carburante è un costo diretto.
-- **JGB** — Japanese Government Bond, il titolo di Stato giapponese (proxy: `1482.T`).
+- **JGB** — Japanese Government Bond, il titolo di Stato giapponese (proxy: `2561.T`).
 - **JPY=X** — cambio USD/JPY. ⚠ Sale quando lo **yen si indebolisce**. Lo yen è un safe haven monetario.
 - **KOSDAQ** — il listino secondario coreano (tecnologia e small cap); più volatile del KOSPI, con sospensioni automatiche (circuit breaker) sui ribassi estremi.
 - **KOSPI** — l'indice azionario principale della Corea del Sud.
@@ -383,7 +386,7 @@ già pronto.
 - **REMX** — ETF su terre rare e metalli strategici.
 - **SEK=X** — cambio dollaro/corona svedese.
 - **SGD=X** — cambio dollaro/dollaro di Singapore.
-- **SHLD.L** — ETF su difesa e sicurezza globale, forte esposizione NATO/Europa (separa l'impulso europeo da quello USA di ITA).
+- **SHLD.L** — ETF sulla **sicurezza informatica** globale. Fino al 27/12/2026 schede e studi lo chiamavano per errore «difesa»: per la difesa si usa `DFNS.L`.
 - **SOXX** — ETF iShares Semiconductor, indice dei semiconduttori USA; cuore del tema AI/chip.
 - **^STOXX50E** — indice Euro Stoxx 50, le 50 maggiori società dell'area euro.
 - **TAIEX** — l'indice azionario principale della borsa di Taiwan, dominato da TSMC; proxy in DB: `EWT` (ETF quotato a New York, quindi scambia mentre Taipei è chiusa).

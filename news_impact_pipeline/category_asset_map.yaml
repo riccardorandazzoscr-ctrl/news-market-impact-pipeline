@@ -37,7 +37,7 @@ monetary_policy:
     # ⚠ Sono PREZZI di ETF: scendono quando i rendimenti salgono, al contrario
     # di ^TNX/^TYX. In un selloff sincronizzato ^TYX sale e questi tre scendono.
     - IGLT.L          # Gilt UK
-    - 1482.T          # JGB Giappone (storia dal 2016-05)
+    - 2561.T          # JGB Giappone (storia dal 2020-02)
     - VGB.AX          # ACGB Australia (storia dal 2012-04)
   secondary:
     - ^GSPC           # equity reagisce al "risk-free rate"
@@ -80,7 +80,7 @@ fiscal_policy:
     # Curve extra-eurozona: il canale fiscale di UK/Giappone/Australia
     # (mini-budget, aste JGB, bilanci). PREZZI → segno inverso ai rendimenti.
     - IGLT.L
-    - 1482.T
+    - 2561.T
     - VGB.AX
     - ^GSPTSE         # equity domestico Canada
 
@@ -116,7 +116,7 @@ geopolitical:
     - EWS             # equity Singapore
     # Difesa + Corea/Taiwan: canali ricorrenti (Patriot, NATO Art.5, tensione
     # Taiwan-Cina) segnalati come strutturalmente invisibili prima del 2026-08-10.
-    - SHLD.L          # difesa/sicurezza globale, forte esposizione NATO/Europa
+    - DFNS.L          # difesa globale (storia dal 2023-03)
     - EWY             # Corea del Sud: anche canale rischio geopolitico regionale
     - EWT             # Taiwan: proxy diretto del rischio Taiwan/Cina
     - ILS=X           # shekel: canale più diretto del conflitto mediorientale
@@ -127,7 +127,7 @@ geopolitical:
     - TRY=X           # lira turca: cambio gestito, reagisce solo agli shock veri
     - MXN=X           # peso messicano: dazi, USMCA, migranti (dal 2026-11-13)
     - EWW             # equity Messico, in USD (0,62 con EZA)
-    - ITA             # difesa USA (con SHLD.L separa impulso americano da europeo)
+    - ITA             # difesa USA (con DFNS.L separa impulso americano da globale)
     - REMX            # terre rare/metalli strategici: controlli all'export cinesi
     - IYT             # trasporti: costo dei chokepoint marittimi
     - CRACK_321       # raid su raffinerie (Ucraina-Russia, Houthi): colpiscono il MARGINE

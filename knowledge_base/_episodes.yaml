@@ -1,4 +1,4 @@
-generated_at: '2026-12-26T07:59:57'
+generated_at: '2026-12-27T15:31:53'
 num_episodes: 2136
 episodes:
 - date: '1984-01-01'
@@ -1665,8 +1665,9 @@ episodes:
       directions_by_reference: {}
 - date: '2014-06-18'
   theme: commodity_energy
-  direction: ''
-  directions: []
+  direction: pos
+  directions:
+  - pos
   directions_declared:
   - neg
   - pos
@@ -1678,6 +1679,7 @@ episodes:
     - pos
   direction_sources:
     BZ=F:
+    - card:2026-12-27/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -1687,7 +1689,8 @@ episodes:
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
       greggio, prodotti e margine di raffinazione (2011–2026).md
-  directions_local: []
+  directions_local:
+  - pos
   declared: true
   subthemes:
   - crack_spread
@@ -1696,8 +1699,10 @@ episodes:
   - houthi_attacks
   - hurricane_refinery_outage
   - input_vs_output_shock
+  - iran
   - iran_war_2026
   - libya_oil_shutdown
+  - military_escalation
   - refinery_attack
   - shipping_chokepoint
   subthemes_local:
@@ -1705,7 +1710,7 @@ episodes:
   - military_escalation
   - priced_conflict
   - refinery_products
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2014-06-18:commodity_energy:-
     geo: ''
@@ -1721,11 +1726,21 @@ episodes:
       - neg
       - pos
     sources:
+    - card:2026-12-27/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
       greggio, prodotti e margine di raffinazione (2011–2026).md
     evidence:
+    - source: card:2026-12-27/news_01.md
+      subthemes_local:
+      - infrastructure_attack
+      - military_escalation
+      - priced_conflict
+      - refinery_products
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
         effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
         e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto
@@ -6102,6 +6117,7 @@ episodes:
     - card:2026-12-06/news_01.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6129,7 +6145,7 @@ episodes:
   - hormuz
   - iran
   - military_escalation
-  n_sources: 28
+  n_sources: 29
   events:
   - event_id: 2019-06-20:commodity_energy:-
     geo: ''
@@ -6168,6 +6184,7 @@ episodes:
     - card:2026-12-06/news_01.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -6367,6 +6384,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-22/news_02.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-27/news_01.md
       subthemes_local:
       - iran
       - military_escalation
@@ -8887,6 +8911,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -8947,7 +8972,7 @@ episodes:
   - iran
   - military_escalation
   - supply_disruption
-  n_sources: 55
+  n_sources: 56
   events:
   - event_id: 2020-01-03:commodity_energy:-
     geo: ''
@@ -9015,6 +9040,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -9300,6 +9326,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-22/news_02.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-27/news_01.md
       subthemes_local:
       - iran
       - military_escalation
@@ -17231,6 +17264,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
   directions_local:
   - pos
   declared: true
@@ -17247,7 +17281,7 @@ episodes:
   subthemes_local:
   - iran
   - military_escalation
-  n_sources: 16
+  n_sources: 17
   events:
   - event_id: 2024-04-01:commodity_energy:-
     geo: ''
@@ -17274,6 +17308,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     evidence:
     - source: card:2026-09-25/news_02.md
       subthemes_local:
@@ -17377,6 +17412,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-22/news_02.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-27/news_01.md
       subthemes_local:
       - iran
       - military_escalation
@@ -19370,6 +19412,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -19428,7 +19471,7 @@ episodes:
   subthemes_local:
   - iran
   - military_escalation
-  n_sources: 41
+  n_sources: 42
   events:
   - event_id: 2024-10-01:commodity_energy:-
     geo: ''
@@ -19479,6 +19522,7 @@ episodes:
     - card:2026-11-27/news_01.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -19657,6 +19701,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-22/news_02.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-27/news_01.md
       subthemes_local:
       - iran
       - military_escalation
@@ -41147,6 +41198,7 @@ episodes:
     - card:2026-12-08/news_01.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -41176,7 +41228,7 @@ episodes:
   - iran
   - military_escalation
   - priced_conflict
-  n_sources: 20
+  n_sources: 21
   events:
   - event_id: 2026-08-31:commodity_energy:-
     geo: ''
@@ -41208,6 +41260,7 @@ episodes:
     - card:2026-12-08/news_01.md
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -41367,6 +41420,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-22/news_02.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      - priced_conflict
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-27/news_01.md
       subthemes_local:
       - iran
       - military_escalation
@@ -42406,6 +42467,7 @@ episodes:
     BZ=F:
     - card:2026-10-07/news_01.md
     - card:2026-10-08/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Hormuz, blocco navale e trattativa MoU USA-Iran; il regime di offerta 2026
       con premio già elevato — episodi in tabella canonica (2026-02-01–presente)/Hormuz,
       blocco navale e trattativa MoU USA-Iran- il regime di offerta 2026 con premio
@@ -42419,6 +42481,7 @@ episodes:
   - hormuz_closure
   - inflation_rates_channel
   - infrastructure_attack
+  - iran
   - lng_supply_shock
   - military_escalation
   - naval_blockade
@@ -42431,7 +42494,7 @@ episodes:
   subthemes_local:
   - oil_supply_shock
   - supply_disruption
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2026-09-10:commodity_energy:-
     geo: ''
@@ -42444,6 +42507,7 @@ episodes:
     sources:
     - card:2026-10-07/news_01.md
     - card:2026-10-08/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Hormuz, blocco navale e trattativa MoU USA-Iran; il regime di offerta 2026
       con premio già elevato — episodi in tabella canonica (2026-02-01–presente)/Hormuz,
       blocco navale e trattativa MoU USA-Iran- il regime di offerta 2026 con premio
@@ -42457,6 +42521,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-10-08/news_02.md
+      subthemes_local:
+      - oil_supply_shock
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-27/news_01.md
       subthemes_local:
       - oil_supply_shock
       - supply_disruption
@@ -42499,6 +42570,7 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-28/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -42531,7 +42603,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 14
+  n_sources: 15
   events:
   - event_id: 2026-09-14:commodity_energy:-
     geo: ''
@@ -42560,6 +42632,7 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-12-27/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -42674,6 +42747,18 @@ episodes:
       - infrastructure_attack
       - iran
       - priced_conflict
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-27/news_01.md
+      subthemes_local:
+      - hormuz
+      - infrastructure_attack
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
+      - supply_disruption
       directions_by_reference:
         BZ=F:
         - pos
@@ -54564,10 +54649,10 @@ episodes:
   directions: []
   directions_declared: []
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Fiscal_Pol_Brazil/Fiscal_Pol_Brazil.md
   directions_local: []
   declared: false
@@ -54593,7 +54678,7 @@ episodes:
     - difesa
     - fiscal_expansion
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - kb:Fiscal_Pol_Brazil/Fiscal_Pol_Brazil.md
@@ -54603,7 +54688,7 @@ episodes:
       - difesa
       - fiscal_expansion
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2021-12-16'
   theme: fiscal_policy
@@ -59429,10 +59514,10 @@ episodes:
   directions: []
   directions_declared: []
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Fiscal_Pol_Brazil/Fiscal_Pol_Brazil.md
   directions_local: []
   declared: false
@@ -59458,7 +59543,7 @@ episodes:
     - difesa
     - fiscal_expansion
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - kb:Fiscal_Pol_Brazil/Fiscal_Pol_Brazil.md
@@ -59468,7 +59553,7 @@ episodes:
       - difesa
       - fiscal_expansion
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2026-05-29'
   theme: fiscal_policy
@@ -59476,10 +59561,10 @@ episodes:
   directions: []
   directions_declared: []
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Fiscal_Pol_Brazil/Fiscal_Pol_Brazil.md
   directions_local: []
   declared: false
@@ -59505,7 +59590,7 @@ episodes:
     - difesa
     - fiscal_expansion
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - kb:Fiscal_Pol_Brazil/Fiscal_Pol_Brazil.md
@@ -59515,7 +59600,7 @@ episodes:
       - difesa
       - fiscal_expansion
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2026-08-14'
   theme: fiscal_policy
@@ -60990,12 +61075,12 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     ^VIX:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Industria della difesa europea e riarmo — regime ed episodi storici (2014–2026)/Industria
       della difesa europea e riarmo — regime ed episodi storici (2014–2026).md
     ^VIX:
@@ -61037,7 +61122,7 @@ episodes:
     - sanctions
     - sovereignty_claim
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       ^VIX:
       - pos
@@ -61083,7 +61168,7 @@ episodes:
       - riarmo
       - sovereignty_claim
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2014-05-02'
   theme: geopolitical
@@ -72958,21 +73043,21 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    GC=F:
+    DFNS.L:
     - pos
-    SHLD.L:
+    GC=F:
     - pos
     ^STOXX50E:
     - neg
     ^VIX:
     - pos
   direction_sources:
+    DFNS.L:
+    - card:2026-09-02/news_06.md
     GC=F:
     - kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi datati
       per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime sanzioni
       — mappa di episodi datati per event study (2022–2026).md
-    SHLD.L:
-    - card:2026-09-02/news_06.md
     ^STOXX50E:
     - kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi datati
       per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime sanzioni
@@ -73011,9 +73096,9 @@ episodes:
     - nato
     - risk_off
     directions_by_reference:
-      GC=F:
+      DFNS.L:
       - pos
-      SHLD.L:
+      GC=F:
       - pos
       ^STOXX50E:
       - neg
@@ -73045,7 +73130,7 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi
         datati per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime
@@ -73073,11 +73158,11 @@ episodes:
   directions_by_reference:
     BZ=F:
     - pos
+    DFNS.L:
+    - pos
     FTSEMIB.MI:
     - neg
     GC=F:
-    - pos
-    SHLD.L:
     - pos
     TTF=F:
     - pos
@@ -73100,6 +73185,8 @@ episodes:
     - kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi datati
       per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime sanzioni
       — mappa di episodi datati per event study (2022–2026).md
+    DFNS.L:
+    - card:2026-09-26/news_03.md
     FTSEMIB.MI:
     - kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi datati
       per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime sanzioni
@@ -73108,8 +73195,6 @@ episodes:
     - kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi datati
       per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime sanzioni
       — mappa di episodi datati per event study (2022–2026).md
-    SHLD.L:
-    - card:2026-09-26/news_03.md
     TTF=F:
     - kb:Il corridoio cerealicolo del Mar Nero- guerra, accordi sul grano e trasmissione
       ai mercati — regime ed episodi storici (2013–presente)/Il corridoio cerealicolo
@@ -73230,11 +73315,11 @@ episodes:
     directions_by_reference:
       BZ=F:
       - pos
+      DFNS.L:
+      - pos
       FTSEMIB.MI:
       - neg
       GC=F:
-      - pos
-      SHLD.L:
       - pos
       TTF=F:
       - pos
@@ -73431,7 +73516,7 @@ episodes:
       - difesa
       - military_escalation
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-10-14/news_02.md
       subthemes_local:
@@ -73550,10 +73635,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
   directions_local:
   - pos
@@ -73570,7 +73655,7 @@ episodes:
     subthemes_local:
     - difesa
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-09-26/news_03.md
@@ -73579,7 +73664,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2022-03-07'
   theme: geopolitical
@@ -74848,13 +74933,13 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
   direction_review_excluded:
-    SHLD.L: 'Vertice NATO di Madrid: evento programmato, postura attesa; atteso +
+    DFNS.L: 'Vertice NATO di Madrid: evento programmato, postura attesa; atteso +
       verso del meccanismo non è una sorpresa (regola del 2026-09-23).'
   directions_local:
   - pos
@@ -74883,7 +74968,7 @@ episodes:
     - difesa
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-08-25/news_03.md
@@ -74907,7 +74992,7 @@ episodes:
       - difesa
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -77040,12 +77125,12 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     ^VIX:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-08-23/news_03.md
     - card:2026-12-26/news_02.md
     ^VIX:
@@ -77084,7 +77169,7 @@ episodes:
     - military_escalation
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       ^VIX:
       - pos
@@ -77123,7 +77208,7 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-08-27/news_06.md
       subthemes_local:
@@ -77159,7 +77244,7 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2022-11-17'
   theme: geopolitical
@@ -78107,12 +78192,12 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     ZW=F:
     - neg
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
     ZW=F:
     - kb:Il corridoio cerealicolo del Mar Nero- guerra, accordi sul grano e trasmissione
@@ -78160,7 +78245,7 @@ episodes:
     - nato
     - negotiation_track
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       ZW=F:
       - neg
@@ -78189,7 +78274,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-10-21/news_03.md
       subthemes_local: []
@@ -78570,10 +78655,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
   directions_local:
   - pos
@@ -78602,7 +78687,7 @@ episodes:
     - difesa
     - military_escalation
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-08-25/news_03.md
@@ -78624,7 +78709,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -79049,13 +79134,13 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
   direction_review_excluded:
-    SHLD.L: 'Vertice NATO di Vilnius: conferma della traiettoria di Madrid, nessuna
+    DFNS.L: 'Vertice NATO di Vilnius: conferma della traiettoria di Madrid, nessuna
       sorpresa (regola del 2026-09-23).'
   directions_local:
   - pos
@@ -79084,7 +79169,7 @@ episodes:
     - difesa
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-08-25/news_03.md
@@ -79108,7 +79193,7 @@ episodes:
       - difesa
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -82533,10 +82618,10 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neutral
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Industria della difesa europea e riarmo — regime ed episodi storici (2014–2026)/Industria
       della difesa europea e riarmo — regime ed episodi storici (2014–2026).md
   directions_local:
@@ -82596,7 +82681,7 @@ episodes:
     - risk_off
     - sanctions
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neutral
     sources:
     - card:2026-06-29/news_01.md
@@ -82727,7 +82812,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neutral
 - date: '2024-06-03'
   theme: geopolitical
@@ -83305,10 +83390,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neutral
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Industria della difesa europea e riarmo — regime ed episodi storici (2014–2026)/Industria
       della difesa europea e riarmo — regime ed episodi storici (2014–2026).md
   directions_local:
@@ -83338,7 +83423,7 @@ episodes:
     - difesa
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neutral
     sources:
     - card:2026-08-25/news_03.md
@@ -83363,7 +83448,7 @@ episodes:
       - difesa
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neutral
 - date: '2024-08-01'
   theme: geopolitical
@@ -86586,14 +86671,14 @@ episodes:
   directions_by_reference:
     BZ=F:
     - neutral
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
     BZ=F:
     - kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi datati
       per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime sanzioni
       — mappa di episodi datati per event study (2022–2026).md
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-02/news_06.md
   direction_review_excluded:
     TTF=F: 'Segnali misti: la fonte parla di rottura del canale diplomatico, ma il
@@ -86668,7 +86753,7 @@ episodes:
     directions_by_reference:
       BZ=F:
       - neutral
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-06-19/news_02.md
@@ -86788,7 +86873,7 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-09-04/news_05.md
       subthemes_local:
@@ -86956,14 +87041,14 @@ episodes:
   - neutral
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     TTF=F:
     - pos
     ZW=F:
     - neutral
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
     TTF=F:
     - card:2026-09-02/news_06.md
@@ -86973,7 +87058,7 @@ episodes:
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
   direction_review_excluded:
-    SHLD.L: 'Scontro nello Studio Ovale dopo la chiusura di Londra (11:30 ET): per
+    DFNS.L: 'Scontro nello Studio Ovale dopo la chiusura di Londra (11:30 ET): per
       SHLD.L la prima seduta che reagisce è il 2025-03-03, non questa data.'
   directions_local:
   - neg
@@ -87020,7 +87105,7 @@ episodes:
     - peace_talks
     - riarmo
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       TTF=F:
       - pos
@@ -87062,7 +87147,7 @@ episodes:
       - difesa
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-11-12/news_03.md
       subthemes_local:
@@ -87098,10 +87183,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
@@ -87145,7 +87230,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-08-25/news_03.md
@@ -87171,7 +87256,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -87189,7 +87274,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2025-03-04'
   theme: geopolitical
@@ -87201,12 +87286,12 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     ^GSPC:
     - neg
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
     ^GSPC:
     - card:2026-11-25/news_02.md
@@ -87265,7 +87350,7 @@ episodes:
     - tariff_escalation
     - trade_war
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       ^GSPC:
       - neg
@@ -87309,7 +87394,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-11-25/news_02.md
       subthemes_local:
@@ -87416,7 +87501,7 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neg
     - pos
     TTF=F:
@@ -87424,7 +87509,7 @@ episodes:
     ^STOXX50E:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -87466,7 +87551,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neg
       - pos
       TTF=F:
@@ -87536,7 +87621,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neg
         - pos
 - date: '2025-03-17'
@@ -87832,20 +87917,20 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     TTF=F:
     - neg
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
     TTF=F:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
   direction_review_excluded:
-    SHLD.L: 'Pacchetto attuativo ReArm già annunciato il 2025-03-04: atteso, non una
+    DFNS.L: 'Pacchetto attuativo ReArm già annunciato il 2025-03-04: atteso, non una
       sorpresa (regola del 2026-09-23).'
   directions_local:
   - pos
@@ -87888,7 +87973,7 @@ episodes:
     - infrastructure_attack
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       TTF=F:
       - neg
@@ -87916,7 +88001,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -91135,13 +91220,13 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
   direction_review_excluded:
-    SHLD.L: 'Vertice NATO dell''Aia: target del 5% concordato prima del vertice, atteso
+    DFNS.L: 'Vertice NATO dell''Aia: target del 5% concordato prima del vertice, atteso
       (regola del 2026-09-23).'
     TTF=F: 'Nessun evento nuovo: seduta successiva all’annuncio del 2025-06-23, che
       porta il verso. Criterio ex ante, nessun prezzo consultato. Revisione Claude
@@ -91241,7 +91326,7 @@ episodes:
     - negotiation_track
     - risk_off
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-06-16/news_02.md
@@ -91399,7 +91484,7 @@ episodes:
       - difesa
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -91458,16 +91543,16 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
+    DFNS.L:
+    - pos
     GBPUSD=X:
     - neg
-    SHLD.L:
-    - pos
   direction_sources:
+    DFNS.L:
+    - card:2026-09-26/news_03.md
     GBPUSD=X:
     - kb:Regno Unito, shock politici e monetari — regime ed episodi storici (2016–2026)/Regno
       Unito- shock politici e monetari — regime ed episodi storici (2016–2026).md
-    SHLD.L:
-    - card:2026-09-26/news_03.md
   directions_local:
   - neg
   - pos
@@ -91513,10 +91598,10 @@ episodes:
     - fiscal_expansion
     - gbp
     directions_by_reference:
+      DFNS.L:
+      - pos
       GBPUSD=X:
       - neg
-      SHLD.L:
-      - pos
     sources:
     - card:2026-07-26/news_03.md
     - card:2026-09-26/news_03.md
@@ -91532,7 +91617,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -91740,10 +91825,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
   directions_local:
   - neg
@@ -91773,7 +91858,7 @@ episodes:
     - difesa
     - military_escalation
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-08-25/news_03.md
@@ -91795,7 +91880,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -92865,12 +92950,12 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neg
     TTF=F:
     - neg
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -92908,7 +92993,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neg
       TTF=F:
       - neg
@@ -92964,7 +93049,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neg
 - date: '2025-08-12'
   theme: geopolitical
@@ -93163,13 +93248,13 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neg
     TTF=F:
     - neg
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-02/news_06.md
     TTF=F:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
@@ -93228,7 +93313,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neg
       TTF=F:
       - neg
@@ -93292,7 +93377,7 @@ episodes:
       - nato
       - negotiation_track
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neg
     - source: card:2026-09-03/news_01.md
       subthemes_local: []
@@ -93322,12 +93407,12 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neg
     TTF=F:
     - neg
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -93365,7 +93450,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neg
       TTF=F:
       - neg
@@ -93421,7 +93506,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neg
 - date: '2025-08-29'
   theme: geopolitical
@@ -93470,10 +93555,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
     - card:2026-12-26/news_02.md
   directions_local:
@@ -93521,7 +93606,7 @@ episodes:
     - military_escalation
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-05-30/news_03.md
@@ -93593,7 +93678,7 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-12-26/news_02.md
       subthemes_local:
@@ -93601,7 +93686,7 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2025-09-15'
   theme: geopolitical
@@ -93687,10 +93772,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-12/news_06.md
     - card:2026-12-26/news_02.md
   directions_local:
@@ -93739,7 +93824,7 @@ episodes:
     - nato
     - nato_airspace_breach
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-05-30/news_03.md
@@ -93817,14 +93902,14 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-12-26/news_02.md
       subthemes_local:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2025-10-09'
   theme: geopolitical
@@ -94031,7 +94116,7 @@ episodes:
   directions_by_reference:
     BZ=F:
     - pos
-    SHLD.L:
+    DFNS.L:
     - pos
     TTF=F:
     - pos
@@ -94043,7 +94128,7 @@ episodes:
     - kb:Russia-Ucraina attrito energetico e regime sanzioni — mappa di episodi datati
       per event study (2022–2026)/Russia-Ucraina- attrito energetico e regime sanzioni
       — mappa di episodi datati per event study (2022–2026).md
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -94121,7 +94206,7 @@ episodes:
     directions_by_reference:
       BZ=F:
       - pos
-      SHLD.L:
+      DFNS.L:
       - pos
       TTF=F:
       - pos
@@ -94267,7 +94352,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi
         operativi, regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_
@@ -95070,14 +95155,14 @@ episodes:
   - neg
   - neutral
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neg
     TTF=F:
     - neg
     ZW=F:
     - neutral
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -95119,7 +95204,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neg
       TTF=F:
       - neg
@@ -95166,7 +95251,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neg
     - source: kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi
         operativi, regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_
@@ -95198,12 +95283,12 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neg
     TTF=F:
     - neg
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -95241,7 +95326,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neg
       TTF=F:
       - neg
@@ -95286,7 +95371,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neg
     - source: kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi
         operativi, regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_
@@ -95311,7 +95396,7 @@ episodes:
   directions_by_reference:
     BZ=F:
     - neg
-    SHLD.L:
+    DFNS.L:
     - neg
     TTF=F:
     - neg
@@ -95323,7 +95408,7 @@ episodes:
       ai mercati — regime ed episodi storici (2013–presente)/Il corridoio cerealicolo
       del Mar Nero- guerra, accordi sul grano e trasmissione ai mercati — regime ed
       episodi storici (2013–presente).md
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -95379,7 +95464,7 @@ episodes:
     directions_by_reference:
       BZ=F:
       - neg
-      SHLD.L:
+      DFNS.L:
       - neg
       TTF=F:
       - neg
@@ -95452,7 +95537,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neg
     - source: kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi
         operativi, regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_
@@ -95483,12 +95568,12 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     TTF=F:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -95522,7 +95607,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       TTF=F:
       - pos
@@ -95558,7 +95643,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2025-12-05'
   theme: geopolitical
@@ -96191,13 +96276,13 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neg
     TTF=F:
     - neg
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -96229,7 +96314,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neg
       TTF=F:
       - neg
@@ -96259,7 +96344,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neg
 - date: '2026-02-01'
   theme: geopolitical
@@ -97815,12 +97900,12 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     TTF=F:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Trattative Russia-Ucraina_ negoziati, cessate il fuoco e accordi operativi,
       regimi ed episodi di mercato (2022-presente)/Trattative Russia-Ucraina_ negoziati,
       cessate il fuoco e accordi operativi, regimi ed episodi di mercato (2022-presente).md
@@ -97854,7 +97939,7 @@ episodes:
     - negotiation_track
     - peace_talks
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       TTF=F:
       - pos
@@ -97890,7 +97975,7 @@ episodes:
       - negotiation_track
       - peace_talks
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
 - date: '2026-03-08'
   theme: geopolitical
@@ -99474,10 +99559,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - neutral
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - kb:Industria della difesa europea e riarmo — regime ed episodi storici (2014–2026)/Industria
       della difesa europea e riarmo — regime ed episodi storici (2014–2026).md
   directions_local:
@@ -99509,7 +99594,7 @@ episodes:
     - military_escalation
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - neutral
     sources:
     - card:2026-08-25/news_03.md
@@ -99533,7 +99618,7 @@ episodes:
       subthemes_local:
       - difesa
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - neutral
 - date: '2026-05-07'
   theme: geopolitical
@@ -99941,12 +100026,12 @@ episodes:
   directions_by_reference:
     BZ=F:
     - pos
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
     BZ=F:
     - card:2026-09-10/news_01.md
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-02/news_06.md
   directions_local:
   - neg
@@ -100033,7 +100118,7 @@ episodes:
     directions_by_reference:
       BZ=F:
       - pos
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-06-16/news_02.md
@@ -100235,7 +100320,7 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: card:2026-09-03/news_01.md
       subthemes_local: []
@@ -101696,10 +101781,10 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
   directions_local:
   - pos
@@ -101730,7 +101815,7 @@ episodes:
     - military_escalation
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
     sources:
     - card:2026-08-25/news_03.md
@@ -101753,7 +101838,7 @@ episodes:
       - difesa
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -102615,12 +102700,12 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    SHLD.L:
+    DFNS.L:
     - pos
     ^VIX:
     - pos
   direction_sources:
-    SHLD.L:
+    DFNS.L:
     - card:2026-09-26/news_03.md
     ^VIX:
     - card:2026-09-14/news_02.md
@@ -102657,7 +102742,7 @@ episodes:
     - military_escalation
     - nato
     directions_by_reference:
-      SHLD.L:
+      DFNS.L:
       - pos
       ^VIX:
       - pos
@@ -102704,7 +102789,7 @@ episodes:
       - military_escalation
       - nato
       directions_by_reference:
-        SHLD.L:
+        DFNS.L:
         - pos
     - source: kb:Industria della difesa europea e riarmo — regime ed episodi storici
         (2014–2026)/Industria della difesa europea e riarmo — regime ed episodi storici
@@ -136450,12 +136535,12 @@ episodes:
   directions_declared:
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -136482,7 +136567,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -136507,7 +136592,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
 - date: '2024-01-18'
   theme: macro_data
@@ -136843,14 +136928,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -136887,7 +136972,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -136905,7 +136990,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -136927,7 +137012,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -137664,12 +137749,12 @@ episodes:
   - neutral
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
@@ -137719,7 +137804,7 @@ episodes:
     - activity_growth
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - pos
@@ -137753,7 +137838,7 @@ episodes:
       directions_by_reference:
         JPY=X:
         - pos
-        1482.T:
+        2561.T:
         - neutral
 - date: '2024-02-19'
   theme: macro_data
@@ -137849,14 +137934,14 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     JPY=X:
     - neg
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -137895,7 +137980,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -137936,7 +138021,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -138202,12 +138287,12 @@ episodes:
   - neutral
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -138277,7 +138362,7 @@ episodes:
     - japan_cpi
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -138314,7 +138399,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
     - source: kb:Giappone; i dati macroeconomici come canale distinto dalla politica
         della Bank of Japan — regime ed episodi storici (2013–presente)/Giappone-
@@ -139972,12 +140057,12 @@ episodes:
   directions_declared:
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -140004,7 +140089,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -140029,7 +140114,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
 - date: '2024-04-24'
   theme: macro_data
@@ -140147,14 +140232,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -140189,7 +140274,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -140207,7 +140292,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -140227,7 +140312,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -141948,14 +142033,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -141990,7 +142075,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -142008,7 +142093,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -142028,7 +142113,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -143504,12 +143589,12 @@ episodes:
   directions_declared:
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -143538,7 +143623,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -143565,7 +143650,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
 - date: '2024-08-26'
   theme: macro_data
@@ -145193,12 +145278,12 @@ episodes:
   directions_declared:
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -145225,7 +145310,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -145250,7 +145335,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
 - date: '2024-10-01'
   theme: macro_data
@@ -146351,7 +146436,7 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     CNY=X:
     - neg
@@ -146363,7 +146448,7 @@ episodes:
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -146476,7 +146561,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -146514,7 +146599,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -147372,7 +147457,7 @@ episodes:
     ^N225: 'La riga non indica una sorpresa rispetto all''atteso e la colonna coincide
       con l''esito riportato nella nota (''Nikkei +1,28%, yen −0,29%''): in questa
       research la colonna a volte è l''esito (2026-09-04 lo dichiara).'
-    1482.T: 'La riga non indica una sorpresa rispetto all''atteso e la colonna coincide
+    2561.T: 'La riga non indica una sorpresa rispetto all''atteso e la colonna coincide
       con l''esito riportato nella nota (''Nikkei +1,28%, yen −0,29%''): in questa
       research la colonna a volte è l''esito (2026-09-04 lo dichiara).'
   directions_local:
@@ -147485,14 +147570,14 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     JPY=X:
     - neg
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -147552,7 +147637,7 @@ episodes:
     - japan_cpi
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -147574,7 +147659,7 @@ episodes:
       directions_by_reference:
         JPY=X:
         - neg
-        1482.T:
+        2561.T:
         - neg
   - event_id: 2024-11-22:macro_data:japan_release
     geo: japan_release
@@ -147583,7 +147668,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -147621,7 +147706,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -147642,7 +147727,7 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     BTP_BUND_SPREAD:
     - pos
@@ -147652,7 +147737,7 @@ episodes:
     JPY=X:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
@@ -147711,7 +147796,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -147732,7 +147817,7 @@ episodes:
       directions_by_reference:
         JPY=X:
         - neg
-        1482.T:
+        2561.T:
         - neg
   - event_id: 2024-11-29:macro_data:eurozone_release
     geo: eurozone_release
@@ -148767,7 +148852,7 @@ episodes:
     JPY=X: 'La riga non indica una sorpresa rispetto all''atteso e la colonna coincide
       con l''esito riportato nella nota (''yen si rafforzò, hike gennaio atteso''):
       in questa research la colonna a volte è l''esito (2026-09-04 lo dichiara).'
-    1482.T: 'La riga non indica una sorpresa rispetto all''atteso e la colonna coincide
+    2561.T: 'La riga non indica una sorpresa rispetto all''atteso e la colonna coincide
       con l''esito riportato nella nota (''yen si rafforzò, hike gennaio atteso''):
       in questa research la colonna a volte è l''esito (2026-09-04 lo dichiara).'
     IEF: 'Release non USA (Giappone): il canale verso i Treasury è di secondo ordine
@@ -151257,14 +151342,14 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     JPY=X:
     - neg
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -151301,7 +151386,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -151339,7 +151424,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -153239,14 +153324,14 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     JPY=X:
     - neg
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -153306,7 +153391,7 @@ episodes:
     - japan_cpi
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -153328,7 +153413,7 @@ episodes:
       directions_by_reference:
         JPY=X:
         - neg
-        1482.T:
+        2561.T:
         - neg
   - event_id: 2025-05-23:macro_data:japan_release
     geo: japan_release
@@ -153337,7 +153422,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -153375,7 +153460,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -153466,14 +153551,14 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     JPY=X:
     - neg
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -153510,7 +153595,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -153548,7 +153633,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -153763,14 +153848,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -153805,7 +153890,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -153823,7 +153908,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -153843,7 +153928,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -154359,12 +154444,12 @@ episodes:
   directions_declared:
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -154391,7 +154476,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -154416,7 +154501,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
 - date: '2025-07-30'
   theme: macro_data
@@ -156701,7 +156786,7 @@ episodes:
   - neg
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     EURUSD=X:
     - neutral
@@ -156712,7 +156797,7 @@ episodes:
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -156797,7 +156882,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -156835,7 +156920,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -158097,14 +158182,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -158139,7 +158224,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -158157,7 +158242,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -158177,7 +158262,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -158954,14 +159039,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -158996,7 +159081,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -159014,7 +159099,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -159034,7 +159119,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -159950,14 +160035,14 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     JPY=X:
     - neg
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -159996,7 +160081,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -160037,7 +160122,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -160508,14 +160593,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -160552,7 +160637,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -160570,7 +160655,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -160592,7 +160677,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -160710,14 +160795,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -160754,7 +160839,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -160772,7 +160857,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -160794,7 +160879,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -161633,7 +161718,7 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     DX-Y.NYB:
     - neg
@@ -161655,7 +161740,7 @@ episodes:
     - neg
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -161815,7 +161900,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -161833,7 +161918,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -161853,7 +161938,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -162696,14 +162781,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -162738,7 +162823,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -162756,7 +162841,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -162776,7 +162861,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -164411,12 +164496,12 @@ episodes:
   directions_declared:
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -164443,7 +164528,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -164468,7 +164553,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
 - date: '2026-06-30'
   theme: macro_data
@@ -166218,7 +166303,7 @@ episodes:
     ^N225: 'La colonna (''JPY pos; ^N225 pos; 1482.T neg'') contraddice il segno della
       sorpresa scritta nella riga (''PIL +1,1%, atteso ~2%'') e coincide con l''esito
       della nota: è l''esito, non l''attesa.'
-    1482.T: 'La colonna (''JPY pos; ^N225 pos; 1482.T neg'') contraddice il segno
+    2561.T: 'La colonna (''JPY pos; ^N225 pos; 1482.T neg'') contraddice il segno
       della sorpresa scritta nella riga (''PIL +1,1%, atteso ~2%'') e coincide con
       l''esito della nota: è l''esito, non l''attesa.'
     ^FVX: 'Dato cinese sulle vendite al dettaglio: nessun canale meccanico sul rendimento
@@ -166613,12 +166698,12 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     JPY=X:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:Giappone; i dati macroeconomici come canale distinto dalla politica della
       Bank of Japan — regime ed episodi storici (2013–presente)/Giappone- i dati macroeconomici
       come canale distinto dalla politica della Bank of Japan — regime ed episodi
@@ -166676,7 +166761,7 @@ episodes:
     - japan_release
     - michigan_inflation_expectations
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -166701,7 +166786,7 @@ episodes:
       directions_by_reference:
         JPY=X:
         - neg
-        1482.T:
+        2561.T:
         - neg
     - source: kb:Il consumatore statunitense; sentimento dichiarato, spesa realizzata
         e anticipo sul mercato del lavoro — regime ed episodi storici (2000–2026)/Il
@@ -167179,7 +167264,7 @@ episodes:
       e la nota segnala la contaminazione del payroll USA lo stesso giorno.'
     ^N225: 'Riga: ''JPY pos (realizzato)'' — la colonna è l''esito, dichiaratamente;
       e la nota segnala la contaminazione del payroll USA lo stesso giorno.'
-    1482.T: 'Riga: ''JPY pos (realizzato)'' — la colonna è l''esito, dichiaratamente;
+    2561.T: 'Riga: ''JPY pos (realizzato)'' — la colonna è l''esito, dichiaratamente;
       e la nota segnala la contaminazione del payroll USA lo stesso giorno.'
   directions_local:
   - pos
@@ -167993,7 +168078,7 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     DX-Y.NYB:
     - neg
@@ -168016,7 +168101,7 @@ episodes:
     ^TYX:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -168233,7 +168318,7 @@ episodes:
     - inflation_upside
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       JPY=X:
       - neg
@@ -168271,7 +168356,7 @@ episodes:
       - inflation_upside
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -168846,12 +168931,12 @@ episodes:
   directions_declared:
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -168880,7 +168965,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -168907,7 +168992,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
 - date: '2026-10-28'
   theme: macro_data
@@ -169012,12 +169097,12 @@ episodes:
   directions_declared:
   - neutral
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neutral
     JPY=X:
     - neutral
   direction_sources:
-    1482.T:
+    2561.T:
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
       dei rialzi BoJ_ trasmissione a yen, JGB e Nikkei (2013-2026).md
@@ -169046,7 +169131,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neutral
       JPY=X:
       - neutral
@@ -169073,7 +169158,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neutral
 - date: '2026-11-02'
   theme: macro_data
@@ -169512,14 +169597,14 @@ episodes:
   directions_declared:
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     JPY=X:
     - pos
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -169556,7 +169641,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -169574,7 +169659,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -169596,7 +169681,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -169618,7 +169703,7 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - pos
     BONO_BUND_SPREAD:
     - neg
@@ -169631,7 +169716,7 @@ episodes:
     ^N225:
     - pos
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-12-25/news_03.md
     - kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_ trasmissione
       a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto le attese nel ciclo
@@ -169747,7 +169832,7 @@ episodes:
     - inflation_print
     - japan_release
     directions_by_reference:
-      1482.T:
+      2561.T:
       - pos
       JPY=X:
       - pos
@@ -169765,7 +169850,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -169787,7 +169872,7 @@ episodes:
       - inflation_print
       - japan_release
       directions_by_reference:
-        1482.T:
+        2561.T:
         - pos
     - source: kb:CPI giapponese sopra e sotto le attese nel ciclo dei rialzi BoJ_
         trasmissione a yen, JGB e Nikkei (2013-2026)/CPI giapponese sopra e sotto
@@ -185413,7 +185498,7 @@ episodes:
   - neg
   - pos
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
     CNY=X:
     - pos
@@ -185422,7 +185507,7 @@ episodes:
     ^N225:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-09-20/news_03.md
     CNY=X:
     - card:2026-09-20/news_03.md
@@ -185528,7 +185613,7 @@ episodes:
     - rate_decision
     - term_premium
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
       CNY=X:
       - pos
@@ -185597,7 +185682,7 @@ episodes:
       directions_by_reference:
         CNY=X:
         - pos
-        1482.T:
+        2561.T:
         - neg
   - event_id: 2022-12-20:monetary_policy:japan_release
     geo: japan_release
@@ -188411,10 +188496,10 @@ episodes:
   directions_declared:
   - neg
   directions_by_reference:
-    1482.T:
+    2561.T:
     - neg
   direction_sources:
-    1482.T:
+    2561.T:
     - card:2026-08-21/news_05.md
   direction_review_excluded:
     JPY=X: 'Riga: ''JPY volatile'' — volatilità non è una direzione. Nessun verso
@@ -188531,7 +188616,7 @@ episodes:
     - term_premium
     - ycc
     directions_by_reference:
-      1482.T:
+      2561.T:
       - neg
     sources:
     - card:2026-06-15/news_02.md
@@ -188555,7 +188640,7 @@ episodes:
       - guidance_pivot
       - term_premium
       directions_by_reference:
-        1482.T:
+        2561.T:
         - neg
     - source: card:2026-08-21/news_06.md
       subthemes_local:
@@ -204935,7 +205020,7 @@ episodes:
       il 28/4 senza cambiare il tasso (boj.or.jp, Statement on Monetary Policy del
       28/4; le variazioni sono del 16/6 e del 18/9). Il 30/4 resta l'intervento del
       MoF, che cade sulla seduta del 1/5. Evento mal datato. Revisione Claude 2026-10-17.
-    1482.T: 'Nessun rialzo BoJ il 30/4: la riunione di aprile si è chiusa il 28/4
+    2561.T: 'Nessun rialzo BoJ il 30/4: la riunione di aprile si è chiusa il 28/4
       a tasso invariato (boj.or.jp, Statement on Monetary Policy del 28/4). Il 30/4
       c''è solo l''intervento sul cambio, che non tocca il canale dei tassi. Evento
       mal datato. Revisione Claude 2026-10-17.'

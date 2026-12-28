@@ -48,6 +48,7 @@ Base: 17 asset originali.
 | 2026-11-13 | `MXN=X` `EWW` | Messico: revisione USMCA scartata il 2026-07-01 con "MXN/CAD non in DB", non rinnovo misurato solo su indici diluiti il 07-02, minaccia di raddoppio dei dazi per i migranti scartata il 11-13. Correlazione massima: 0,49 per `MXN=X` (`AUD=X`), 0,62 per `EWW` (`EZA`). Il peso è un cambio libero: è lui il canale di lettura |
 | 2026-11-28 | `BONO_BUND_SPREAD` | serie derivata (come `OAT_BUND_SPREAD`), non un ticker yfinance: voto spagnolo del giorno dopo scartato per assenza di qualunque asset spagnolo, tutte le altre misure erano `BTP_BUND_SPREAD` (contagio) e `^STOXX50E` (diluito). Aggiunta alla **prima occorrenza** su richiesta esplicita del maintainer, in deroga al criterio della ripetizione: costo ricorrente, il refresh è manuale come per BTP e OAT.|
 | 2026-12-17 | `CARB.L` | prezzo della CO₂ UE: congelamento della riforma ETS (2026-12-13) senza asset. Il future EUA non è su yfinance, `CARB.L` è il proxy (max correlazione 0,24 con `FTSEMIB.MI`). Scartato `KRBN` (carbonio globale: California e RGGI). ⚠ ETC poco scambiato: affidabile dal 2021-10, OHLC spesso incoerente (conta solo il close). Mappato in `regulatory` e `commodity_energy` come secondario. Aggiunto alla prima occorrenza su richiesta del maintainer |
+| 2026-12-27 | `DFNS.L` `2561.T` | **sostituiscono due etichette sbagliate.** `SHLD.L` era sicurezza informatica (0,86 con `CIBR`), non difesa; `1482.T` sono Treasury USA 7-10 anni coperti in yen, non JGB. `DFNS.L` preferito a `NATO.L` perché questo resta a 0,66 con `CIBR` contro 0,41 (con `ITA` 0,65; correlazioni settimanali dal 07/2023). Storia più corta: difesa dal 2023-03, JGB dal 2020-02. I due vecchi restano in DB solo per le previsioni già registrate. Studi e schede non riscritti: `FONDO_GIUSTO` in `analogues.py` passa il verso al fondo giusto. Prezzi di prima: `~/Claude/_backups/fondi-20261227/` |
 
 ## Lacune aperte
 
@@ -83,6 +84,8 @@ aggiungibile, ma il suo canale è la ritorsione tariffaria USA-Cina e nessuna sc
 
 ## Trappole note
 
+- **Il nome del fondo si controlla alla fonte** (`yf.Ticker(t).info['longName']`), non a memoria:
+  `SHLD.L` e `1482.T` sono rimasti quattro mesi con il nome di un altro fondo.
 - Un ETF "sul tema X" spesso traccia lo stesso sottostante di un asset già in DB.
   **Misura la correlazione dei rendimenti giornalieri prima di aggiungerlo**: sopra
   ~0,85 è un duplicato, non una copertura nuova.

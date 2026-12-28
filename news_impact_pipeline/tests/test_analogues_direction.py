@@ -43,6 +43,12 @@ class DirectionTests(unittest.TestCase):
         self.assertEqual(self.run_find(eps, direction='neg', reference='IYT')[0], {'2019-05-12'})
         self.assertEqual(self.run_find(eps, reference='UNKNOWN')[0], set())
 
+    def test_old_mislabelled_funds_point_to_the_right_ones(self):
+        # studi e schede scrivono SHLD.L per "difesa" e 1482.T per "JGB": erano altri fondi
+        eps = [self.episode('2025-03-05', {'DFNS.L': ['pos'], '2561.T': ['neg']})]
+        self.assertEqual(self.run_find(eps, reference='SHLD.L')[0], {'2025-03-05'})
+        self.assertEqual(self.run_find(eps, direction='neg', reference='1482.T')[0], {'2025-03-05'})
+
     def test_review_veto_excludes_an_existing_card_declaration(self):
         episode = self.episode('2025-01-15', {'BZ=F': ['neg']})
         episode['direction_review_excluded'] = {'BZ=F': 'eventi opposti nella stessa data'}

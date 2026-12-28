@@ -35,6 +35,10 @@ KB_DIR = Path.home() / "Claude" / "mercati_finanza" / "knowledge_base"
 LIB_PATH = KB_DIR / "_episodes.yaml"   # prefisso "_" → build_catalog lo ignora
 REVIEW_PATH = KB_DIR / "_direction_reviews.yaml"
 CARD_EXCLUSIONS_PATH = KB_DIR / "_card_exclusions.yaml"
+# Fondi con l'etichetta sbagliata fino al 27/12/2026: studi e schede scrivono SHLD.L intendendo
+# "difesa" (e' sicurezza informatica) e 1482.T intendendo "JGB" (sono Treasury USA). Il verso
+# vale per il significato, quindi passa al fondo giusto; gli studi non si riscrivono.
+FONDO_GIUSTO = {"SHLD.L": "DFNS.L", "1482.T": "2561.T"}
 TAXONOMY_PATH = Path(__file__).with_name("subtheme_taxonomy.yaml")
 
 DATE_RE = re.compile(r"\b(\d{4}-\d{2}-\d{2})\b")
@@ -467,6 +471,7 @@ def cmd_build():
             declared=False, dir_declared=(), direction_reference="", where=""):
         if not theme or not DATE_RE.fullmatch(d):
             return
+        direction_reference = FONDO_GIUSTO.get(direction_reference, direction_reference)
         if d > today:
             return   # una data futura non è un episodio: è un orizzonte citato nel testo
         key = (d, theme)
@@ -592,6 +597,7 @@ def cmd_build():
     reviews = yaml.safe_load(REVIEW_PATH.read_text(encoding="utf-8")) if REVIEW_PATH.exists() else {}
     for row in (reviews or {}).get("reviews", []):
         d, theme, ref = (str(row.get(k, "")).strip() for k in ("date", "theme", "reference"))
+        ref = FONDO_GIUSTO.get(ref, ref)
         source = str(row.get("source", "")).strip()
         reason = str(row.get("reason", "")).strip()
         key = (d, theme, ref)
@@ -895,6 +901,7 @@ def cmd_find(theme: str, direction: str | None, before: str | None,
             note += " [⚠ specificare --direction-reference TICKER: Verso senza asset è ambiguo; nessun episodio selezionato]"
         else:
             reference = direction_reference.strip()
+            reference = FONDO_GIUSTO.get(reference, reference)
             missing = sum(not e.get("directions_by_reference", {}).get(reference) for e in eps)
             conflicts = sum(len(set(e.get("directions_by_reference", {}).get(reference, []))) > 1 for e in eps)
             vetoed = sum(reference in e.get("direction_review_excluded", {}) for e in eps)

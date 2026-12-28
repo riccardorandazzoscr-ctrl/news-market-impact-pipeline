@@ -13,7 +13,7 @@ Come si esegue (dal Terminale, dentro la cartella del progetto):
 """
 
 from pathlib import Path
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 import sqlite3
 import time
 
@@ -123,11 +123,12 @@ ASSETS = [
     {"ticker": "EIDO",        "name": "iShares MSCI Indonesia ETF",         "asset_class": "equity",    "region": "indonesia", "currency": "USD", "source": "yfinance", "description": "ETF azionario Indonesia (USD) — canale equity per elezioni/politica indonesiana", "download": True},
 
     # --- Difesa + Corea/Taiwan (2026-08-10, lacune più ricorrenti nelle schede) ---
-    # Difesa: nessun ETF europeo puro con storia lunga su yfinance. SHLD.L è il
-    # miglior compromesso (storia dal 2018, la più lunga fra i candidati testati)
-    # ma è un ETF difesa/sicurezza GLOBALE a forte esposizione NATO/Europa, non
-    # puramente europeo — trattalo come proxy, non come indice EU-only.
-    {"ticker": "SHLD.L",      "name": "HANetf Future of Defence UCITS ETF", "asset_class": "equity",    "region": "global",    "currency": "USD", "source": "yfinance", "description": "ETF tematico difesa/sicurezza globale (forte esposizione NATO/Europa) — proxy per industria della difesa; non è un indice EU-only puro", "download": True},
+    # Difesa: nessun ETF europeo puro con storia lunga su yfinance. DFNS.L (dal
+    # 2026-12-27, al posto di SHLD.L che era un fondo di sicurezza informatica)
+    # è un ETF difesa GLOBALE, non puramente europeo — trattalo come proxy, non come indice EU-only.
+    {"ticker": "DFNS.L",      "name": "VanEck Defense UCITS ETF",         "asset_class": "equity",    "region": "global",    "currency": "USD", "source": "yfinance", "description": "ETF difesa globale (USA, Europa, Asia) — proxy per industria della difesa; non è un indice solo europeo. Storia dal 2023-03", "download": True},
+    # Non e' difesa: resta solo per valutare le previsioni gia' registrate (vedi copertura_asset.md).
+    {"ticker": "SHLD.L",      "name": "iShares Digital Security UCITS ETF", "asset_class": "equity",    "region": "global",    "currency": "USD", "source": "yfinance", "description": "ETF sicurezza informatica globale. ⚠ Fino al 27/12/2026 era etichettato per errore come difesa: per la difesa usa DFNS.L", "download": True},
     {"ticker": "EWY",         "name": "iShares MSCI South Korea ETF",       "asset_class": "equity",    "region": "korea",     "currency": "USD", "source": "yfinance", "description": "ETF azionario Corea del Sud — canale diretto per Samsung/SK Hynix (memoria/HBM), epicentro ricorrente della volatilità AI-hardware", "download": True},
     {"ticker": "EWT",         "name": "iShares MSCI Taiwan ETF",            "asset_class": "equity",    "region": "taiwan",    "currency": "USD", "source": "yfinance", "description": "ETF azionario Taiwan — canale diretto per TSMC/semiconduttori avanzati; anche proxy del rischio geopolitico Taiwan/Cina", "download": True},
 
@@ -172,12 +173,14 @@ ASSETS = [
     # 2026-08-18 l'endpoint Stooq risponde 404 anche sui simboli che funzionavano.
     # Si ripiega su ETF obbligazionari quotati, con la stessa convenzione di EXX6.DE.
     # ⚠ SEGNO MISTO IN QUESTO GRUPPO: ^TYX e' un RENDIMENTO (sale = selloff),
-    # IGLT.L / 1482.T / VGB.AX sono PREZZI (scendono = selloff). In un selloff
+    # IGLT.L / 2561.T / VGB.AX sono PREZZI (scendono = selloff). In un selloff
     # globale sincronizzato la tabella mostra ^TYX positivo e gli altri tre
     # negativi: e' coerenza, non divergenza. Da dichiarare in ogni scheda.
     {"ticker": "^TYX",        "name": "US Treasury 30Y yield",               "asset_class": "fixed_income", "region": "US",        "currency": "USD", "source": "yfinance", "description": "Rendimento Treasury USA a 30 anni — la scadenza dove si manifesta il premio a termine (^TNX e' il 10Y e ne cattura solo una parte). RENDIMENTO: sale quando i titoli scendono", "download": True},
     {"ticker": "IGLT.L",      "name": "iShares Core UK Gilts UCITS ETF",     "asset_class": "fixed_income", "region": "uk",        "currency": "GBP", "source": "yfinance", "description": "ETF su Gilt britannici — proxy della curva UK (crisi LDI 2022, budget autunnali). PREZZO: si muove inverso ai rendimenti", "download": True},
-    {"ticker": "1482.T",      "name": "iShares Core Japan Gov Bond ETF",     "asset_class": "fixed_income", "region": "japan",     "currency": "JPY", "source": "yfinance", "description": "ETF su JGB giapponesi — proxy della curva Giappone (aste super-long, fine dello YCC, premio a termine). PREZZO: si muove inverso ai rendimenti. Storia dal 2016-05, piu' corta degli altri", "download": True},
+    {"ticker": "2561.T",      "name": "iShares Core Japan Gov Bond ETF",     "asset_class": "fixed_income", "region": "japan",     "currency": "JPY", "source": "yfinance", "description": "ETF su JGB giapponesi — proxy della curva Giappone (aste super-long, fine dello YCC, premio a termine). PREZZO: si muove inverso ai rendimenti. Storia dal 2020-02", "download": True},
+    # Non sono JGB: resta solo per valutare le previsioni gia' registrate (vedi copertura_asset.md).
+    {"ticker": "1482.T",      "name": "iShares Core 7-10Y US Treasury JPY Hedged ETF", "asset_class": "fixed_income", "region": "US", "currency": "JPY", "source": "yfinance", "description": "Treasury USA 7-10 anni con cambio coperto in yen. PREZZO. ⚠ Fino al 27/12/2026 era etichettato per errore come JGB: per i JGB usa 2561.T", "download": True},
     {"ticker": "VGB.AX",      "name": "Vanguard Australian Gov Bond ETF",    "asset_class": "fixed_income", "region": "australia", "currency": "AUD", "source": "yfinance", "description": "ETF su titoli di Stato australiani — proxy della curva ACGB, la quarta del selloff sincronizzato 2026. PREZZO: si muove inverso ai rendimenti. Storia dal 2012-04", "download": True},
 
     # --- Azionario canadese e chimica europea (2026-08-18) ---------------------
@@ -198,7 +201,7 @@ ASSETS = [
     # riempiono i buchi PRIMA che una notizia li scopra. Ogni voce cita la data in
     # cui la lacuna era già stata segnalata e mai colmata.
     #
-    # Settoriali azionari: l'universo aveva SOXX, EXH9.DE, EXV7.DE e SHLD.L ma
+    # Settoriali azionari: l'universo aveva SOXX, EXH9.DE, EXV7.DE e SHLD.L (allora creduto difesa) ma
     # nessun modo di distinguere "il mercato ignora lo shock" da "il mercato lo ha
     # ruotato dentro l'indice" — la spiegazione alternativa piu' plausibile a meta'
     # dei nostri risultati piatti sull'azionario (lacuna del 2026-08-12).
@@ -206,7 +209,7 @@ ASSETS = [
     {"ticker": "XLE",         "name": "Energy Select Sector SPDR",           "asset_class": "equity",       "region": "US",        "currency": "USD", "source": "yfinance", "description": "Energia azionaria USA — distingue lo shock sul prezzo del greggio (BZ=F) dalla reazione degli utili del settore; serve per i test di rotazione settoriale", "download": True},
     {"ticker": "IYT",         "name": "iShares U.S. Transportation ETF",     "asset_class": "equity",       "region": "US",        "currency": "USD", "source": "yfinance", "description": "Trasporti/logistica USA — proxy quotato dei costi di trasporto (chokepoint marittimi, noli, carburante): l'universo non aveva alcun indice di noli (lacuna 2026-08-10)", "download": True},
     {"ticker": "XLV",         "name": "Health Care Select Sector SPDR",      "asset_class": "equity",       "region": "US",        "currency": "USD", "source": "yfinance", "description": "Sanitario USA — canale per drug pricing e regolazione farmaceutica, tema `regulatory` ricorrente che senza proxy resta fuori dal triage (lacuna 2026-08-05)", "download": True},
-    {"ticker": "ITA",         "name": "iShares U.S. Aerospace & Defense",    "asset_class": "equity",       "region": "US",        "currency": "USD", "source": "yfinance", "description": "Difesa USA — complementare a SHLD.L (globale/NATO-Europa): insieme separano un impulso di spesa americano da uno europeo (lacuna 2026-08-09)", "download": True},
+    {"ticker": "ITA",         "name": "iShares U.S. Aerospace & Defense",    "asset_class": "equity",       "region": "US",        "currency": "USD", "source": "yfinance", "description": "Difesa USA — complementare a DFNS.L (globale): insieme separano un impulso di spesa americano da uno europeo (lacuna 2026-08-09)", "download": True},
     {"ticker": "REMX",        "name": "VanEck Rare Earth & Strategic Metals", "asset_class": "equity",      "region": "global",    "currency": "USD", "source": "yfinance", "description": "Minatori di terre rare e metalli strategici — il canale che LIT non copre (LIT e' la catena batterie, dominata da produttori di celle asiatici): controlli all'export cinesi su gallio/germanio/terre rare (lacuna 2026-08-05 e 2026-08-08)", "download": True},
     {"ticker": "TAN",         "name": "Invesco Solar ETF",                   "asset_class": "equity",       "region": "global",    "currency": "USD", "source": "yfinance", "description": "Solare — con URA e LIT completa la transizione energetica; polisilicio e politiche sul fotovoltaico (lacuna 2026-08-08)", "download": True},
     {"ticker": "INDA",        "name": "iShares MSCI India ETF",              "asset_class": "equity",       "region": "india",     "currency": "USD", "source": "yfinance", "description": "Azionario India — grande importatore netto di energia, canale piu' pulito di EEM per la trasmissione di uno shock petrolifero a un'economia emergente (lacuna 2026-08-12 e 2026-08-13). Storia dal 2012-02", "download": True},
@@ -389,10 +392,75 @@ def _to_int(value):
     return None if pd.isna(value) else int(value)
 
 
-def download_one(ticker, start=START_DATE, end=END_DATE):
-    """Scarica i prezzi di UN ticker da yfinance e restituisce una tabella.
+# Fino a questa data (compresa) Yahoo dava la chiusura GIUSTA per il peso messicano: misurato
+# il 27/12/2026 confrontando ogni chiusura con l'apertura del giorno stesso e del giorno dopo.
+CHIUSURA_FX_GIUSTA_FINO = {"MXN=X": "2018-03-31"}
+APERTURA_SBALLATA = 0.04    # quanto fuori dall'escursione del giorno prima (es. ZAR 14/11/2024: 18%)
+ORARI_MAX_GIORNI = 725      # Yahoo da' i prezzi orari solo per gli ultimi 730 giorni
 
-    `end` e' escluso, come in yfinance. update_market_data passa la sua finestra."""
+
+def chiusure_fx(ticker, df, orari, oggi):
+    """Mette la chiusura vera nelle barre dei cambi (`=X`); gli altri ticker escono intatti.
+
+    Yahoo da' apertura, massimo e minimo giusti, ma come chiusura ripete il prezzo di inizio
+    giornata (mezzanotte di Londra): la reazione a una notizia finiva nella seduta DOPO.
+    - lunedi'-giovedi': la chiusura e' l'apertura della barra del giorno dopo, salvo le aperture
+      sballate: lontane dall'escursione del giorno e gia' rientrate quello seguente (o, la
+      mattina dopo, smentite dall'ultimo prezzo orario);
+    - venerdi', o se il giorno dopo manca: l'ultimo prezzo orario (`orari`: {giorno: prezzo}),
+      altrimenti l'apertura successiva. Quella del lunedi' contiene pero' le notizie del fine
+      settimana, quindi il valore si tiene dentro minimo e massimo della giornata;
+    - barra di oggi: resta com'e', e' il prezzo corrente (nasce 'provisional').
+    Senza nessun prezzo utile la chiusura resta vuota, e store_prices non scrive la riga.
+    """
+    if not ticker.endswith("=X") or df.empty:
+        return df
+    giorni = [t.date() for t in df.index]
+    chiuse = [_to_float(c) for c in df["Close"]]
+    aperture = [_to_float(a) for a in df["Open"]]
+    for i, giorno in enumerate(giorni):
+        if giorno >= oggi or giorno.isoformat() <= CHIUSURA_FX_GIUSTA_FINO.get(ticker, ""):
+            continue
+        dopo = aperture[i + 1] if i + 1 < len(giorni) else None
+        poi = aperture[i + 2] if i + 2 < len(giorni) else None
+        minimo, massimo = _to_float(df["Low"].iloc[i]), _to_float(df["High"].iloc[i])
+
+        def dentro(p):
+            return p if None in (p, minimo, massimo) else min(max(p, minimo), massimo)
+
+        sballata = dopo is not None and abs(dopo / dentro(dopo) - 1) > APERTURA_SBALLATA
+        if sballata and poi is not None:
+            sballata = abs(poi - dentro(poi)) < abs(dopo - dentro(dopo)) / 2
+        elif sballata:      # la mattina dopo `poi` non c'e' ancora: decide il prezzo orario
+            sera = orari.get(giorno, dopo)
+            sballata = abs(dopo - sera) > abs(dentro(dopo) - sera)
+        if (dopo is not None and not sballata and giorno.weekday() < 4
+                and giorni[i + 1] - giorno == timedelta(days=1)):
+            chiuse[i] = dopo
+        else:
+            chiuse[i] = dentro(orari.get(giorno, dopo))
+    df = df.copy()
+    df["Close"] = df["Adj Close"] = pd.Series(chiuse, index=df.index, dtype=float)
+    return df
+
+
+def ultimi_prezzi_orari(ticker, start, end, oggi):
+    """{giorno: ultimo prezzo orario} per un cambio, ora di Londra. Vuoto se la fonte non risponde.
+
+    Un giorno conta solo se i prezzi arrivano almeno alle 20: prima non e' una chiusura."""
+    da = max(start, (oggi - timedelta(days=ORARI_MAX_GIORNI)).isoformat())
+    if end is not None and da >= end:
+        return {}
+    try:
+        ore = _scarica(ticker, da, end, interval="1h")["Close"].dropna()
+        ore.index = ore.index.tz_convert("Europe/London")
+    except Exception as e:
+        print(f"      ({ticker}: prezzi orari non disponibili: {e})")
+        return {}
+    return {t.date(): float(p) for t, p in ore.sort_index().items() if t.hour >= 20}
+
+
+def _scarica(ticker, start, end, **altro):
     df = yf.download(
         ticker,
         start=start,
@@ -400,11 +468,24 @@ def download_one(ticker, start=START_DATE, end=END_DATE):
         auto_adjust=False,   # vogliamo sia "Close" sia "Adj Close"
         progress=False,
         threads=False,
+        **altro,
     )
     # Con un solo ticker yfinance puo' restituire colonne "a due livelli":
     # le appiattiamo tenendo solo il nome ("Open", "Close", ...).
     if isinstance(df.columns, pd.MultiIndex):
         df.columns = df.columns.get_level_values(0)
+    return df
+
+
+def download_one(ticker, start=START_DATE, end=END_DATE, oggi=None):
+    """Scarica i prezzi di UN ticker da yfinance e restituisce una tabella.
+
+    `end` e' escluso, come in yfinance. update_market_data passa la sua finestra.
+    I cambi escono con la chiusura gia' corretta (vedi chiusure_fx)."""
+    df = _scarica(ticker, start, end)
+    if ticker.endswith("=X") and not df.empty:
+        oggi = oggi or date.today()
+        df = chiusure_fx(ticker, df, ultimi_prezzi_orari(ticker, start, end, oggi), oggi)
     return df
 
 

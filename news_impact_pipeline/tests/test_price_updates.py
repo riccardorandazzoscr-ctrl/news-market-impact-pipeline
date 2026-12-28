@@ -15,6 +15,7 @@ from unittest.mock import patch
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import bootstrap_market_data as bmd
 from bootstrap_market_data import create_database, store_prices
 import diagnosi_serie as ds
 import update_market_data as umd
@@ -353,6 +354,103 @@ class SeduteMancanti(unittest.TestCase):
     def test_prima_della_nascita_della_serie_non_manca_niente(self):
         self.serie("^GDAXI"); self.serie("EXX6.DE", giorni=60)
         self.assertEqual(ds.sedute_mancanti(self.conn, "EXX6.DE", "2025-01-01", "2026-09-15"), [])
+
+
+class ChiusureDeiCambi(unittest.TestCase):
+    """Yahoo ripete come chiusura dei cambi il prezzo di INIZIO giornata (audit 2026-12-27):
+    la reazione finiva nella seduta dopo. Prezzi inventati, forma vera della fonte."""
+
+    def yahoo(self, *righe):
+        """righe = (data, open, high, low, close)"""
+        return pd.DataFrame([{"Open": o, "High": h, "Low": l, "Close": c, "Adj Close": c, "Volume": 0}
+                             for _, o, h, l, c in righe], index=pd.to_datetime([r[0] for r in righe]))
+
+    def chiusure(self, df, orari=None, ticker="EURUSD=X", oggi=date(2026, 12, 15)):
+        out = bmd.chiusure_fx(ticker, df, orari or {}, oggi)
+        self.assertTrue((out["Close"].fillna(-1) == out["Adj Close"].fillna(-1)).all())
+        return [None if pd.isna(c) else round(c, 4) for c in out["Close"]]
+
+    # giovedi' 10, venerdi' 11, lunedi' 14, martedi' 15 dicembre 2026
+    SETTIMANA = (("2026-12-10", 1.10, 1.11, 1.04, 1.10), ("2026-12-11", 1.05, 1.07, 1.03, 1.05),
+                 ("2026-12-14", 1.20, 1.21, 1.18, 1.20), ("2026-12-15", 1.19, 1.20, 1.18, 1.195))
+
+    def test_la_chiusura_e_l_apertura_del_giorno_dopo(self):
+        c = self.chiusure(self.yahoo(*self.SETTIMANA))
+        self.assertEqual((c[0], c[2]), (1.05, 1.19))
+
+    def test_la_barra_di_oggi_resta_il_prezzo_corrente(self):
+        self.assertEqual(self.chiusure(self.yahoo(*self.SETTIMANA))[3], 1.195)
+
+    def test_il_venerdi_non_contiene_le_notizie_del_fine_settimana(self):
+        # il lunedi' apre a 1.20 per una notizia di domenica: venerdi' non c'era
+        self.assertEqual(self.chiusure(self.yahoo(*self.SETTIMANA), {date(2026, 12, 11): 1.06})[1], 1.06)
+
+    def test_venerdi_senza_prezzo_orario_resta_dentro_l_escursione_del_giorno(self):
+        self.assertEqual(self.chiusure(self.yahoo(*self.SETTIMANA))[1], 1.07)
+
+    def test_prezzo_orario_fuori_dall_escursione_viene_riportato_dentro(self):
+        self.assertEqual(self.chiusure(self.yahoo(*self.SETTIMANA), {date(2026, 12, 11): 9.0})[1], 1.07)
+
+    def test_ultimo_giorno_chiuso_senza_barra_successiva(self):
+        # sabato: il venerdi' si prende dai prezzi orari; se mancano, meglio niente che sbagliato
+        df = self.yahoo(*self.SETTIMANA[:2]); sabato = date(2026, 12, 12)
+        self.assertEqual(self.chiusure(df, {date(2026, 12, 11): 1.06}, oggi=sabato), [1.05, 1.06])
+        self.assertEqual(self.chiusure(df, oggi=sabato), [1.05, None])
+
+    def test_chiusura_vuota_della_fonte_viene_riempita(self):
+        df = self.yahoo(("2026-12-10", 1.10, 1.11, 1.04, None), *self.SETTIMANA[1:])
+        self.assertEqual(self.chiusure(df)[0], 1.05)
+
+    def test_il_peso_messicano_era_giusto_fino_a_marzo_2018(self):
+        df = self.yahoo(("2018-03-27", 18.3, 18.5, 18.2, 18.4), ("2018-03-28", 18.6, 18.7, 18.5, 18.65),
+                        ("2018-04-10", 18.2, 18.4, 18.1, 18.2), ("2018-04-11", 18.3, 18.4, 18.1, 18.3))
+        self.assertEqual(self.chiusure(df, ticker="MXN=X")[::2], [18.4, 18.3])
+        for altro in ("EURUSD=X", "MYR=X"):
+            self.assertEqual(self.chiusure(df, ticker=altro)[0], 18.6)
+
+    # mercoledi' 13, giovedi' 14, venerdi' 15 novembre 2024: apertura di giovedi' a -18%
+    def test_un_apertura_sballata_che_rientra_subito_non_diventa_una_chiusura(self):
+        df = self.yahoo(("2024-11-13", 18.2, 18.4, 18.1, 18.2), ("2024-11-14", 14.8, 18.3, 14.8, 14.8),
+                        ("2024-11-15", 18.2, 18.3, 18.0, 18.2))
+        self.assertEqual(self.chiusure(df, ticker="ZAR=X")[0], 18.1)
+        self.assertEqual(self.chiusure(df, {date(2024, 11, 13): 18.25}, ticker="ZAR=X")[0], 18.25)
+
+    def test_un_crollo_vero_che_resta_non_viene_tagliato(self):
+        # lira turca, 20 dicembre 2021: la mossa e' fuori dall'escursione ma il giorno dopo resta
+        df = self.yahoo(("2021-12-20", 16.4, 18.3, 16.3, 16.4), ("2021-12-21", 13.3, 14.0, 12.0, 13.3),
+                        ("2021-12-22", 12.2, 12.9, 11.9, 12.2))
+        self.assertEqual(self.chiusure(df, ticker="TRY=X")[0], 13.3)
+
+    def test_apertura_sballata_vista_la_mattina_dopo(self):
+        # alle 08:00 c'e' solo l'apertura di oggi: decide il prezzo orario di ieri sera
+        zar = self.yahoo(("2024-11-13", 18.2, 18.4, 18.1, 18.2), ("2024-11-14", 14.8, 18.3, 14.8, 14.8))
+        self.assertEqual(self.chiusure(zar, {date(2024, 11, 13): 18.25}, "ZAR=X", date(2024, 11, 14))[0], 18.25)
+        lira = self.yahoo(("2021-12-20", 16.4, 18.3, 16.3, 16.4), ("2021-12-21", 13.3, 14.0, 12.0, 13.3))
+        self.assertEqual(self.chiusure(lira, {date(2021, 12, 20): 13.4}, "TRY=X", date(2021, 12, 21))[0], 13.3)
+        self.assertEqual(self.chiusure(lira, {}, "TRY=X", date(2021, 12, 21))[0], 13.3)
+
+    def test_gli_altri_strumenti_non_si_toccano(self):
+        df = self.yahoo(*self.SETTIMANA)
+        for t in ("^GSPC", "DX-Y.NYB", "BZ=F", "BTC-USD"):
+            self.assertIs(bmd.chiusure_fx(t, df, {}, date(2026, 12, 15)), df)
+
+    def test_il_download_di_un_cambio_esce_gia_corretto(self):
+        ore = pd.DataFrame({"Close": [1.04, 1.06]}, index=pd.to_datetime(
+            ["2026-12-11 15:00", "2026-12-11 21:00"], utc=True))
+        def fonte(ticker, interval="1d", **k):
+            return ore if interval == "1h" else self.yahoo(*self.SETTIMANA)
+        with patch.object(bmd.yf, "download", side_effect=fonte):
+            df = bmd.download_one("EURUSD=X", start="2026-12-10", end="2026-12-16", oggi=date(2026, 12, 15))
+        self.assertEqual(list(df["Close"]), [1.05, 1.06, 1.19, 1.195])
+
+    def test_se_i_prezzi_orari_cadono_il_download_regge(self):
+        def fonte(ticker, interval="1d", **k):
+            if interval == "1h":
+                raise RuntimeError("429 Too Many Requests")
+            return self.yahoo(*self.SETTIMANA)
+        with patch.object(bmd.yf, "download", side_effect=fonte):
+            df = bmd.download_one("EURUSD=X", start="2026-12-10", end="2026-12-16", oggi=date(2026, 12, 15))
+        self.assertEqual(list(df["Close"]), [1.05, 1.07, 1.19, 1.195])
 
 
 class CicloCompleto(unittest.TestCase):

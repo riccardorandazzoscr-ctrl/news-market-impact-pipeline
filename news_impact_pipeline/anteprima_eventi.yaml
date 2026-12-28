@@ -131,7 +131,7 @@ ecb_decision:
 boj_decision:
   label: "Decisione Bank of Japan"
   label_en: "Bank of Japan decision"
-  chart: [JPY=X, 1482.T, ^N225]
+  chart: [JPY=X, 2561.T, ^N225]
   chart_labels: {pos: "More dovish than expected", neg: "More hawkish than expected"}
   pool: "decisioni e comunicazioni BoJ nella nostra libreria, compresi giorni con interventi sul cambio"
   bank: boj
@@ -142,7 +142,7 @@ boj_decision:
   scenarios:
     pos: "più accomodante delle attese (yen debole, USD/JPY su)"
     neg: "più restrittiva delle attese (yen forte, USD/JPY giù)"
-  assets: [JPY=X, 1482.T, ^N225, ^TNX]
+  assets: [JPY=X, 2561.T, ^N225, ^TNX]
   match_query: "Bank of Japan decisione tassi yen"
 
 boe_decision:

@@ -406,7 +406,7 @@ NOMI_IT = {"CNY=X": "Dollaro/yuan", "HG=F": "Rame", "EEM": "Azioni emergenti",
            "^TNX": "Rendimento Treasury 10 anni", "^FVX": "Rendimento Treasury 5 anni",
            "IEF": "Treasury 7-10 anni (prezzo)", "DX-Y.NYB": "Indice del dollaro",
            "^GSPC": "S&P 500", "GC=F": "Oro", "EURUSD=X": "Euro/dollaro", "JPY=X": "Dollaro/yen",
-           "GBPUSD=X": "Sterlina/dollaro", "^N225": "Nikkei 225", "1482.T": "Titoli di Stato USA in yen",
+           "GBPUSD=X": "Sterlina/dollaro", "^N225": "Nikkei 225", "2561.T": "Titoli di Stato giapponesi (prezzo)",
            "^STOXX50E": "Euro Stoxx 50", "BTP_BUND_SPREAD": "Spread BTP-Bund",
            "IEAG.AS": "Obbligazioni area euro", "IGLT.L": "Gilt britannici", "XLY": "Consumi USA (azioni)"}
 GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]

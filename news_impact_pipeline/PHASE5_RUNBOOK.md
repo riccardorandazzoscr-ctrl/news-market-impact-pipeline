@@ -250,7 +250,7 @@ venv/bin/python event_study.py --ticker 'T1' --events <date CSV> --as-of AAAA-MM
    [references/etichette_date_locali.md](../references/etichette_date_locali.md)).
 
    ⚠ **Segno misto sui bond.** `^TNX` e `^TYX` sono **rendimenti** (salgono nel
-   selloff); `IGLT.L`, `1482.T`, `VGB.AX`, `EXX6.DE`, `IEF` sono **prezzi** (scendono
+   selloff); `IGLT.L`, `2561.T`, `VGB.AX`, `EXX6.DE`, `IEF` sono **prezzi** (scendono
    nel selloff). In un selloff globale la tabella mostra i primi positivi e i secondi
    negativi: è coerenza, non divergenza — va detto esplicitamente nella scheda.
 
