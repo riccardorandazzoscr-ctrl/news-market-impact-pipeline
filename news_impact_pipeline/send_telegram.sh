@@ -54,6 +54,14 @@ if [[ "${1:-}" == "--scorecard" ]]; then
   echo "[telegram] scorecard $W non trovata ($SC)"; exit 1
 fi
 
+# Modalità settimana: send_telegram.sh --settimana AAAA-Www — il report della settimana passata.
+# La chiama run_weekly_report.sh il lunedì.
+if [[ "${1:-}" == "--settimana" ]]; then
+  R="$NEWSDIR/daily_analysis/_weekly/${2:-}/report.html"
+  [[ -n "${2:-}" && -f "$R" ]] || { echo "[telegram] report della settimana ${2:-?} non trovato"; exit 1; }
+  send_doc "$R" "settimana-${2}.html" "🗓 La settimana in un report — ${2}"; exit $?
+fi
+
 # Modalità messaggio: send_telegram.sh --messaggio "testo"
 # La usa run_rianalisi_kb.sh per l'aggiornamento breve dopo una research: solo le
 # schede cambiate, non il report rispedito. Telegram tronca oltre 4096 caratteri.

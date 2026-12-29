@@ -21,6 +21,7 @@ dell'abbonamento Claude (vedi [Accesso](#accesso-e-chiave-lunga)).
 | Strategia mensile | Giorno 1, 09:30 | `…newsimpact.monthly` | `run_monthly_report.sh` | Opus 5.6 |
 | Laboratorio CPI | ogni ora e all'accensione, dopo aver atteso la rete (agisce solo se manca un rilascio) | `…newsimpact.cpilab` | `cpi_lab_auto.py run` | Nessuno: Python deterministico |
 | Anteprima settimanale | domenica dalle 18:00 (ripresa lunedì e martedì a Mac spento); gira ogni ora e all'accensione, a vuoto fuori finestra | `…newsimpact.weeklypreview` | `run_weekly_preview.sh` | Opus 5.6, solo per commento e bozze LinkedIn |
+| Report della settimana passata | lunedì 10:30, dopo l'analisi del giorno (l'aspetta fino alle 14); ripresa martedì e mercoledì a Mac spento | `…newsimpact.weeklyreport` | `run_weekly_report.sh` | Opus 5.6, effort high, solo per il testo |
 
 **La catena (dal 2026-10-15).** Appena il brief ha scritto `DONE`, `run_morning_brief.sh` prosegue
 da solo: `attendi_rete.sh` (aspetta che l'API risponda, tetto 900 s), poi `update_market_data.py`, poi
@@ -68,6 +69,20 @@ mostrava "disabilitato". Finiva in ~2 minuti, quindi dal 1/10 pubblicava sempre 
 scartava la propria bozza ("another run wrote…" nel log del brief). Spenta il 16/10. Se quella
 frase ricompare nel log, cercare un altro produttore fra le routine claude.ai
 (`RemoteTrigger list`) prima di toccare lo script.
+
+## Report della settimana (dal 2026-12-28)
+
+`weekly_report.py` calcola numeri, grafici e reazioni; il modello scrive solo `testo.md` ed `etichette.json`
+seguendo `weekly_report_prompt.md` (tono e struttura si cambiano lì). Il controllo sulle cifre dice che un
+numero **esiste** nelle fonti, non che sia usato bene: ferma quelli inventati, non un numero vero al posto
+sbagliato. Tre tentativi, poi avviso; con il report pronto si ritenta solo l'invio. Il grafico degli spread esce
+solo se sono aggiornati alla settimana ([serie_derivate.md](serie_derivate.md)).
+
+```bash
+INVIO=0 news_impact_pipeline/run_weekly_report.sh 2026-12-21   # un lunedì; INVIO=0 non spedisce
+```
+
+Per rifarne uno: cancellare prima `report.html` e `_inviato` dalla cartella della settimana.
 
 ## Accesso e chiave lunga
 
@@ -159,7 +174,7 @@ Dalla cartella `/Users/riccardo/Claude/mercati_finanza`:
 
 ```bash
 claude --version                                        # la CLI c'è
-launchctl list | grep newsimpact                        # gli 8 job sono caricati
+launchctl list | grep newsimpact                        # i 9 job sono caricati
 tail -30 news_impact_pipeline/logs/brief-$(date +%F).log # il brief è uscito?
 tail -30 news_impact_pipeline/logs/$(date +%F).log       # l'analisi è uscita?
 ls -l "morning brief/$(date +%F)-morning-briefing.html"

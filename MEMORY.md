@@ -93,6 +93,8 @@ Stato per filone, max 10 righe a filone, file sotto le 100 righe. Ciò che resta
 - **Stato** — la KB si usa solo in modo reattivo (17/10: 10 studi su 36 non citati da un mese, 19 asset su 81
   assenti dalle ultime 90 schede). Strada 1 fatta: **anteprima settimanale** dal calendario (job `weeklypreview`,
   domenica 18:00, bozza LinkedIn in inglese). Spec e piano in `docs/superpowers/` (non committati).
+- **Report della settimana passata (28/12)** — job `weeklyreport`, lunedì 10:30, spedito su Telegram; primo giro automatico
+  il 04/01/2027. Spec in `docs/superpowers/specs/2026-12-28-report-settimanale-design.md`.
 - **Deciso** — BCE e BoE hanno pool direzionali quasi vuoti: escono come lacune nell'anteprima.
 - **Prossimo passo** — strada 2 (event study su tutti gli asset di una research in ogni scheda) e strada 3
   (tabelle delle research come fonte di verso per asset), ciascuna col suo design.

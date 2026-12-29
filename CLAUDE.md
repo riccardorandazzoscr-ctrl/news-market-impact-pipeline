@@ -56,9 +56,9 @@ study (`--reaction`: reazione del giorno, già prezzato, seguito a T+1…T+10) �
 → `forecast_tracking.py register` (una scheda ambigua resta fuori, l'invio parte comunque)
 → `render_report.py` → `send_telegram.sh`. Una research indicizzata o versi promossi dopo la consegna rifanno solo le schede di oggi che toccano, sui dati congelati al brief (`run_rianalisi_kb.sh`, vedi routine_giornaliera.md).
 
-Automazione: 8 job launchd `com.riccardo.newsimpact.*` (brief e daily con
-ritentativi, marketdata-update, scorecard, monthly, indexkb, cpilab, weeklypreview); quelli con un modello lanciano `claude -p`
-headless su Opus 5.6. L'anteprima della domenica scrive in `weekly_preview/AAAA-Www/`. Orari e ripristino: [routine_giornaliera.md](references/routine_giornaliera.md).
+Automazione: 9 job launchd `com.riccardo.newsimpact.*` (brief e daily con
+ritentativi, marketdata-update, scorecard, monthly, indexkb, cpilab, weeklypreview, weeklyreport); quelli con un modello lanciano `claude -p`
+headless su Opus 5.6. L'anteprima della domenica scrive in `weekly_preview/AAAA-Www/`, il report della settimana passata (lunedì) in `daily_analysis/_weekly/AAAA-Www/`. Orari e ripristino: [routine_giornaliera.md](references/routine_giornaliera.md).
 
 ## Reference
 
@@ -89,7 +89,7 @@ headless su Opus 5.6. L'anteprima della domenica scrive in `weekly_preview/AAAA-
 - ⚠ **Nessuna API key Anthropic** (2026-05-28): il classificatore è l'agente nella sessione
   Claude Code, Python espone solo tool deterministici via Bash. `anthropic` non si usa.
 - ⚠ `update_market_data.py` importa costanti e helper da `bootstrap_market_data.py`: **non separarli**.
-- ⚠ Gli 8 job launchd girano **da dentro questa cartella**: se viene spostata smettono in
+- ⚠ I 9 job launchd girano **da dentro questa cartella**: se viene spostata smettono in
   silenzio. La copia viva dei plist è in `~/Library/LaunchAgents/`, non quella versionata in
   `news_impact_pipeline/launchd/`: va copiata **e ricaricata** (vedi routine_giornaliera.md).
 - Riporta **sempre la numerosità (N)**; con N<10 segnala il risultato come indicativo.
