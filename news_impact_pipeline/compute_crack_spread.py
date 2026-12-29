@@ -58,7 +58,9 @@ def refresh_crack_spread(dry_run: bool = False) -> int:
         SELECT g.date,
                COALESCE(g.adj_close, g.close),
                COALESCE(d.adj_close, d.close),
-               COALESCE(c.adj_close, c.close)
+               COALESCE(c.adj_close, c.close),
+               CASE WHEN 'provisional' IN (g.status, d.status, c.status)
+                    THEN 'provisional' ELSE 'final' END
         FROM prices g
         JOIN prices d ON d.date = g.date AND d.ticker = ?
         JOIN prices c ON c.date = g.date AND c.ticker = ?
@@ -69,17 +71,17 @@ def refresh_crack_spread(dry_run: bool = False) -> int:
     ).fetchall()
 
     out = []
-    for dt, gas, dist, crude in rows:
+    for dt, gas, dist, crude, status in rows:
         if gas is None or dist is None or crude is None or crude == 0:
             continue
         crack = (2 * float(gas) + float(dist)) * GAL_PER_BBL / 3 - float(crude)
-        out.append((dt, round(crack, 4)))
+        out.append((dt, round(crack, 4), status))
 
     print(f"[crack] {len(out)} righe calcolate "
           f"({out[0][0]} → {out[-1][0]})" if out else "[crack] nessun dato")
     if out:
         print("  ultimi 5 valori ($/barile):")
-        for dt, v in out[-5:]:
+        for dt, v, _ in out[-5:]:
             print(f"    {dt}  {v:8.2f}")
 
     if dry_run:
@@ -92,8 +94,8 @@ def refresh_crack_spread(dry_run: bool = False) -> int:
         """INSERT INTO prices(ticker, date, open, high, low, close, adj_close, volume,
                              source, status, fetched_at)
            VALUES (?, ?, NULL, NULL, NULL, ?, ?, NULL,
-                   'derived', 'final', datetime('now','localtime'))""",
-        [(TICKER, dt, v, v) for dt, v in out],
+                   'derived', ?, datetime('now','localtime'))""",
+        [(TICKER, dt, v, v, status) for dt, v, status in out],
     )
     conn.commit()
     conn.close()

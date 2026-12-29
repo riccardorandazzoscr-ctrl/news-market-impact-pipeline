@@ -102,6 +102,7 @@ Stooq per gilt/JGB/ACGB — da lì i proxy ETF aggiunti il 2026-08-18.
   — il 42 converte i prodotti da $/gallone a $/barile.
 - **Refresh**: ricalcolato **ogni giorno** da `update_market_data.py` partendo da
   ticker già in DB. Nessuna fonte esterna, quindi nessun rischio rate-limit o anti-bot.
+  La riga è `provisional` se lo è anche uno solo dei tre ingredienti (seduta ancora aperta).
 - **Uso**: **blocchi/attacchi alle raffinerie**. Colpiscono prodotti e margini, non il
   greggio — il Brent da solo può perfino scendere mentre il diesel schizza.
 - **Controllo di sanità storico**: mediana ~$9–17 in anni normali, $7 nel 2020

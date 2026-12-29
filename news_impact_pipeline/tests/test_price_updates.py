@@ -70,6 +70,31 @@ class BarraProvvisoria(unittest.TestCase):
             "SELECT close FROM prices WHERE date = '2026-09-14'").fetchone()[0], 10.0)
 
 
+class SerieDerivata(unittest.TestCase):
+    def test_il_margine_di_oggi_e_provvisorio_se_lo_e_uno_solo_degli_ingredienti(self):
+        import tempfile
+        import compute_crack_spread as ccs
+        ieri, oggi = (OGGI - timedelta(days=1)).isoformat(), OGGI.isoformat()
+        with tempfile.TemporaryDirectory() as tmp:
+            db = Path(tmp) / "test.db"
+            conn = sqlite3.connect(db)
+            create_database(conn)
+            for ticker, prezzo in (("RB=F", 2.5), ("HO=F", 3.0), ("BZ=F", 90.0)):
+                store_prices(conn, ticker, barre([(ieri, prezzo, prezzo), (oggi, prezzo, prezzo)]),
+                             oggi=oggi)
+            # oggi resta aperto solo il greggio: basta a rendere provvisorio il margine
+            conn.execute("UPDATE prices SET status = 'final' WHERE ticker != 'BZ=F'")
+            conn.commit()
+            conn.close()
+            with patch.object(ccs, "DB_PATH", db):
+                ccs.refresh_crack_spread()
+            conn = sqlite3.connect(db)
+            stati = dict(conn.execute(
+                "SELECT date, status FROM prices WHERE ticker = 'CRACK_321'"))
+            conn.close()
+        self.assertEqual(stati, {ieri: "final", oggi: "provisional"})
+
+
 class Finestra(unittest.TestCase):
     def setUp(self):
         self.conn = sqlite3.connect(":memory:")
