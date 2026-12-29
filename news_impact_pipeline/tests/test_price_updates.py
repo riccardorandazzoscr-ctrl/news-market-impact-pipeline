@@ -489,7 +489,7 @@ class CicloCompleto(unittest.TestCase):
     def giro(self, in_archivio, dalla_fonte, quotazione):
         """Lancia main() su un DB temporaneo; restituisce {data: (close, status)}."""
         import tempfile
-        import compute_crack_spread, fetch_daily_spread
+        import cambi_contratto, compute_crack_spread, fetch_daily_spread
         asset = [{"ticker": "FINTO", "asset_class": "equity", "download": True,
                   "name": "", "region": "US", "currency": "USD",
                   "source": "yfinance", "description": ""}]
@@ -506,6 +506,7 @@ class CicloCompleto(unittest.TestCase):
                  patch.object(umd.yf, "download", return_value=barre([dalla_fonte])), \
                  patch.object(umd, "quotazione", quotazione), \
                  patch.object(compute_crack_spread, "refresh_crack_spread"), \
+                    patch.object(cambi_contratto, "aggiorna", return_value=[]), \
                  patch.object(fetch_daily_spread, "refresh_daily_spread"), \
                  patch.object(sys, "argv", ["update_market_data.py"]):
                 umd.main()

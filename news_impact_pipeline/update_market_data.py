@@ -249,6 +249,15 @@ def main():
     else:
         print("\n[-] Spread BTP-Bund: rinfresco solo il lunedi' (oggi salto).")
 
+    # Cambi di contratto del Brent: ogni giorno, perche' Yahoo cancella i contratti scaduti.
+    # Resiliente: un errore qui non deve compromettere l'update dei prezzi.
+    try:
+        from cambi_contratto import aggiorna
+        with sqlite3.connect(DB_PATH) as c:
+            print("\nCambi di contratto del Brent:", ", ".join(aggiorna(c, oggi)) or "nessuno di recente")
+    except Exception as e:
+        print(f"  [!] Cambi di contratto non aggiornati: {e}")
+
     # Crack spread 3-2-1 (margine di raffinazione): OGNI GIORNO, a differenza del
     # BTP-Bund. Nessuna fonte esterna da interrogare — si ricalcola dai prezzi
     # RB=F/HO=F/BZ=F appena aggiornati sopra, quindi niente anti-bot ne' rate limit.

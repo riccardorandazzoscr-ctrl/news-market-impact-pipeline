@@ -88,6 +88,11 @@ Stato per filone, max 10 righe a filone, file sotto le 100 righe. Ciò che resta
 - **Da verificare (12/11)** — primo run col formato nuovo (blocchi incollati, `seduta_reazione`, nessuna
   quarantena, costo in `usage.csv`); poi decidere il numero di testa della scorecard.
 
+## Cambio di contratto del Brent (29/12)
+
+- **Fatto** — variazioni di `BZ=F` sullo stesso contratto, corrette in lettura. Metodo: `references/serie_derivate.md`.
+- **Da verificare** — il primo cambio rilevato da solo, fra il 30/12 e il 04/01 (`tail cambi_contratto.csv`, fonte `contratto`).
+
 ## Sfruttare la knowledge base (dal 17/10)
 
 - **Stato** — la KB si usa solo in modo reattivo (17/10: 10 studi su 36 non citati da un mese, 19 asset su 81

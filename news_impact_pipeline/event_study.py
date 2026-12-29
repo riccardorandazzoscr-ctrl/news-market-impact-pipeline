@@ -55,6 +55,7 @@ import numpy as np
 import pandas as pd
 
 from bootstrap_market_data import DB_PATH
+from cambi_contratto import fattori
 from diagnosi_serie import sedute_mancanti
 
 
@@ -86,6 +87,9 @@ def load_price_series(conn, ticker: str, use_adj: bool = True) -> pd.Series:
 
     Se use_adj=True, prova adj_close; fallback automatico a close se adj_close
     e' NULL per quella riga (succede per BTP_BUND_SPREAD o ticker recenti).
+
+    Per `BZ=F` le sedute prima di un cambio di contratto sono riportate al contratto nuovo
+    (vedi cambi_contratto.py): le variazioni sono giuste, i livelli passati non sono quelli visti.
     """
     col_pref = "COALESCE(adj_close, close)" if use_adj else "close"
     rows = conn.execute(
@@ -101,6 +105,7 @@ def load_price_series(conn, ticker: str, use_adj: bool = True) -> pd.Series:
 
     dates  = [date.fromisoformat(r[0]) for r in rows]
     prices = [r[1] for r in rows]
+    prices = [p if p is None else p * f for p, f in zip(prices, fattori(ticker, [r[0] for r in rows]))]
     s = pd.Series(prices, index=pd.DatetimeIndex(dates), dtype=float, name=ticker)
     return s.sort_index()
 

@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 
 import markdown
 
+import cambi_contratto as cc
 import forecast_tracking as ft
 import parse_briefing as pb
 import stile
@@ -88,10 +89,12 @@ def titolo(lunedi: date) -> str:
 
 # --- Numeri -------------------------------------------------------------------
 
-def serie(c, ticker: str, dal: date, al: date) -> list[tuple[str, float]]:
-    return c.execute("SELECT date, COALESCE(adj_close, close) FROM prices WHERE ticker=? AND date BETWEEN ? AND ? "
-                     "AND COALESCE(adj_close, close) IS NOT NULL ORDER BY date",
-                     (ticker, dal.isoformat(), al.isoformat())).fetchall()
+def serie(c, ticker: str, dal: date, al: date, grezza: bool = False) -> list[tuple[str, float]]:
+    """Con `grezza` i prezzi visti sul mercato, senza la correzione dei cambi di contratto."""
+    righe = c.execute("SELECT date, COALESCE(adj_close, close) FROM prices WHERE ticker=? AND date BETWEEN ? AND ? "
+                      "AND COALESCE(adj_close, close) IS NOT NULL ORDER BY date",
+                      (ticker, dal.isoformat(), al.isoformat())).fetchall()
+    return righe if grezza else [(d, v * f) for (d, v), f in zip(righe, cc.fattori(ticker, [d for d, _ in righe]))]
 
 
 def variazione(ticker: str, prima: float, dopo: float) -> float:
@@ -112,10 +115,12 @@ def mosse(c, lunedi: date) -> list[dict]:
         val = [v for _, v in fuori]
         storia = [variazione(t, a, b) for a, b in zip(val, val[5:])]
         sd = statistics.pstdev(storia) if len(storia) >= 60 else 0
+        visti = dict(serie(c, t, lunedi - timedelta(days=370), dom, grezza=True))
         anno = [(d, v) for d, v in s if d < f"{lunedi.year}-01-01"]    # un anno solo per tutti, anche a Capodanno
         out.append({"ticker": t, "nome": n, "gruppo": g, "unita": "pb" if t in TASSI else "%", "dal": fuori[-1][0],
-                    "al": dentro[-1][0], "prima": fuori[-1][1], "dopo": dentro[-1][1], "var": var,
-                    "z": var / sd if sd else 0.0, "percorso": dentro,
+                    "al": dentro[-1][0], "prima": visti[fuori[-1][0]], "dopo": dentro[-1][1], "var": var,
+                    "z": var / sd if sd else 0.0, "percorso": [(d, visti[d]) for d, _ in dentro],
+                    "cambio": [d for d in cc.cambi(t) if fuori[-1][0] < d <= dentro[-1][0]],
                     "da_inizio_anno": variazione(t, anno[-1][1], dentro[-1][1]) if anno else None})
     return out
 
@@ -210,6 +215,12 @@ def numeri_md(d: dict) -> str:
         anno = it(m["da_inizio_anno"]) + u if m["da_inizio_anno"] is not None else "—"
         r.append(f"| {m['nome']} | {_livello(m['prima'], m['ticker'])} ({giorno(m['dal'])}) | {_livello(m['dopo'], m['ticker'])} ({giorno(m['al'])}) | {it(m['var'])}{u} | "
                  f"{anno} | " + ", ".join(f"{int(g[-2:])}: {_livello(v)}" for g, v in m["percorso"]) + " |")
+    for m in d["mosse"]:
+        if m.get("cambio"):
+            r += ["", f"⚠ {m['nome']}: il {' e il '.join(map(giorno, m['cambio']))} la quotazione è passata al contratto del mese dopo, che ha "
+                  "un prezzo diverso. La variazione qui sopra è già calcolata sullo stesso contratto e quindi non coincide con la "
+                  "differenza fra i due livelli: usa la variazione e spiega il perché in mezza riga. Nel quadro dell'ultimo mese "
+                  "i livelli precedenti sono riportati al contratto nuovo."]
     r += ["", "Taiwan, Corea, Internet cinese, chip, difesa, energia e terre rare sono fondi quotati a New York.", "",
           "## L'ultimo mese", ""]
     for t, s in d["quadro"].items():
