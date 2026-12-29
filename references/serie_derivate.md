@@ -110,7 +110,7 @@ Stooq per gilt/JGB/ACGB — da lì i proxy ETF aggiunti il 2026-08-18.
 - **NB**: accoppia prodotti NYMEX con il **Brent** (non il WTI) di proposito — il
   canale di interesse è europeo/russo.
 
-## Brent: variazioni sullo stesso contratto (dal 2026-12-29)
+## Brent e CRACK_321: variazioni sullo stesso contratto (dal 2026-12-29)
 
 - **Problema**: `BZ=F` passa ogni mese al contratto successivo, che ha un altro prezzo. Il 01/12/2026
   la serie faceva −0,91%, il contratto vero +4,81% (come il briefing).
@@ -122,5 +122,9 @@ Stooq per gilt/JGB/ACGB — da lì i proxy ETF aggiunti il 2026-08-18.
 - ⚠ **Il CSV non si rigenera**: Yahoo cancella i contratti scaduti. È in git, non cancellarlo.
 - **Passato**: quasi tutto stimato col fondo BNO e solo sopra l'1% (metodo ed errore nella testata di
   `cambi_contratto.py`). I salti più piccoli restano dentro la serie.
-- **Fuori**: `CRACK_321` e gli altri future (`HO=F`, `RB=F`, `TTF=F`, `GC=F`, `ZW=F`, `HG=F`) non sono corretti.
+- **`CRACK_321`**: cambiano contratto tutte e tre le gambe. Dal 01/12/2026 il rapporto è esatto (quel giorno la
+  serie faceva +22,1%, sullo stesso contratto +4,4%). Prima non è stimabile (manca un fondo sul gasolio): la
+  prima seduta di ogni mese e i cambi del Brent sono `non calcolabile` e la loro reazione si scarta. Restano
+  grezzi i seguiti T+N passati che le attraversano e la σ delle 60 sedute, quindi gli z vicini sono un po' bassi.
+- **Fuori**: gli altri future (`HO=F`, `RB=F`, `TTF=F`, `GC=F`, `ZW=F`, `ZC=F`, `HG=F`) non sono corretti.
   Previsioni e schede già scritte non si toccano: `recheck` può segnalare differenze sul Brent.

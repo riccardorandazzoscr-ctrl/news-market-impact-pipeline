@@ -55,7 +55,7 @@ import numpy as np
 import pandas as pd
 
 from bootstrap_market_data import DB_PATH
-from cambi_contratto import fattori
+from cambi_contratto import fattori, non_calcolabili
 from diagnosi_serie import sedute_mancanti
 
 
@@ -321,7 +321,7 @@ def run_event_study(tickers: list[str], event_dates: list[date],
                     prices = prices[prices.index < pd.Timestamp(as_of)]
                 mancanti = set() if prices.empty else {
                     date.fromisoformat(d) for d in sedute_mancanti(
-                        conn, t, *(f"{prices.index[i]:%Y-%m-%d}" for i in (0, -1)))}
+                        conn, t, *(f"{prices.index[i]:%Y-%m-%d}" for i in (0, -1)))} | non_calcolabili(t)
                 computed["reaction"] = None if computed["is_monthly"] or prices.empty else \
                     reaction_blocks(prices, [pe["anchor_date"] for pe in computed["per_event"]],
                                     windows, session=session, mancanti=mancanti,
@@ -424,12 +424,13 @@ def reaction_blocks(prices: pd.Series, anchors: list[date], windows: list[int],
     sedute-ancora degli analoghi. `direction` (pos/neg) solo sull'asset di riferimento.
     `mancanti`: sedute di borsa che la fonte non ha per questo asset. La variazione che ne
     scavalca una copre due sedute: non e' una reazione, ne' oggi ne' fra gli analoghi.
+    Vale anche per una seduta con prezzo ma con un cambio di contratto non misurabile.
     `punti_base` (vedi PUNTI_BASE): R0 esce in punti base invece che in %; z, percentili e
     giudizio restano sui log-rendimenti."""
     p, idx = prices.to_numpy(), prices.index
 
     def scavalcate(a: int) -> list[date]:
-        return sorted(d for d in mancanti if a and idx[a - 1].date() < d < idx[a].date())
+        return sorted(d for d in mancanti if a and idx[a - 1].date() < d <= idx[a].date())
 
     pos = sorted(a for a in (int(idx.searchsorted(pd.Timestamp(d))) for d in anchors)
                  if a < len(p))
@@ -504,9 +505,9 @@ def _format_reaction(ticker: str, data: dict, windows: list[int]) -> list[str]:
         block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: non ancora disponibile "
                      f"(nessun prezzo chiuso prima della data di analisi)\n")
     elif t and t.get("gap"):
-        block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: non calcolabile "
-                     f"(manca il prezzo del {', '.join(map(str, t['gap']))}: la variazione "
-                     f"coprirebbe più di una seduta)\n")
+        motivo = ("il contratto del future cambia e il salto non si sa misurare" if t["session"] in t["gap"] else
+                  f"manca il prezzo del {', '.join(map(str, t['gap']))}: la variazione coprirebbe più di una seduta")
+        block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: non calcolabile ({motivo})\n")
     elif t:
         block.append(f"### Reazione di oggi — `{ticker}`, seduta {t['session']}: {mossa(t['r0'])} "
                      f"(z {_fmt(t['z0'], 1)}), {t['pct_abs']}° percentile in valore assoluto → {t['label']}\n")

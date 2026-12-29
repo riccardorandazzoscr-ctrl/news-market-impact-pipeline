@@ -20,6 +20,7 @@ import numpy as np
 import pandas as pd
 
 from bootstrap_market_data import DB_PATH
+from cambi_contratto import non_calcolabili
 from diagnosi_serie import sedute_mancanti
 from event_study import load_price_series, pool_a_caso, prob_caso, z_valide
 
@@ -75,7 +76,7 @@ def misura(schede: list[Path]) -> dict:
                 if t not in serie:
                     s = load_price_series(conn, t).dropna()
                     buchi = set() if s.empty else {date.fromisoformat(d) for d in sedute_mancanti(
-                        conn, t, *(f"{s.index[i]:%Y-%m-%d}" for i in (0, -1)))}
+                        conn, t, *(f"{s.index[i]:%Y-%m-%d}" for i in (0, -1)))} | non_calcolabili(t)
                     serie[t] = (s.index, z_valide(s, buchi))
                 idx, z = serie[t]
                 fine = int(idx.searchsorted(pd.Timestamp(q["as_of"])))   # niente prezzi dopo la scheda

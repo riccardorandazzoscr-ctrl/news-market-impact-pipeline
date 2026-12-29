@@ -16,6 +16,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import cambi_contratto as cc
+import event_study as es
 import weekly_report as wr
 from bootstrap_market_data import create_database
 from event_study import compute_returns, load_price_series
@@ -84,6 +85,54 @@ class Rilevazione(Base):
 
     def test_sigle_dei_contratti_a_cavallo_d_anno(self):
         self.assertEqual(cc.sigle(date(2026, 12, 29)), ["BZF27.NYM", "BZG27.NYM", "BZH27.NYM", "BZJ27.NYM"])
+
+
+class Margine(Base):
+    """CRACK_321: benzina, gasolio e Brent cambiano contratto, anche in giorni diversi."""
+    RB, HO = [2.40, 2.42, 2.50, 2.51], [3.10, 3.15, 3.20, 3.21]
+    RB_NUOVO = dict(zip(GIORNI, [2.55, 2.45, 2.50, 2.51]))
+    HO_NUOVO = dict(zip(GIORNI, [3.12, 3.17, 3.20, 3.21]))
+
+    def setUp(self):
+        super().setUp()
+        for g, r, h, b in zip(GIORNI, self.RB, self.HO, SERIE):
+            self.barra(g, r, ticker="RB=F")
+            self.barra(g, h, ticker="HO=F")
+            self.barra(g, round((2 * r + h) * 14 - b, 4), ticker="CRACK_321")
+
+    def contratti(self, sigle, dal):
+        tutti = {"BZG27.NYM": FEBBRAIO, "BZH27.NYM": MARZO, "RBF27.NYM": self.RB_NUOVO, "HOF27.NYM": self.HO_NUOVO}
+        return {k: v for k, v in tutti.items() if k in sigle}
+
+    def test_i_tre_contratti_entranti_insieme(self):
+        cc.aggiorna(self.conn, date(2026, 12, 3), self.contratti)
+        s = load_price_series(self.conn, "CRACK_321")
+        prima = (2 * 2.45 + 3.17) * 14 - 90.44
+        self.assertAlmostEqual(s.iloc[2] / s.iloc[1], ((2 * 2.50 + 3.20) * 14 - 94.79) / prima, places=4)
+        self.assertEqual(list(cc.cambi("BZ=F")), ["2026-12-01"])
+
+    def test_se_manca_una_gamba_il_margine_non_si_tocca(self):
+        cc.salva({("CRACK_321", "2026-12-01"): (None, "non calcolabile")})
+        cc.aggiorna(self.conn, date(2026, 12, 3),
+                    lambda sigle, dal: {k: v for k, v in self.contratti(sigle, dal).items() if k[:2] != "HO"})
+        self.assertEqual(cc.non_calcolabili("CRACK_321"), {date(2026, 12, 1)})
+        self.assertEqual(list(cc.cambi("BZ=F")), ["2026-12-01"])
+
+    def test_benzina_e_gasolio_da_soli_non_vengono_corretti(self):
+        cc.aggiorna(self.conn, date(2026, 12, 3), self.contratti)
+        self.assertEqual(list(load_price_series(self.conn, "RB=F")), self.RB)
+
+    def test_la_seduta_non_calcolabile_esce_dalle_reazioni(self):
+        cc.salva({("CRACK_321", "2026-12-01"): (None, "non calcolabile")})
+        idx = pd.bdate_range("2026-01-01", periods=120)
+        s = pd.Series([20 + (i % 3) for i in range(120)], index=idx, dtype=float)
+        fuori = idx[100].date()
+        ancore = [idx[90].date(), fuori]
+        r = es.reaction_blocks(s, ancore, [1], session=fuori, mancanti={fuori})
+        self.assertEqual(r["n"], 1)
+        self.assertEqual(r["today"], {"session": fuori, "gap": [fuori]})
+        self.assertEqual(list(load_price_series(self.conn, "CRACK_321")),      # il livello non si tocca
+                         [v for v, in self.conn.execute("SELECT close FROM prices WHERE ticker='CRACK_321' ORDER BY date")])
 
 
 class Lettura(Base):

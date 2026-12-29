@@ -68,7 +68,7 @@ headless su Opus 5.6. L'anteprima della domenica scrive in `weekly_preview/AAAA-
 - [copertura_asset.md](references/copertura_asset.md) — aggiungere un asset, o perché c'è/non c'è.
 - [convenzioni_lettura_asset.md](references/convenzioni_lettura_asset.md) — bond, small cap,
   oro/minatori, spesa AI, consumo USA: il livello da solo dice la cosa sbagliata.
-- [serie_derivate.md](references/serie_derivate.md) — cambi di contratto del Brent (`cambi_contratto.csv`, non rigenerabile), aggiornare `BTP_BUND_SPREAD`/`OAT_BUND_SPREAD`/`BONO_BUND_SPREAD` (procedura
+- [serie_derivate.md](references/serie_derivate.md) — cambi di contratto di Brent e margine di raffinazione (`cambi_contratto.csv`, non rigenerabile), aggiornare `BTP_BUND_SPREAD`/`OAT_BUND_SPREAD`/`BONO_BUND_SPREAD` (procedura
   manuale), spread sovrano italiano o margini di raffinazione.
 - [etichette_date_locali.md](references/etichette_date_locali.md) — aggiungi un'etichetta
   canonica, calibri un pattern in `analogues.py`, o un pool dà risultati che non tornano.

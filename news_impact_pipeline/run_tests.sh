@@ -111,7 +111,7 @@ run() {   # run <etichetta> <file> [args...] — .py col venv, .sh con zsh
   run "consumi — nessun job lancia claude -p senza spegnere l'advisor" tests/test_no_advisor.py
 
 [ "$FILTRO" = "tutto" ] || [ "$FILTRO" = "prezzi" ] && \
-  run "prezzi — cambio di contratto del Brent" tests/test_cambi_contratto.py
+  run "prezzi — cambio di contratto di Brent e margine" tests/test_cambi_contratto.py
 
 [ "$FILTRO" = "tutto" ] || [ "$FILTRO" = "prezzi" ] && \
   run "prezzi — finestra sovrapposta, barra provvisoria, freschezza e buchi" \
