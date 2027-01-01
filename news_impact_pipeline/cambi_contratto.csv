@@ -81,6 +81,7 @@ BZ=F,2026-11-02,0.964164,briefing
 BZ=F,2026-11-26,0.938621,briefing
 BZ=F,2026-11-27,1.065393,briefing
 BZ=F,2026-12-01,0.945432,contratto
+BZ=F,2026-12-31,0.968861,contratto
 CRACK_321,2011-02-01,,non calcolabile
 CRACK_321,2011-03-01,,non calcolabile
 CRACK_321,2011-04-01,,non calcolabile
@@ -307,3 +308,4 @@ CRACK_321,2026-11-02,,non calcolabile
 CRACK_321,2026-11-26,,non calcolabile
 CRACK_321,2026-11-27,,non calcolabile
 CRACK_321,2026-12-01,1.169066,contratto
+CRACK_321,2026-12-31,1.123438,contratto

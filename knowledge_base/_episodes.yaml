@@ -1,5 +1,5 @@
-generated_at: '2026-12-29T07:55:10'
-num_episodes: 2139
+generated_at: '2027-01-01T07:57:34'
+num_episodes: 2161
 episodes:
 - date: '1984-01-01'
   theme: commodity_energy
@@ -5084,6 +5084,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -5107,6 +5108,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
   direction_review_excluded:
     CRACK_321: 'Droni su due stazioni di pompaggio dell''oleodotto Est-Ovest, linea
       ferma: trasporto di greggio, nessuna raffinazione colpita. Colpo a impianti
@@ -5133,7 +5135,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2019-05-14:commodity_energy:-
     geo: ''
@@ -5160,6 +5162,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -5270,6 +5273,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -6454,9 +6465,11 @@ episodes:
         - pos
 - date: '2019-06-21'
   theme: commodity_energy
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
+  - pos
   directions_declared:
   - neg
   - pos
@@ -6473,6 +6486,8 @@ episodes:
     - card:2026-11-09/news_01.md
     - card:2026-11-10/news_01.md
     - card:2026-12-07/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Distensioni geopolitiche e premio di rischio sul petrolio_ forme di distensione
       ed episodi storici 2013-2026/Distensioni geopolitiche e premio di rischio sul
       petrolio_ forme di distensione ed episodi storici 2013-2026.md
@@ -6525,7 +6540,7 @@ episodes:
   - refinery_products
   - supply_disruption
   - verbal_de_escalation
-  n_sources: 6
+  n_sources: 8
   events:
   - event_id: 2019-06-21:commodity_energy:-
     geo: ''
@@ -6548,6 +6563,8 @@ episodes:
     - card:2026-11-09/news_01.md
     - card:2026-11-10/news_01.md
     - card:2026-12-07/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -6584,6 +6601,24 @@ episodes:
         BZ=F:
         - neg
     - source: card:2026-12-07/news_01.md
+      subthemes_local:
+      - de_escalation
+      - hormuz
+      - iran
+      - verbal_de_escalation
+      directions_by_reference:
+        BZ=F:
+        - neg
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - de_escalation
+      - hormuz
+      - iran
+      - verbal_de_escalation
+      directions_by_reference:
+        BZ=F:
+        - neg
+    - source: card:2027-01-01/news_01.md
       subthemes_local:
       - de_escalation
       - hormuz
@@ -7937,6 +7972,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -8051,7 +8087,7 @@ episodes:
   - refinery_products
   - supply_disruption
   - upstream_export_strike
-  n_sources: 57
+  n_sources: 58
   events:
   - event_id: 2019-09-16:commodity_energy:-
     geo: ''
@@ -8136,6 +8172,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -8438,6 +8475,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -8979,6 +9024,8 @@ episodes:
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
     - card:2026-12-27/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -9039,7 +9086,7 @@ episodes:
   - iran
   - military_escalation
   - supply_disruption
-  n_sources: 56
+  n_sources: 58
   events:
   - event_id: 2020-01-03:commodity_energy:-
     geo: ''
@@ -9108,6 +9155,8 @@ episodes:
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
     - card:2026-12-27/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -9400,6 +9449,20 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-27/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
       subthemes_local:
       - iran
       - military_escalation
@@ -10744,6 +10807,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - neg
@@ -10770,6 +10834,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -10813,7 +10878,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 16
+  n_sources: 17
   events:
   - event_id: 2021-03-08:commodity_energy:-
     geo: ''
@@ -10842,6 +10907,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -10958,6 +11024,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -11323,6 +11397,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - neg
@@ -11350,6 +11425,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -11396,7 +11472,7 @@ episodes:
   - infrastructure_attack
   - military_escalation
   - refinery_products
-  n_sources: 16
+  n_sources: 17
   events:
   - event_id: 2022-01-18:commodity_energy:-
     geo: ''
@@ -11427,6 +11503,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -11543,6 +11620,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -11981,6 +12066,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -12006,6 +12092,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     CRACK_321:
     - card:2026-11-13/news_01.md
   directions_local:
@@ -12026,7 +12113,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - oil_supply_shock
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2022-03-21:commodity_energy:-
     geo: ''
@@ -12055,6 +12142,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -12177,11 +12265,20 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-30/news_02.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - oil_supply_shock
+      directions_by_reference:
+        BZ=F:
+        - pos
 - date: '2022-03-25'
   theme: commodity_energy
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - neg
@@ -12209,6 +12306,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -12252,7 +12350,7 @@ episodes:
   - military_escalation
   - priced_conflict
   - refinery_products
-  n_sources: 16
+  n_sources: 17
   events:
   - event_id: 2022-03-25:commodity_energy:-
     geo: ''
@@ -12284,6 +12382,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -12400,6 +12499,14 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -22215,6 +22322,8 @@ episodes:
     - card:2026-11-19/news_01.md
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -22304,7 +22413,7 @@ episodes:
   - refinery_products
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 63
+  n_sources: 65
   events:
   - event_id: 2025-06-13:commodity_energy:-
     geo: ''
@@ -22390,6 +22499,8 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -22708,6 +22819,20 @@ episodes:
     - source: card:2026-11-27/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -25608,9 +25733,11 @@ episodes:
         - pos
 - date: '2026-01-15'
   theme: commodity_energy
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
+  - pos
   directions_declared:
   - neg
   directions_by_reference:
@@ -25622,6 +25749,8 @@ episodes:
     - card:2026-11-09/news_01.md
     - card:2026-11-10/news_01.md
     - card:2026-12-07/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Distensioni geopolitiche e premio di rischio sul petrolio_ forme di distensione
       ed episodi storici 2013-2026/Distensioni geopolitiche e premio di rischio sul
       petrolio_ forme di distensione ed episodi storici 2013-2026.md
@@ -25652,7 +25781,7 @@ episodes:
   - de_escalation
   - iran
   - verbal_de_escalation
-  n_sources: 5
+  n_sources: 7
   events:
   - event_id: 2026-01-15:commodity_energy:-
     geo: ''
@@ -25668,6 +25797,8 @@ episodes:
     - card:2026-11-09/news_01.md
     - card:2026-11-10/news_01.md
     - card:2026-12-07/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Distensioni geopolitiche e premio di rischio sul petrolio_ forme di distensione
       ed episodi storici 2013-2026/Distensioni geopolitiche e premio di rischio sul
       petrolio_ forme di distensione ed episodi storici 2013-2026.md
@@ -25697,6 +25828,22 @@ episodes:
         BZ=F:
         - neg
     - source: card:2026-12-07/news_01.md
+      subthemes_local:
+      - de_escalation
+      - iran
+      - verbal_de_escalation
+      directions_by_reference:
+        BZ=F:
+        - neg
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - de_escalation
+      - iran
+      - verbal_de_escalation
+      directions_by_reference:
+        BZ=F:
+        - neg
+    - source: card:2027-01-01/news_01.md
       subthemes_local:
       - de_escalation
       - iran
@@ -27409,6 +27556,8 @@ episodes:
     - card:2026-11-19/news_01.md
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -27543,7 +27692,7 @@ episodes:
   - refinery_products
   - safe_haven_flows
   - shipping_chokepoint
-  n_sources: 52
+  n_sources: 54
   events:
   - event_id: 2026-03-02:commodity_energy:-
     geo: ''
@@ -27628,6 +27777,8 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -27947,6 +28098,24 @@ episodes:
     - source: card:2026-11-27/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - oil_supply_shock
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - oil_supply_shock
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
         effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
         e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto
@@ -38182,6 +38351,8 @@ episodes:
     - card:2026-12-26/news_01.md
     - card:2026-12-28/news_03.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -38213,7 +38384,7 @@ episodes:
   - negotiation_track
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 34
+  n_sources: 36
   events:
   - event_id: 2026-06-29:commodity_energy:-
     geo: ''
@@ -38261,6 +38432,8 @@ episodes:
     - card:2026-12-26/news_01.md
     - card:2026-12-28/news_03.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -38558,6 +38731,24 @@ episodes:
       - military_escalation
       - shipping_chokepoint
       - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
       directions_by_reference:
         BZ=F:
         - pos
@@ -39590,6 +39781,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -39621,6 +39813,8 @@ episodes:
     - card:2026-11-20/news_02.md
     - card:2026-11-22/news_02.md
     - card:2026-11-28/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -39682,7 +39876,7 @@ episodes:
   - sanctions
   - sanctions_product_ban
   - supply_disruption
-  n_sources: 25
+  n_sources: 27
   events:
   - event_id: 2026-07-08:commodity_energy:-
     geo: ''
@@ -39726,6 +39920,8 @@ episodes:
     - card:2026-11-22/news_02.md
     - card:2026-11-27/news_01.md
     - card:2026-11-28/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra Russia-Ucraina)
       regime ed episodi storici (2022–2026)/Attacchi alle raffinerie e alla capacità
       di raffinazione russa (guerra Russia-Ucraina)- regime ed episodi storici (2022–2026).md
@@ -39888,6 +40084,24 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - sanctions
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - sanctions
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Attacchi alle raffinerie e alla capacità di raffinazione russa (guerra
         Russia-Ucraina) regime ed episodi storici (2022–2026)/Attacchi alle raffinerie
         e alla capacità di raffinazione russa (guerra Russia-Ucraina)- regime ed
@@ -39993,6 +40207,8 @@ episodes:
     - card:2026-12-26/news_01.md
     - card:2026-12-28/news_03.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -40039,7 +40255,7 @@ episodes:
   - sanctions
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 59
+  n_sources: 61
   events:
   - event_id: 2026-07-13:commodity_energy:-
     geo: ''
@@ -40111,6 +40327,8 @@ episodes:
     - card:2026-12-26/news_01.md
     - card:2026-12-28/news_03.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -40588,6 +40806,24 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
     - source: kb:Escalation militari nel Golfo e premio di rischio già prezzato_
         quando il petrolio ignora un attacco (2011–presente)/Escalation militari nel
         Golfo e premio di rischio già prezzato_ quando il petrolio ignora un attacco
@@ -40964,6 +41200,8 @@ episodes:
     - card:2026-12-23/news_02.md
     - card:2026-12-24/news_01.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Distensioni geopolitiche e premio di rischio sul petrolio_ forme di distensione
       ed episodi storici 2013-2026/Distensioni geopolitiche e premio di rischio sul
       petrolio_ forme di distensione ed episodi storici 2013-2026.md
@@ -41021,7 +41259,7 @@ episodes:
   - oil_supply_shock
   - opec_policy
   - verbal_de_escalation
-  n_sources: 19
+  n_sources: 21
   events:
   - event_id: 2026-08-03:commodity_energy:-
     geo: ''
@@ -41058,6 +41296,8 @@ episodes:
     - card:2026-12-23/news_02.md
     - card:2026-12-24/news_01.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Distensioni geopolitiche e premio di rischio sul petrolio_ forme di distensione
       ed episodi storici 2013-2026/Distensioni geopolitiche e premio di rischio sul
       petrolio_ forme di distensione ed episodi storici 2013-2026.md
@@ -41198,6 +41438,24 @@ episodes:
         BZ=F:
         - neg
     - source: card:2026-12-29/news_02.md
+      subthemes_local:
+      - de_escalation
+      - hormuz
+      - iran
+      - verbal_de_escalation
+      directions_by_reference:
+        BZ=F:
+        - neg
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - de_escalation
+      - hormuz
+      - iran
+      - verbal_de_escalation
+      directions_by_reference:
+        BZ=F:
+        - neg
+    - source: card:2027-01-01/news_01.md
       subthemes_local:
       - de_escalation
       - hormuz
@@ -41394,6 +41652,8 @@ episodes:
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
     - card:2026-12-27/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -41423,7 +41683,7 @@ episodes:
   - iran
   - military_escalation
   - priced_conflict
-  n_sources: 21
+  n_sources: 23
   events:
   - event_id: 2026-08-31:commodity_energy:-
     geo: ''
@@ -41456,6 +41716,8 @@ episodes:
     - card:2026-12-14/news_01.md
     - card:2026-12-22/news_02.md
     - card:2026-12-27/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -41623,6 +41885,22 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-27/news_01.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      - priced_conflict
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      - priced_conflict
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
       subthemes_local:
       - iran
       - military_escalation
@@ -41934,6 +42212,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -41959,6 +42238,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     CRACK_321:
     - card:2026-11-13/news_01.md
   directions_local:
@@ -41979,7 +42259,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2026-09-08:commodity_energy:-
     geo: ''
@@ -42008,6 +42288,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -42118,6 +42399,13 @@ episodes:
       directions_by_reference:
         BZ=F:
         - pos
+    - source: card:2026-12-30/news_02.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      directions_by_reference:
+        BZ=F:
+        - pos
 - date: '2026-09-09'
   theme: commodity_energy
   direction: mixed
@@ -42169,6 +42457,8 @@ episodes:
     - card:2026-12-06/news_01.md
     - card:2026-12-07/news_01.md
     - card:2026-12-08/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -42230,7 +42520,7 @@ episodes:
   - refinery_products
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 37
+  n_sources: 39
   events:
   - event_id: 2026-09-09:commodity_energy:-
     geo: ''
@@ -42285,6 +42575,8 @@ episodes:
     - card:2026-12-06/news_01.md
     - card:2026-12-07/news_01.md
     - card:2026-12-08/news_01.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -42593,6 +42885,24 @@ episodes:
     - source: card:2026-12-08/news_01.md
       subthemes_local:
       - hormuz
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - iran
+      - military_escalation
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
+      subthemes_local:
       - iran
       - military_escalation
       - shipping_chokepoint
@@ -42977,6 +43287,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -43002,6 +43313,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     HG=F:
     - card:2026-12-23/news_05.md
     - card:2026-12-24/news_06.md
@@ -43037,7 +43349,7 @@ episodes:
   - mine_accident
   - mine_disruption
   - supply_disruption
-  n_sources: 18
+  n_sources: 19
   events:
   - event_id: 2026-09-24:commodity_energy:-
     geo: ''
@@ -43071,6 +43383,7 @@ episodes:
     - card:2026-12-24/news_06.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Interruzioni nelle miniere di rame/Interruzioni nelle miniere di rame.md
     evidence:
     - source: card:2026-11-13/news_01.md
@@ -43190,6 +43503,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -43588,6 +43908,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -43611,6 +43932,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
   direction_review_excluded:
     CRACK_321: 'Raffineria di Riad (secondo AFP) e stazione di pompaggio di Khurais
       nello stesso weekend: il colpo alla raffinazione allarga il margine, quello
@@ -43635,7 +43957,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - oil_supply_shock
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2026-10-05:commodity_energy:-
     geo: ''
@@ -43662,6 +43984,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -43764,6 +44087,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -44185,6 +44515,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -44208,6 +44539,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
   direction_review_excluded:
     CRACK_321: 'Aeroporto di Dammam e drone vicino al giacimento di Shaybah: nessuna
       raffineria colpita. Colpo a impianti di greggio (giacimenti, stabilizzazione,
@@ -44233,7 +44565,7 @@ episodes:
   - houthi
   - infrastructure_attack
   - military_escalation
-  n_sources: 15
+  n_sources: 16
   events:
   - event_id: 2026-10-22:commodity_energy:-
     geo: ''
@@ -44260,6 +44592,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     evidence:
     - source: card:2026-11-13/news_01.md
       subthemes_local:
@@ -44362,6 +44695,13 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -44534,6 +44874,8 @@ episodes:
     - card:2026-12-23/news_02.md
     - card:2026-12-24/news_01.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Distensioni geopolitiche e premio di rischio sul petrolio_ forme di distensione
       ed episodi storici 2013-2026/Distensioni geopolitiche e premio di rischio sul
       petrolio_ forme di distensione ed episodi storici 2013-2026.md
@@ -44565,7 +44907,7 @@ episodes:
   - hormuz
   - iran
   - verbal_de_escalation
-  n_sources: 9
+  n_sources: 11
   events:
   - event_id: 2026-10-26:commodity_energy:-
     geo: ''
@@ -44586,6 +44928,8 @@ episodes:
     - card:2026-12-23/news_02.md
     - card:2026-12-24/news_01.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Distensioni geopolitiche e premio di rischio sul petrolio_ forme di distensione
       ed episodi storici 2013-2026/Distensioni geopolitiche e premio di rischio sul
       petrolio_ forme di distensione ed episodi storici 2013-2026.md
@@ -44662,6 +45006,24 @@ episodes:
       directions_by_reference:
         BZ=F:
         - neg
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - de_escalation
+      - hormuz
+      - iran
+      - verbal_de_escalation
+      directions_by_reference:
+        BZ=F:
+        - neg
+    - source: card:2027-01-01/news_01.md
+      subthemes_local:
+      - de_escalation
+      - hormuz
+      - iran
+      - verbal_de_escalation
+      directions_by_reference:
+        BZ=F:
+        - neg
     - source: kb:Distensioni geopolitiche e premio di rischio sul petrolio_ forme
         di distensione ed episodi storici 2013-2026/Distensioni geopolitiche e premio
         di rischio sul petrolio_ forme di distensione ed episodi storici 2013-2026.md
@@ -44678,6 +45040,7 @@ episodes:
   direction: mixed
   directions:
   - neg
+  - neutral
   - pos
   directions_declared:
   - neg
@@ -44702,6 +45065,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -44738,7 +45102,7 @@ episodes:
   - infrastructure_attack
   - priced_conflict
   - refinery_products
-  n_sources: 13
+  n_sources: 14
   events:
   - event_id: 2026-10-27:commodity_energy:-
     geo: ''
@@ -44766,6 +45130,7 @@ episodes:
     - card:2026-12-24/news_01.md
     - card:2026-12-25/news_02.md
     - card:2026-12-26/news_01.md
+    - card:2026-12-30/news_02.md
     - kb:Attacchi e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_
       effetto su greggio, prodotti e margine di raffinazione (2011–2026)/Attacchi
       e fermi di raffinerie e terminali fuori dal teatro russo-ucraino_ effetto su
@@ -44871,6 +45236,15 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-26/news_01.md
+      subthemes_local:
+      - houthi
+      - infrastructure_attack
+      - priced_conflict
+      - refinery_products
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - houthi
       - infrastructure_attack
@@ -45017,6 +45391,7 @@ episodes:
     - card:2026-12-26/news_01.md
     - card:2026-12-28/news_03.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-30/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -45056,7 +45431,7 @@ episodes:
   - refinery_products
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 26
+  n_sources: 27
   events:
   - event_id: 2026-10-30:commodity_energy:-
     geo: ''
@@ -45101,6 +45476,7 @@ episodes:
     - card:2026-12-26/news_01.md
     - card:2026-12-28/news_03.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-30/news_02.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -45328,6 +45704,17 @@ episodes:
         BZ=F:
         - pos
     - source: card:2026-12-29/news_02.md
+      subthemes_local:
+      - hormuz
+      - houthi
+      - infrastructure_attack
+      - priced_conflict
+      - shipping_chokepoint
+      - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-30/news_02.md
       subthemes_local:
       - hormuz
       - houthi
@@ -46322,6 +46709,8 @@ episodes:
     - card:2026-12-26/news_01.md
     - card:2026-12-28/news_03.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -46354,7 +46743,7 @@ episodes:
   - priced_conflict
   - shipping_chokepoint
   - supply_disruption
-  n_sources: 36
+  n_sources: 38
   events:
   - event_id: 2026-11-06:commodity_energy:-
     geo: ''
@@ -46405,6 +46794,8 @@ episodes:
     - card:2026-12-26/news_01.md
     - card:2026-12-28/news_03.md
     - card:2026-12-29/news_02.md
+    - card:2026-12-31/news_03.md
+    - card:2027-01-01/news_01.md
     - kb:Escalation militari nel Golfo e premio di rischio già prezzato_ quando il
       petrolio ignora un attacco (2011–presente)/Escalation militari nel Golfo e premio
       di rischio già prezzato_ quando il petrolio ignora un attacco (2011–presente).md
@@ -46744,6 +47135,26 @@ episodes:
       - priced_conflict
       - shipping_chokepoint
       - supply_disruption
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2026-12-31/news_03.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
+      directions_by_reference:
+        BZ=F:
+        - pos
+    - source: card:2027-01-01/news_01.md
+      subthemes_local:
+      - hormuz
+      - iran
+      - military_escalation
+      - priced_conflict
+      - shipping_chokepoint
       directions_by_reference:
         BZ=F:
         - pos
@@ -79401,6 +79812,7 @@ episodes:
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
     REMX:
     - card:2026-12-24/news_05.md
+    - card:2027-01-01/news_05.md
     - kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei proxy
       azionari e valutari cinesi (2018-presente)/Misure non tariffarie USA-Cina e
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
@@ -79421,7 +79833,7 @@ episodes:
   - sanctions
   subthemes_local:
   - administrative_retaliation
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2023-07-03:geopolitical:-
     geo: ''
@@ -79439,6 +79851,7 @@ episodes:
     sources:
     - card:2026-12-24/news_05.md
     - card:2026-12-26/news_03.md
+    - card:2027-01-01/news_05.md
     - kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei proxy
       azionari e valutari cinesi (2018-presente)/Misure non tariffarie USA-Cina e
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
@@ -79455,6 +79868,12 @@ episodes:
       directions_by_reference:
         SOXX:
         - neg
+    - source: card:2027-01-01/news_05.md
+      subthemes_local:
+      - administrative_retaliation
+      directions_by_reference:
+        REMX:
+        - pos
     - source: kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione
         dei proxy azionari e valutari cinesi (2018-presente)/Misure non tariffarie
         USA-Cina e ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi
@@ -80518,6 +80937,7 @@ episodes:
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
     REMX:
     - card:2026-12-24/news_05.md
+    - card:2027-01-01/news_05.md
     - kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei proxy
       azionari e valutari cinesi (2018-presente)/Misure non tariffarie USA-Cina e
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
@@ -80532,7 +80952,7 @@ episodes:
   - sanctions
   subthemes_local:
   - administrative_retaliation
-  n_sources: 2
+  n_sources: 3
   events:
   - event_id: 2023-10-20:geopolitical:-
     geo: ''
@@ -80545,11 +80965,18 @@ episodes:
       - pos
     sources:
     - card:2026-12-24/news_05.md
+    - card:2027-01-01/news_05.md
     - kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei proxy
       azionari e valutari cinesi (2018-presente)/Misure non tariffarie USA-Cina e
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
     evidence:
     - source: card:2026-12-24/news_05.md
+      subthemes_local:
+      - administrative_retaliation
+      directions_by_reference:
+        REMX:
+        - pos
+    - source: card:2027-01-01/news_05.md
       subthemes_local:
       - administrative_retaliation
       directions_by_reference:
@@ -85381,6 +85808,7 @@ episodes:
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
     REMX:
     - card:2026-12-24/news_05.md
+    - card:2027-01-01/news_05.md
     - kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei proxy
       azionari e valutari cinesi (2018-presente)/Misure non tariffarie USA-Cina e
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
@@ -85401,7 +85829,7 @@ episodes:
   - sanctions
   subthemes_local:
   - administrative_retaliation
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2024-12-03:geopolitical:-
     geo: ''
@@ -85419,6 +85847,7 @@ episodes:
     sources:
     - card:2026-12-24/news_05.md
     - card:2026-12-26/news_03.md
+    - card:2027-01-01/news_05.md
     - kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei proxy
       azionari e valutari cinesi (2018-presente)/Misure non tariffarie USA-Cina e
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
@@ -85435,6 +85864,12 @@ episodes:
       directions_by_reference:
         SOXX:
         - neg
+    - source: card:2027-01-01/news_05.md
+      subthemes_local:
+      - administrative_retaliation
+      directions_by_reference:
+        REMX:
+        - pos
     - source: kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione
         dei proxy azionari e valutari cinesi (2018-presente)/Misure non tariffarie
         USA-Cina e ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi
@@ -94513,6 +94948,7 @@ episodes:
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
     REMX:
     - card:2026-12-24/news_05.md
+    - card:2027-01-01/news_05.md
     - kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei proxy
       azionari e valutari cinesi (2018-presente)/Misure non tariffarie USA-Cina e
       ritorsioni di Pechino_ reazione dei proxy azionari e valutari cinesi (2018-presente).md
@@ -94553,7 +94989,7 @@ episodes:
   - administrative_retaliation
   - export_controls
   - tariff_escalation
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2025-10-09:geopolitical:-
     geo: ''
@@ -94583,6 +95019,7 @@ episodes:
     - card:2026-08-16/news_03.md
     - card:2026-12-24/news_05.md
     - card:2026-12-26/news_03.md
+    - card:2027-01-01/news_05.md
     - kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi
       e guerra commerciale USA — regime ed episodi storici (2018–2026).md
     - kb:Misure non tariffarie USA-Cina e ritorsioni di Pechino_ reazione dei proxy
@@ -94619,6 +95056,12 @@ episodes:
       directions_by_reference:
         SOXX:
         - neg
+    - source: card:2027-01-01/news_05.md
+      subthemes_local:
+      - administrative_retaliation
+      directions_by_reference:
+        REMX:
+        - pos
     - source: kb:Dazi e guerra commerciale USA — regime ed episodi storici (2018–2026)/Dazi
         e guerra commerciale USA — regime ed episodi storici (2018–2026).md
       subthemes_local:
@@ -112506,8 +112949,9 @@ episodes:
         - pos
 - date: '2018-04-19'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -112521,10 +112965,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -112532,7 +112978,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2018-04-19:macro_data:-
     geo: ''
@@ -112545,10 +112991,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -112722,8 +113176,9 @@ episodes:
         - pos
 - date: '2018-06-21'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -112737,10 +113192,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -112748,7 +113205,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2018-06-21:macro_data:-
     geo: ''
@@ -112761,10 +113218,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -112778,8 +113243,9 @@ episodes:
         - neutral
 - date: '2018-07-05'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -112793,10 +113259,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -112804,7 +113272,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2018-07-05:macro_data:-
     geo: ''
@@ -112817,10 +113285,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -112883,8 +113359,9 @@ episodes:
         - neutral
 - date: '2018-08-02'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -112898,10 +113375,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -112909,8 +113388,26 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
+  - event_id: 2018-08-02:macro_data:-
+    geo: ''
+    subthemes_local:
+    - jobless_claims
+    - labour_market
+    directions_by_reference:
+      ^TNX:
+      - neutral
+    sources:
+    - card:2027-01-01/news_02.md
+    evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
   - event_id: 2018-08-02:macro_data:britain_release
     geo: britain_release
     subthemes_local:
@@ -112939,8 +113436,9 @@ episodes:
         - neutral
 - date: '2018-08-09'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -112954,10 +113452,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -112965,7 +113465,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2018-08-09:macro_data:-
     geo: ''
@@ -112978,10 +113478,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -113509,8 +114017,9 @@ episodes:
         - pos
 - date: '2018-12-06'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -113524,10 +114033,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -113535,7 +114046,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2018-12-06:macro_data:-
     geo: ''
@@ -113548,10 +114059,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -115056,8 +115575,9 @@ episodes:
       directions_by_reference: {}
 - date: '2019-08-08'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -115071,10 +115591,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -115082,7 +115604,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2019-08-08:macro_data:-
     geo: ''
@@ -115095,10 +115617,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -116177,8 +116707,9 @@ episodes:
         - neg
 - date: '2019-10-17'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -116192,10 +116723,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -116203,7 +116736,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2019-10-17:macro_data:-
     geo: ''
@@ -116216,10 +116749,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -116233,8 +116774,9 @@ episodes:
         - neutral
 - date: '2019-10-24'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -116248,10 +116790,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -116259,7 +116803,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2019-10-24:macro_data:-
     geo: ''
@@ -116272,10 +116816,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -116289,8 +116841,9 @@ episodes:
         - neutral
 - date: '2019-10-31'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -116304,10 +116857,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -116315,7 +116870,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2019-10-31:macro_data:-
     geo: ''
@@ -116328,10 +116883,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -116345,8 +116908,9 @@ episodes:
         - neutral
 - date: '2019-11-07'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -116360,10 +116924,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -116371,7 +116937,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2019-11-07:macro_data:-
     geo: ''
@@ -116384,10 +116950,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -116401,8 +116975,9 @@ episodes:
         - neutral
 - date: '2019-11-14'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -116416,10 +116991,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -116427,7 +117004,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2019-11-14:macro_data:-
     geo: ''
@@ -116440,10 +117017,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -135913,8 +136498,9 @@ episodes:
         - pos
 - date: '2023-12-07'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -135928,10 +136514,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -135939,7 +136527,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2023-12-07:macro_data:-
     geo: ''
@@ -135952,10 +136540,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -157902,6 +158498,7 @@ episodes:
       episodi e regimi 2011-2026/Sorprese macro australiane e trasmissione ad AUD,
       titoli di Stato e ASX 200_ episodi e regimi 2011-2026.md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -157914,6 +158511,7 @@ episodes:
       Revisione Claude 2026-11-02.'
   directions_local:
   - neg
+  - neutral
   declared: true
   subthemes:
   - activity_growth
@@ -157929,7 +158527,7 @@ episodes:
   - inflation_upside
   - jobless_claims
   - labour_market
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2025-11-26:macro_data:-
     geo: ''
@@ -157942,10 +158540,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -159619,8 +160225,9 @@ episodes:
         - neg
 - date: '2026-01-29'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -159634,10 +160241,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -159645,7 +160254,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-01-29:macro_data:-
     geo: ''
@@ -159658,10 +160267,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -160834,8 +161451,9 @@ episodes:
         - pos
 - date: '2026-03-05'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -160849,10 +161467,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -160860,7 +161480,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-03-05:macro_data:-
     geo: ''
@@ -160873,10 +161493,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -161072,8 +161700,9 @@ episodes:
         - pos
 - date: '2026-03-12'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -161087,10 +161716,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -161098,7 +161729,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-03-12:macro_data:-
     geo: ''
@@ -161111,10 +161742,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -161173,8 +161812,9 @@ episodes:
         - neg
 - date: '2026-03-19'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -161188,10 +161828,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -161199,7 +161841,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-03-19:macro_data:-
     geo: ''
@@ -161212,10 +161854,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -161887,8 +162537,9 @@ episodes:
         - pos
 - date: '2026-04-16'
   theme: macro_data
-  direction: pos
+  direction: mixed
   directions:
+  - neg
   - pos
   directions_declared:
   - neg
@@ -161928,10 +162579,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
   directions_local:
+  - neutral
   - pos
   declared: true
   subthemes:
@@ -161955,7 +162608,7 @@ episodes:
   - commodity_demand
   - jobless_claims
   - labour_market
-  n_sources: 4
+  n_sources: 5
   events:
   - event_id: 2026-04-16:macro_data:-
     geo: ''
@@ -161981,6 +162634,7 @@ episodes:
     sources:
     - card:2026-11-10/news_03.md
     - card:2026-12-08/news_02.md
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -162007,6 +162661,13 @@ episodes:
       directions_by_reference:
         HG=F:
         - pos
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -162056,8 +162717,9 @@ episodes:
         - neg
 - date: '2026-04-23'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -162077,10 +162739,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -162088,7 +162752,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-04-23:macro_data:-
     geo: ''
@@ -162103,10 +162767,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -162711,8 +163383,9 @@ episodes:
         - neg
 - date: '2026-05-07'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -162726,10 +163399,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -162737,7 +163412,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-05-07:macro_data:-
     geo: ''
@@ -162750,10 +163425,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -170046,8 +170729,9 @@ episodes:
         - neg
 - date: '2026-11-05'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -170061,10 +170745,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -170072,8 +170758,26 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
+  - event_id: 2026-11-05:macro_data:-
+    geo: ''
+    subthemes_local:
+    - jobless_claims
+    - labour_market
+    directions_by_reference:
+      ^TNX:
+      - neutral
+    sources:
+    - card:2027-01-01/news_02.md
+    evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
   - event_id: 2026-11-05:macro_data:britain_release
     geo: britain_release
     subthemes_local:
@@ -170102,8 +170806,9 @@ episodes:
         - neutral
 - date: '2026-11-12'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -170117,10 +170822,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -170128,7 +170835,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-11-12:macro_data:-
     geo: ''
@@ -170141,10 +170848,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -170158,8 +170873,9 @@ episodes:
         - neutral
 - date: '2026-11-19'
   theme: macro_data
-  direction: ''
-  directions: []
+  direction: neg
+  directions:
+  - neg
   directions_declared:
   - neutral
   directions_by_reference:
@@ -170179,10 +170895,12 @@ episodes:
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     ^TNX:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
-  directions_local: []
+  directions_local:
+  - neutral
   declared: true
   subthemes:
   - jobless_claims
@@ -170190,7 +170908,7 @@ episodes:
   subthemes_local:
   - jobless_claims
   - labour_market
-  n_sources: 1
+  n_sources: 2
   events:
   - event_id: 2026-11-19:macro_data:-
     geo: ''
@@ -170205,10 +170923,18 @@ episodes:
       ^TNX:
       - neutral
     sources:
+    - card:2027-01-01/news_02.md
     - kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione a Treasury,
       dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione USA_
       sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
     evidence:
+    - source: card:2027-01-01/news_02.md
+      subthemes_local:
+      - jobless_claims
+      - labour_market
+      directions_by_reference:
+        ^TNX:
+        - neutral
     - source: kb:Richieste di sussidi di disoccupazione USA_ sorprese e trasmissione
         a Treasury, dollaro e azionario (2011-presente)/Richieste di sussidi di disoccupazione
         USA_ sorprese e trasmissione a Treasury, dollaro e azionario (2011-presente).md
@@ -172900,6 +173626,7 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-09/news_02.md
+    - card:2026-12-30/news_01.md
     ^FVX:
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
       ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
@@ -172935,7 +173662,7 @@ episodes:
   - guidance_pivot
   - hawkish
   - term_premium
-  n_sources: 8
+  n_sources: 9
   events:
   - event_id: 2013-05-22:monetary_policy:-
     geo: ''
@@ -172965,6 +173692,7 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-09/news_02.md
+    - card:2026-12-30/news_01.md
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
       ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
       della parte lunga- regime ed episodi storici (1994–2026).md
@@ -173020,6 +173748,13 @@ episodes:
       directions_by_reference:
         IEF:
         - neg
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - term_premium
+      directions_by_reference:
+        IEF:
+        - neg
     - source: kb:Premio a termine globale e selloff sincronizzati della parte lunga
         regime ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
         della parte lunga- regime ed episodi storici (1994–2026).md
@@ -173054,6 +173789,7 @@ episodes:
     IEF:
     - card:2026-09-16/news_02.md
     - card:2026-10-09/news_02.md
+    - card:2026-12-30/news_01.md
     ^FVX:
     - card:2026-09-01/news_02.md
     ^GSPC:
@@ -173071,7 +173807,7 @@ episodes:
   subthemes_local:
   - guidance_pivot
   - term_premium
-  n_sources: 5
+  n_sources: 6
   events:
   - event_id: 2013-06-19:monetary_policy:-
     geo: ''
@@ -173091,6 +173827,7 @@ episodes:
     - card:2026-09-09/news_02.md
     - card:2026-09-16/news_02.md
     - card:2026-10-09/news_02.md
+    - card:2026-12-30/news_01.md
     evidence:
     - source: card:2026-09-01/news_02.md
       subthemes_local:
@@ -173119,6 +173856,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-10-09/news_02.md
+      subthemes_local:
+      - guidance_pivot
+      - term_premium
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
       subthemes_local:
       - guidance_pivot
       - term_premium
@@ -175283,6 +176027,8 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^FVX:
     - card:2026-09-16/news_02.md
     ^GSPC:
@@ -175294,6 +176040,7 @@ episodes:
   - neg
   declared: true
   subthemes:
+  - auction
   - guidance_pivot
   - hawkish
   - rate_decision
@@ -175303,7 +176050,7 @@ episodes:
   - guidance_pivot
   - hawkish
   - rate_decision
-  n_sources: 10
+  n_sources: 12
   events:
   - event_id: 2015-12-16:monetary_policy:-
     geo: ''
@@ -175332,6 +176079,8 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-09-16/news_02.md
       subthemes_local:
@@ -175402,6 +176151,22 @@ episodes:
         - neg
     - source: card:2026-10-13/news_02.md
       subthemes_local:
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - guidance_pivot
       - hawkish
       - rate_decision
       directions_by_reference:
@@ -179134,6 +179899,48 @@ episodes:
         EURUSD=X:
         - neg
         - pos
+- date: '2019-10-01'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    IEF:
+    - pos
+  direction_sources:
+    IEF:
+    - card:2026-12-31/news_01.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - activity_growth
+  - ism
+  n_sources: 1
+  events:
+  - event_id: 2019-10-01:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - activity_growth
+    - ism
+    directions_by_reference:
+      IEF:
+      - pos
+    sources:
+    - card:2026-12-31/news_01.md
+    evidence:
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - activity_growth
+      - ism
+      directions_by_reference:
+        IEF:
+        - pos
 - date: '2019-10-22'
   theme: monetary_policy
   direction: neutral
@@ -179936,9 +180743,13 @@ episodes:
   - neg
   - pos
   directions_by_reference:
+    IEF:
+    - neg
     ^GSPC:
     - neg
   direction_sources:
+    IEF:
+    - card:2026-12-30/news_01.md
     ^GSPC:
     - card:2026-09-15/news_03.md
   direction_review_excluded:
@@ -179971,7 +180782,7 @@ episodes:
   - duration_supply
   - term_premium
   - term_premium_shock
-  n_sources: 6
+  n_sources: 7
   events:
   - event_id: 2021-02-25:monetary_policy:-
     geo: ''
@@ -179982,6 +180793,8 @@ episodes:
     - term_premium
     - term_premium_shock
     directions_by_reference:
+      IEF:
+      - neg
       ^GSPC:
       - neg
     sources:
@@ -179990,6 +180803,7 @@ episodes:
     - card:2026-09-03/news_02.md
     - card:2026-09-09/news_02.md
     - card:2026-09-15/news_03.md
+    - card:2026-12-30/news_01.md
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
       ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
       della parte lunga- regime ed episodi storici (1994–2026).md
@@ -180019,6 +180833,13 @@ episodes:
       - term_premium
       directions_by_reference:
         ^GSPC:
+        - neg
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - auction
+      - term_premium
+      directions_by_reference:
+        IEF:
         - neg
     - source: kb:Premio a termine globale e selloff sincronizzati della parte lunga
         regime ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
@@ -180606,6 +181427,8 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^GSPC:
     - card:2026-09-16/news_02.md
     - card:2026-09-17/news_03.md
@@ -180619,6 +181442,7 @@ episodes:
   - neg
   declared: true
   subthemes:
+  - auction
   - balance_sheet
   - canada_release
   - guidance_pivot
@@ -180630,13 +181454,14 @@ episodes:
   - guidance_pivot
   - hawkish
   - rate_decision
-  n_sources: 11
+  n_sources: 13
   events:
   - event_id: 2022-01-26:monetary_policy:-
     geo: ''
     subthemes_local:
     - guidance_pivot
     - hawkish
+    - rate_decision
     directions_by_reference:
       GC=F:
       - neg
@@ -180655,6 +181480,8 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-09-16/news_02.md
       subthemes_local:
@@ -180724,6 +181551,22 @@ episodes:
       subthemes_local:
       - guidance_pivot
       - hawkish
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
       directions_by_reference:
         IEF:
         - neg
@@ -180814,6 +181657,8 @@ episodes:
     - card:2026-09-21/news_04.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^FVX:
     - card:2026-09-16/news_02.md
     ^GSPC:
@@ -180825,6 +181670,7 @@ episodes:
   - neg
   declared: true
   subthemes:
+  - auction
   - guidance_pivot
   - hawkish
   - rate_decision
@@ -180832,7 +181678,7 @@ episodes:
   subthemes_local:
   - hawkish
   - rate_decision
-  n_sources: 6
+  n_sources: 8
   events:
   - event_id: 2022-03-16:monetary_policy:-
     geo: ''
@@ -180855,6 +181701,8 @@ episodes:
     - card:2026-09-21/news_04.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-09-16/news_02.md
       subthemes_local:
@@ -180897,6 +181745,20 @@ episodes:
         IEF:
         - neg
     - source: card:2026-10-13/news_02.md
+      subthemes_local:
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
       subthemes_local:
       - hawkish
       - rate_decision
@@ -181688,6 +182550,8 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^FVX:
     - card:2026-09-16/news_02.md
     ^GSPC:
@@ -181699,6 +182563,7 @@ episodes:
   - neg
   declared: true
   subthemes:
+  - auction
   - guidance_pivot
   - hawkish
   - rate_decision
@@ -181707,7 +182572,7 @@ episodes:
   - guidance_pivot
   - hawkish
   - rate_decision
-  n_sources: 10
+  n_sources: 12
   events:
   - event_id: 2022-06-15:monetary_policy:-
     geo: ''
@@ -181735,6 +182600,8 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-09-16/news_02.md
       subthemes_local:
@@ -181805,6 +182672,22 @@ episodes:
         - neg
     - source: card:2026-10-13/news_02.md
       subthemes_local:
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - guidance_pivot
       - hawkish
       - rate_decision
       directions_by_reference:
@@ -181901,6 +182784,48 @@ episodes:
       - rate_decision
       directions_by_reference:
         CNY=X:
+        - pos
+- date: '2022-07-01'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    IEF:
+    - pos
+  direction_sources:
+    IEF:
+    - card:2026-12-31/news_01.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - activity_growth
+  - ism
+  n_sources: 1
+  events:
+  - event_id: 2022-07-01:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - activity_growth
+    - ism
+    directions_by_reference:
+      IEF:
+      - pos
+    sources:
+    - card:2026-12-31/news_01.md
+    evidence:
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - activity_growth
+      - ism
+      directions_by_reference:
+        IEF:
         - pos
 - date: '2022-07-06'
   theme: monetary_policy
@@ -183704,6 +184629,8 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^FVX:
     - card:2026-09-14/news_03.md
     - card:2026-09-18/news_03.md
@@ -183782,7 +184709,7 @@ episodes:
   - hawkish
   - hawkish_surprise
   - rate_decision
-  n_sources: 47
+  n_sources: 49
   events:
   - event_id: 2022-09-21:monetary_policy:-
     geo: ''
@@ -183849,6 +184776,8 @@ episodes:
     - card:2026-11-19/news_03.md
     - card:2026-12-09/news_01.md
     - card:2026-12-10/news_01.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-05-29/news_04.md
       subthemes_local:
@@ -184103,6 +185032,20 @@ episodes:
       directions_by_reference:
         ^FVX:
         - pos
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
 - date: '2022-09-22'
   theme: monetary_policy
   direction: mixed
@@ -185205,6 +186148,8 @@ episodes:
     - card:2026-09-21/news_04.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^FVX:
     - card:2026-09-16/news_02.md
     ^GSPC:
@@ -185216,6 +186161,7 @@ episodes:
   - neg
   declared: true
   subthemes:
+  - auction
   - guidance_pivot
   - hawkish
   - rate_decision
@@ -185224,7 +186170,7 @@ episodes:
   - guidance_pivot
   - hawkish
   - rate_decision
-  n_sources: 6
+  n_sources: 8
   events:
   - event_id: 2022-11-02:monetary_policy:-
     geo: ''
@@ -185248,6 +186194,8 @@ episodes:
     - card:2026-09-21/news_04.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-09-16/news_02.md
       subthemes_local:
@@ -185293,6 +186241,22 @@ episodes:
         IEF:
         - neg
     - source: card:2026-10-13/news_02.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
       subthemes_local:
       - guidance_pivot
       - hawkish
@@ -185348,6 +186312,48 @@ episodes:
       - rate_decision
       directions_by_reference:
         CNY=X:
+        - pos
+- date: '2022-12-01'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    IEF:
+    - pos
+  direction_sources:
+    IEF:
+    - card:2026-12-31/news_01.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - activity_growth
+  - ism
+  n_sources: 1
+  events:
+  - event_id: 2022-12-01:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - activity_growth
+    - ism
+    directions_by_reference:
+      IEF:
+      - pos
+    sources:
+    - card:2026-12-31/news_01.md
+    evidence:
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - activity_growth
+      - ism
+      directions_by_reference:
+        IEF:
         - pos
 - date: '2022-12-07'
   theme: monetary_policy
@@ -185432,6 +186438,8 @@ episodes:
     - card:2026-09-18/news_03.md
     - card:2026-10-08/news_01.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^FVX:
     - card:2026-09-14/news_03.md
     - card:2026-09-18/news_03.md
@@ -185506,7 +186514,7 @@ episodes:
   - hawkish
   - hawkish_hold
   - rate_decision
-  n_sources: 45
+  n_sources: 47
   events:
   - event_id: 2022-12-14:monetary_policy:-
     geo: ''
@@ -185570,6 +186578,8 @@ episodes:
     - card:2026-11-19/news_03.md
     - card:2026-12-09/news_01.md
     - card:2026-12-10/news_01.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-05-29/news_04.md
       subthemes_local:
@@ -185797,6 +186807,20 @@ episodes:
       directions_by_reference:
         ^FVX:
         - pos
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
 - date: '2022-12-15'
   theme: monetary_policy
   direction: mixed
@@ -186144,6 +187168,8 @@ episodes:
     - neg
     CNY=X:
     - pos
+    IEF:
+    - neg
     JPY=X:
     - neg
     ^N225:
@@ -186153,6 +187179,8 @@ episodes:
     - card:2026-09-20/news_03.md
     CNY=X:
     - card:2026-09-20/news_03.md
+    IEF:
+    - card:2026-12-30/news_01.md
     JPY=X:
     - card:2026-10-30/news_03.md
     - card:2026-11-30/news_02.md
@@ -186244,7 +187272,7 @@ episodes:
   - term_premium
   - ycc
   - yen
-  n_sources: 43
+  n_sources: 44
   events:
   - event_id: 2022-12-20:monetary_policy:-
     geo: ''
@@ -186344,6 +187372,8 @@ episodes:
     - ycc
     - yen
     directions_by_reference:
+      IEF:
+      - neg
       JPY=X:
       - neg
       ^N225:
@@ -186376,6 +187406,7 @@ episodes:
     - card:2026-10-30/news_03.md
     - card:2026-11-30/news_02.md
     - card:2026-12-18/news_02.md
+    - card:2026-12-30/news_01.md
     - 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade, uscita YCC
       e interventi FX — regime ed episodi storici (1998–2026).md'
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
@@ -186541,6 +187572,13 @@ episodes:
       - japan_release
       directions_by_reference:
         JPY=X:
+        - neg
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - boj
+      - term_premium
+      directions_by_reference:
+        IEF:
         - neg
     - source: 'kb:Giappone : Bank of Japan/Giappone : Bank of Japan- carry trade,
         uscita YCC e interventi FX — regime ed episodi storici (1998–2026).md'
@@ -187635,6 +188673,48 @@ episodes:
       - rate_decision
       directions_by_reference:
         CNY=X:
+        - pos
+- date: '2023-04-03'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    IEF:
+    - pos
+  direction_sources:
+    IEF:
+    - card:2026-12-31/news_01.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - activity_growth
+  - ism
+  n_sources: 1
+  events:
+  - event_id: 2023-04-03:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - activity_growth
+    - ism
+    directions_by_reference:
+      IEF:
+      - pos
+    sources:
+    - card:2026-12-31/news_01.md
+    evidence:
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - activity_growth
+      - ism
+      directions_by_reference:
+        IEF:
         - pos
 - date: '2023-04-20'
   theme: monetary_policy
@@ -190214,6 +191294,8 @@ episodes:
     - card:2026-10-08/news_01.md
     - card:2026-10-09/news_02.md
     - card:2026-10-13/news_02.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^FVX:
     - card:2026-09-14/news_03.md
     - card:2026-09-18/news_03.md
@@ -190279,7 +191361,7 @@ episodes:
   - pboc
   - rate_decision
   - term_premium
-  n_sources: 47
+  n_sources: 49
   events:
   - event_id: 2023-09-20:monetary_policy:-
     geo: ''
@@ -190351,6 +191433,8 @@ episodes:
     - card:2026-11-19/news_03.md
     - card:2026-12-09/news_01.md
     - card:2026-12-10/news_01.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-06-15/news_03.md
       subthemes_local:
@@ -190613,6 +191697,22 @@ episodes:
       directions_by_reference:
         ^FVX:
         - pos
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
 - date: '2023-09-29'
   theme: monetary_policy
   direction: ''
@@ -190688,6 +191788,7 @@ episodes:
     - card:2026-09-15/news_03.md
     - card:2026-10-06/news_02.md
     - card:2026-10-09/news_02.md
+    - card:2026-12-30/news_01.md
     ^GSPC:
     - card:2026-09-15/news_03.md
   directions_local:
@@ -190700,7 +191801,7 @@ episodes:
   - term_premium
   subthemes_local:
   - term_premium
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2023-10-03:monetary_policy:-
     geo: ''
@@ -190715,6 +191816,7 @@ episodes:
     - card:2026-09-15/news_03.md
     - card:2026-10-06/news_02.md
     - card:2026-10-09/news_02.md
+    - card:2026-12-30/news_01.md
     evidence:
     - source: card:2026-09-15/news_03.md
       subthemes_local:
@@ -190731,6 +191833,12 @@ episodes:
         IEF:
         - neg
     - source: card:2026-10-09/news_02.md
+      subthemes_local:
+      - term_premium
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
       subthemes_local:
       - term_premium
       directions_by_reference:
@@ -196215,6 +197323,48 @@ episodes:
       directions_by_reference:
         JPY=X:
         - neg
+- date: '2024-08-01'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    IEF:
+    - pos
+  direction_sources:
+    IEF:
+    - card:2026-12-31/news_01.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - activity_growth
+  - ism
+  n_sources: 1
+  events:
+  - event_id: 2024-08-01:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - activity_growth
+    - ism
+    directions_by_reference:
+      IEF:
+      - pos
+    sources:
+    - card:2026-12-31/news_01.md
+    evidence:
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - activity_growth
+      - ism
+      directions_by_reference:
+        IEF:
+        - pos
 - date: '2024-08-02'
   theme: monetary_policy
   direction: mixed
@@ -196968,6 +198118,48 @@ episodes:
         JPY=X:
         - pos
         ^N225:
+        - pos
+- date: '2024-09-03'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    IEF:
+    - pos
+  direction_sources:
+    IEF:
+    - card:2026-12-31/news_01.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - activity_growth
+  - ism
+  n_sources: 1
+  events:
+  - event_id: 2024-09-03:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - activity_growth
+    - ism
+    directions_by_reference:
+      IEF:
+      - pos
+    sources:
+    - card:2026-12-31/news_01.md
+    evidence:
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - activity_growth
+      - ism
+      directions_by_reference:
+        IEF:
         - pos
 - date: '2024-09-04'
   theme: monetary_policy
@@ -198452,6 +199644,8 @@ episodes:
     - card:2026-09-28/news_02.md
     - card:2026-09-29/news_02.md
     - card:2026-10-08/news_01.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     ^FVX:
     - card:2026-09-14/news_03.md
     - card:2026-09-18/news_03.md
@@ -198562,7 +199756,7 @@ episodes:
   - rate_decision
   - term_premium
   - yen
-  n_sources: 83
+  n_sources: 85
   events:
   - event_id: 2024-12-18:monetary_policy:-
     geo: ''
@@ -198660,6 +199854,8 @@ episodes:
     - card:2026-11-19/news_03.md
     - card:2026-12-09/news_01.md
     - card:2026-12-10/news_01.md
+    - card:2026-12-30/news_01.md
+    - card:2026-12-31/news_01.md
     evidence:
     - source: card:2026-06-01/news_03.md
       subthemes_local:
@@ -199018,6 +200214,22 @@ episodes:
       directions_by_reference:
         ^FVX:
         - pos
+    - source: card:2026-12-30/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - guidance_pivot
+      - hawkish
+      - rate_decision
+      directions_by_reference:
+        IEF:
+        - neg
   - event_id: 2024-12-18:monetary_policy:japan_release
     geo: japan_release
     subthemes_local:
@@ -200575,6 +201787,7 @@ episodes:
   direction_sources:
     IEF:
     - card:2026-10-06/news_02.md
+    - card:2026-12-30/news_01.md
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
       ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
       della parte lunga- regime ed episodi storici (1994–2026).md
@@ -200601,7 +201814,7 @@ episodes:
   - credibility_shock
   - sovereign_rating
   - term_premium
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2025-05-19:monetary_policy:-
     geo: ''
@@ -200619,6 +201832,7 @@ episodes:
     sources:
     - card:2026-08-19/news_03.md
     - card:2026-10-06/news_02.md
+    - card:2026-12-30/news_01.md
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
       ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
       della parte lunga- regime ed episodi storici (1994–2026).md
@@ -200627,6 +201841,13 @@ episodes:
       subthemes_local: []
       directions_by_reference: {}
     - source: card:2026-10-06/news_02.md
+      subthemes_local:
+      - sovereign_rating
+      - term_premium
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
       subthemes_local:
       - sovereign_rating
       - term_premium
@@ -200669,6 +201890,7 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-06/news_02.md
     - card:2026-10-09/news_02.md
+    - card:2026-12-30/news_01.md
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
       ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
       della parte lunga- regime ed episodi storici (1994–2026).md
@@ -200700,7 +201922,7 @@ episodes:
   - sovereign_auction
   - synchronized_selloff
   - term_premium
-  n_sources: 10
+  n_sources: 11
   events:
   - event_id: 2025-05-21:monetary_policy:-
     geo: ''
@@ -200728,6 +201950,7 @@ episodes:
     - card:2026-09-29/news_02.md
     - card:2026-10-06/news_02.md
     - card:2026-10-09/news_02.md
+    - card:2026-12-30/news_01.md
     - kb:Premio a termine globale e selloff sincronizzati della parte lunga regime
       ed episodi storici (1994–2026)/Premio a termine globale e selloff sincronizzati
       della parte lunga- regime ed episodi storici (1994–2026).md
@@ -200777,6 +202000,13 @@ episodes:
         IEF:
         - neg
     - source: card:2026-10-09/news_02.md
+      subthemes_local:
+      - auction
+      - term_premium
+      directions_by_reference:
+        IEF:
+        - neg
+    - source: card:2026-12-30/news_01.md
       subthemes_local:
       - auction
       - term_premium
@@ -208288,6 +209518,48 @@ episodes:
         - neg
         EWY:
         - neutral
+- date: '2026-09-01'
+  theme: monetary_policy
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    IEF:
+    - pos
+  direction_sources:
+    IEF:
+    - card:2026-12-31/news_01.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - guidance_pivot
+  - hawkish
+  subthemes_local:
+  - activity_growth
+  - ism
+  n_sources: 1
+  events:
+  - event_id: 2026-09-01:monetary_policy:-
+    geo: ''
+    subthemes_local:
+    - activity_growth
+    - ism
+    directions_by_reference:
+      IEF:
+      - pos
+    sources:
+    - card:2026-12-31/news_01.md
+    evidence:
+    - source: card:2026-12-31/news_01.md
+      subthemes_local:
+      - activity_growth
+      - ism
+      directions_by_reference:
+        IEF:
+        - pos
 - date: '2026-09-02'
   theme: monetary_policy
   direction: ''
@@ -212019,6 +213291,49 @@ episodes:
     - source: card:2026-05-28/news_01.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2024-11-25'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2024-11-25:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2024-12-15'
   theme: regulatory
   direction: mixed
@@ -212354,6 +213669,100 @@ episodes:
         - pos
         CNY=X:
         - neg
+- date: '2025-01-21'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2025-01-21:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
+- date: '2025-01-28'
+  theme: regulatory
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - pos
+  directions_by_reference:
+    HG=F:
+    - pos
+  direction_sources:
+    HG=F:
+    - card:2026-12-31/news_02.md
+    - card:2027-01-01/news_03.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - sec_232
+  - tariff_escalation
+  n_sources: 2
+  events:
+  - event_id: 2025-01-28:regulatory:-
+    geo: ''
+    subthemes_local:
+    - sec_232
+    - tariff_escalation
+    directions_by_reference:
+      HG=F:
+      - pos
+    sources:
+    - card:2026-12-31/news_02.md
+    - card:2027-01-01/news_03.md
+    evidence:
+    - source: card:2026-12-31/news_02.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        HG=F:
+        - pos
+    - source: card:2027-01-01/news_03.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        HG=F:
+        - pos
 - date: '2025-02-01'
   theme: regulatory
   direction: neg
@@ -212400,6 +213809,57 @@ episodes:
     - source: card:2026-08-17/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2025-02-26'
+  theme: regulatory
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - pos
+  directions_by_reference:
+    HG=F:
+    - pos
+  direction_sources:
+    HG=F:
+    - card:2026-12-31/news_02.md
+    - card:2027-01-01/news_03.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - sec_232
+  - tariff_escalation
+  n_sources: 2
+  events:
+  - event_id: 2025-02-26:regulatory:-
+    geo: ''
+    subthemes_local:
+    - sec_232
+    - tariff_escalation
+    directions_by_reference:
+      HG=F:
+      - pos
+    sources:
+    - card:2026-12-31/news_02.md
+    - card:2027-01-01/news_03.md
+    evidence:
+    - source: card:2026-12-31/news_02.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        HG=F:
+        - pos
+    - source: card:2027-01-01/news_03.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        HG=F:
+        - pos
 - date: '2025-02-27'
   theme: regulatory
   direction: mixed
@@ -212409,12 +213869,17 @@ episodes:
   - pos
   directions_declared:
   - neg
+  - pos
   directions_by_reference:
+    CAD=X:
+    - pos
     CNY=X:
     - pos
     ^GSPC:
     - neg
   direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
     CNY=X:
     - card:2026-09-18/news_06.md
     ^GSPC:
@@ -212424,6 +213889,7 @@ episodes:
     - card:2026-09-22/news_02.md
   directions_local:
   - neg
+  - pos
   declared: true
   subthemes:
   - brazil
@@ -212453,7 +213919,7 @@ episodes:
   - tariff
   - tariff_escalation
   - trade_war
-  n_sources: 19
+  n_sources: 20
   events:
   - event_id: 2025-02-27:regulatory:-
     geo: ''
@@ -212467,6 +213933,8 @@ episodes:
     - tariff_escalation
     - trade_war
     directions_by_reference:
+      CAD=X:
+      - pos
       CNY=X:
       - pos
       ^GSPC:
@@ -212491,6 +213959,7 @@ episodes:
     - card:2026-09-18/news_06.md
     - card:2026-09-21/news_03.md
     - card:2026-09-22/news_02.md
+    - card:2027-01-01/news_04.md
     evidence:
     - source: card:2026-06-29/news_02.md
       subthemes_local:
@@ -212584,6 +214053,56 @@ episodes:
       directions_by_reference:
         ^GSPC:
         - neg
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
+- date: '2025-03-03'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2025-03-03:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2025-03-04'
   theme: regulatory
   direction: neg
@@ -212607,29 +214126,105 @@ episodes:
     - source: card:2026-08-17/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2025-03-05'
+  theme: regulatory
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - pos
+  directions_by_reference:
+    HG=F:
+    - pos
+  direction_sources:
+    HG=F:
+    - card:2026-12-31/news_02.md
+    - card:2027-01-01/news_03.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - sec_232
+  - tariff_escalation
+  n_sources: 2
+  events:
+  - event_id: 2025-03-05:regulatory:-
+    geo: ''
+    subthemes_local:
+    - sec_232
+    - tariff_escalation
+    directions_by_reference:
+      HG=F:
+      - pos
+    sources:
+    - card:2026-12-31/news_02.md
+    - card:2027-01-01/news_03.md
+    evidence:
+    - source: card:2026-12-31/news_02.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        HG=F:
+        - pos
+    - source: card:2027-01-01/news_03.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        HG=F:
+        - pos
 - date: '2025-03-26'
   theme: regulatory
   direction: neg
   directions:
   - neg
-  directions_declared: []
-  directions_local: []
-  declared: false
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
   subthemes:
+  - nafta_usmca
+  - sec_232
   - tariff_escalation
   - trade_war
-  subthemes_local: []
-  n_sources: 1
+  subthemes_local:
+  - sec_232
+  - tariff_escalation
+  n_sources: 2
   events:
   - event_id: 2025-03-26:regulatory:-
     geo: ''
-    subthemes_local: []
+    subthemes_local:
+    - sec_232
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
     sources:
     - card:2026-08-17/news_06.md
+    - card:2027-01-01/news_04.md
     evidence:
     - source: card:2026-08-17/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2025-04-02'
   theme: regulatory
   direction: mixed
@@ -213158,6 +214753,49 @@ episodes:
     - source: card:2026-08-17/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2025-06-27'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2025-06-27:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2025-07-07'
   theme: regulatory
   direction: neg
@@ -213205,6 +214843,100 @@ episodes:
       subthemes_local:
       - tariff_escalation
       directions_by_reference: {}
+- date: '2025-07-08'
+  theme: regulatory
+  direction: pos
+  directions:
+  - pos
+  directions_declared:
+  - pos
+  directions_by_reference:
+    HG=F:
+    - pos
+  direction_sources:
+    HG=F:
+    - card:2026-12-31/news_02.md
+    - card:2027-01-01/news_03.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - sec_232
+  - tariff_escalation
+  n_sources: 2
+  events:
+  - event_id: 2025-07-08:regulatory:-
+    geo: ''
+    subthemes_local:
+    - sec_232
+    - tariff_escalation
+    directions_by_reference:
+      HG=F:
+      - pos
+    sources:
+    - card:2026-12-31/news_02.md
+    - card:2027-01-01/news_03.md
+    evidence:
+    - source: card:2026-12-31/news_02.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        HG=F:
+        - pos
+    - source: card:2027-01-01/news_03.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        HG=F:
+        - pos
+- date: '2025-07-11'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2025-07-11:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2025-07-30'
   theme: regulatory
   direction: neg
@@ -213228,6 +214960,49 @@ episodes:
     - source: card:2026-08-17/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2025-08-01'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2025-08-01:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2025-10-09'
   theme: regulatory
   direction: neg
@@ -213251,6 +215026,92 @@ episodes:
     - source: card:2026-08-17/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2025-10-24'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2025-10-24:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
+- date: '2025-10-27'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2025-10-27:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2025-10-30'
   theme: regulatory
   direction: neg
@@ -213297,6 +215158,49 @@ episodes:
     - source: card:2026-08-17/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2026-01-26'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2026-01-26:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2026-07-13'
   theme: regulatory
   direction: neg
@@ -213320,6 +215224,49 @@ episodes:
     - source: card:2026-08-17/news_06.md
       subthemes_local: []
       directions_by_reference: {}
+- date: '2026-07-20'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - nafta_usmca
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2026-07-20:regulatory:-
+    geo: ''
+    subthemes_local:
+    - nafta_usmca
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - nafta_usmca
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '2026-08-18'
   theme: regulatory
   direction: neg
@@ -213399,6 +215346,49 @@ episodes:
       subthemes_local:
       - tariff_escalation
       directions_by_reference: {}
+- date: '2026-08-24'
+  theme: regulatory
+  direction: neg
+  directions:
+  - neg
+  directions_declared:
+  - pos
+  directions_by_reference:
+    CAD=X:
+    - pos
+  direction_sources:
+    CAD=X:
+    - card:2027-01-01/news_04.md
+  directions_local:
+  - pos
+  declared: true
+  subthemes:
+  - nafta_usmca
+  - sec_232
+  - tariff_escalation
+  subthemes_local:
+  - sec_232
+  - tariff_escalation
+  n_sources: 1
+  events:
+  - event_id: 2026-08-24:regulatory:-
+    geo: ''
+    subthemes_local:
+    - sec_232
+    - tariff_escalation
+    directions_by_reference:
+      CAD=X:
+      - pos
+    sources:
+    - card:2027-01-01/news_04.md
+    evidence:
+    - source: card:2027-01-01/news_04.md
+      subthemes_local:
+      - sec_232
+      - tariff_escalation
+      directions_by_reference:
+        CAD=X:
+        - pos
 - date: '1979-03-28'
   theme: structural_themes
   direction: ''
@@ -227489,8 +229479,9 @@ episodes:
       directions_by_reference: {}
 - date: '2025-09-22'
   theme: structural_themes
-  direction: pos
+  direction: mixed
   directions:
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -227519,6 +229510,7 @@ episodes:
     - card:2026-11-12/news_02.md
     - card:2026-11-24/news_01.md
     - card:2026-12-24/news_03.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -227555,7 +229547,7 @@ episodes:
   - ai_semis
   - concentration_risk
   - memory_cycle
-  n_sources: 5
+  n_sources: 6
   events:
   - event_id: 2025-09-22:structural_themes:-
     geo: ''
@@ -227579,6 +229571,7 @@ episodes:
     - card:2026-11-12/news_02.md
     - card:2026-11-24/news_01.md
     - card:2026-12-24/news_03.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -227609,6 +229602,13 @@ episodes:
       subthemes_local:
       - ai_capex_financing
       - ai_capex_spending
+      directions_by_reference:
+        SOXX:
+        - pos
+    - source: card:2026-12-30/news_03.md
+      subthemes_local:
+      - ai_capex_financing
+      - ai_semis
       directions_by_reference:
         SOXX:
         - pos
@@ -227654,8 +229654,9 @@ episodes:
         - pos
 - date: '2025-09-24'
   theme: structural_themes
-  direction: pos
+  direction: mixed
   directions:
+  - neutral
   - pos
   directions_declared:
   - neg
@@ -227674,6 +229675,7 @@ episodes:
     SOXX:
     - card:2026-10-27/news_02.md
     - card:2026-10-28/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -227704,7 +229706,7 @@ episodes:
   - ai_capex_financing
   - ai_semis
   - hyperscaler_capex
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2025-09-24:structural_themes:-
     geo: ''
@@ -227720,6 +229722,7 @@ episodes:
     sources:
     - card:2026-10-27/news_02.md
     - card:2026-10-28/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -227736,6 +229739,13 @@ episodes:
       subthemes_local:
       - ai_capex_financing
       - hyperscaler_capex
+      directions_by_reference:
+        SOXX:
+        - pos
+    - source: card:2026-12-30/news_03.md
+      subthemes_local:
+      - ai_capex_financing
+      - ai_semis
       directions_by_reference:
         SOXX:
         - pos
@@ -228479,9 +230489,10 @@ episodes:
         - neg
 - date: '2025-11-13'
   theme: structural_themes
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   directions_by_reference:
@@ -228508,6 +230519,7 @@ episodes:
     - card:2026-11-07/news_03.md
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -228534,7 +230546,7 @@ episodes:
   subthemes_local:
   - ai_capex_financing
   - valuation_derisking
-  n_sources: 6
+  n_sources: 7
   events:
   - event_id: 2025-11-13:structural_themes:-
     geo: ''
@@ -228554,6 +230566,7 @@ episodes:
     - card:2026-11-07/news_03.md
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -228587,6 +230600,13 @@ episodes:
         SOXX:
         - neg
     - source: card:2026-11-22/news_01.md
+      subthemes_local:
+      - ai_capex_financing
+      - valuation_derisking
+      directions_by_reference:
+        SOXX:
+        - neg
+    - source: card:2026-12-30/news_03.md
       subthemes_local:
       - ai_capex_financing
       - valuation_derisking
@@ -228951,9 +230971,10 @@ episodes:
         - neutral
 - date: '2025-12-17'
   theme: structural_themes
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   directions_by_reference:
@@ -228982,6 +231003,7 @@ episodes:
     - card:2026-11-07/news_03.md
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -229028,7 +231050,7 @@ episodes:
   - ai_capex_spending
   - hyperscaler_capex
   - valuation_derisking
-  n_sources: 13
+  n_sources: 14
   events:
   - event_id: 2025-12-17:structural_themes:-
     geo: ''
@@ -229058,6 +231080,7 @@ episodes:
     - card:2026-12-05/news_02.md
     - card:2026-12-10/news_05.md
     - card:2026-12-17/news_03.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -229142,6 +231165,13 @@ episodes:
       - valuation_derisking
       directions_by_reference:
         ^NDX:
+        - neg
+    - source: card:2026-12-30/news_03.md
+      subthemes_local:
+      - ai_capex_financing
+      - valuation_derisking
+      directions_by_reference:
+        SOXX:
         - neg
     - source: kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing
         e stress di credito della filiera (2023–presente)/Finanziamento del capex
@@ -229519,8 +231549,9 @@ episodes:
         - pos
 - date: '2026-02-09'
   theme: structural_themes
-  direction: pos
+  direction: mixed
   directions:
+  - neutral
   - pos
   directions_declared:
   - neg
@@ -229535,6 +231566,7 @@ episodes:
     SOXX:
     - card:2026-10-27/news_02.md
     - card:2026-10-28/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -229565,7 +231597,7 @@ episodes:
   - ai_capex_financing
   - hyperscaler_capex
   - valuation_derisking
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2026-02-09:structural_themes:-
     geo: ''
@@ -229582,6 +231614,7 @@ episodes:
     sources:
     - card:2026-10-27/news_02.md
     - card:2026-10-28/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -229595,6 +231628,13 @@ episodes:
         SOXX:
         - pos
     - source: card:2026-10-28/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - hyperscaler_capex
+      directions_by_reference:
+        SOXX:
+        - pos
+    - source: card:2026-12-30/news_03.md
       subthemes_local:
       - ai_capex_financing
       - hyperscaler_capex
@@ -229812,8 +231852,9 @@ episodes:
         - pos
 - date: '2026-03-10'
   theme: structural_themes
-  direction: pos
+  direction: mixed
   directions:
+  - neutral
   - pos
   directions_declared:
   - neg
@@ -229835,6 +231876,7 @@ episodes:
     SOXX:
     - card:2026-10-27/news_02.md
     - card:2026-10-28/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -229864,7 +231906,7 @@ episodes:
   subthemes_local:
   - ai_capex_financing
   - hyperscaler_capex
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2026-03-10:structural_themes:-
     geo: ''
@@ -229882,6 +231924,7 @@ episodes:
     sources:
     - card:2026-10-27/news_02.md
     - card:2026-10-28/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -229895,6 +231938,13 @@ episodes:
         SOXX:
         - pos
     - source: card:2026-10-28/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - hyperscaler_capex
+      directions_by_reference:
+        SOXX:
+        - pos
+    - source: card:2026-12-30/news_03.md
       subthemes_local:
       - ai_capex_financing
       - hyperscaler_capex
@@ -231833,8 +233883,9 @@ episodes:
       directions_by_reference: {}
 - date: '2026-07-07'
   theme: structural_themes
-  direction: pos
+  direction: mixed
   directions:
+  - neutral
   - pos
   directions_declared:
   - pos
@@ -231852,6 +233903,7 @@ episodes:
     SOXX:
     - card:2026-10-27/news_02.md
     - card:2026-10-28/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -231876,7 +233928,7 @@ episodes:
   subthemes_local:
   - ai_capex_financing
   - hyperscaler_capex
-  n_sources: 3
+  n_sources: 4
   events:
   - event_id: 2026-07-07:structural_themes:-
     geo: ''
@@ -231891,6 +233943,7 @@ episodes:
     sources:
     - card:2026-10-27/news_02.md
     - card:2026-10-28/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -231904,6 +233957,13 @@ episodes:
         SOXX:
         - pos
     - source: card:2026-10-28/news_02.md
+      subthemes_local:
+      - ai_capex_financing
+      - hyperscaler_capex
+      directions_by_reference:
+        SOXX:
+        - pos
+    - source: card:2026-12-30/news_03.md
       subthemes_local:
       - ai_capex_financing
       - hyperscaler_capex
@@ -233132,9 +235192,10 @@ episodes:
         - pos
 - date: '2026-08-28'
   theme: structural_themes
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   directions_by_reference:
@@ -233152,6 +235213,7 @@ episodes:
       (2023–presente).md
     SOXX:
     - card:2026-10-23/news_02.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -233194,7 +235256,7 @@ episodes:
   - ai_capex_financing
   - ai_semis
   - concentration_risk
-  n_sources: 8
+  n_sources: 9
   events:
   - event_id: 2026-08-28:structural_themes:-
     geo: ''
@@ -233217,6 +235279,7 @@ episodes:
     - card:2026-12-05/news_02.md
     - card:2026-12-10/news_05.md
     - card:2026-12-17/news_03.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -233270,6 +235333,13 @@ episodes:
       - concentration_risk
       directions_by_reference:
         ^NDX:
+        - neg
+    - source: card:2026-12-30/news_03.md
+      subthemes_local:
+      - ai_capex_financing
+      - ai_semis
+      directions_by_reference:
+        SOXX:
         - neg
     - source: kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing
         e stress di credito della filiera (2023–presente)/Finanziamento del capex
@@ -234073,9 +236143,10 @@ episodes:
         - pos
 - date: '2026-10-14'
   theme: structural_themes
-  direction: neg
+  direction: mixed
   directions:
   - neg
+  - neutral
   directions_declared:
   - neg
   directions_by_reference:
@@ -234111,6 +236182,7 @@ episodes:
     - card:2026-11-07/news_03.md
     - card:2026-11-14/news_02.md
     - card:2026-11-22/news_01.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -234151,7 +236223,7 @@ episodes:
   - ai_semis
   - memory_cycle
   - valuation_derisking
-  n_sources: 12
+  n_sources: 13
   events:
   - event_id: 2026-10-14:structural_themes:-
     geo: ''
@@ -234183,6 +236255,7 @@ episodes:
     - card:2026-12-05/news_02.md
     - card:2026-12-10/news_05.md
     - card:2026-12-17/news_03.md
+    - card:2026-12-30/news_03.md
     - kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing e
       stress di credito della filiera (2023–presente)/Finanziamento del capex AI_
       debito degli hyperscaler, vendor financing e stress di credito della filiera
@@ -234263,6 +236336,13 @@ episodes:
       - valuation_derisking
       directions_by_reference:
         ^NDX:
+        - neg
+    - source: card:2026-12-30/news_03.md
+      subthemes_local:
+      - ai_capex_financing
+      - valuation_derisking
+      directions_by_reference:
+        SOXX:
         - neg
     - source: kb:Finanziamento del capex AI_ debito degli hyperscaler, vendor financing
         e stress di credito della filiera (2023–presente)/Finanziamento del capex

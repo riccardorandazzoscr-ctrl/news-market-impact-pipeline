@@ -91,7 +91,7 @@ Stato per filone, max 10 righe a filone, file sotto le 100 righe. Ciò che resta
 ## Cambio di contratto di Brent e margine di raffinazione (29/12)
 
 - **Fatto** — variazioni di `BZ=F` e `CRACK_321` sullo stesso contratto, corrette in lettura. Metodo: `references/serie_derivate.md`.
-- **Da verificare** — il primo cambio rilevato da solo, fra il 30/12 e il 04/01 (`tail cambi_contratto.csv`, fonte `contratto`).
+- **Verificato (01/01/2027)** — primo cambio rilevato da solo: 31/12, Brent +7,13% (chiusura ufficiale +7%; grezza +3,79%), margine −4,9% (grezzo +6,9%). Benzina e gasolio quel giorno non erano ancora cambiati: il loro passaggio è atteso il 04/01.
 
 ## Sfruttare la knowledge base (dal 17/10)
 
